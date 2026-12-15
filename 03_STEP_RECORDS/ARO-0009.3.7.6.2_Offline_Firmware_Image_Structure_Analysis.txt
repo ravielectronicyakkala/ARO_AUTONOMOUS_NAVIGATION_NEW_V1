@@ -1,0 +1,111 @@
+﻿STEP: ARO-0009.3.7.6.2
+NAME: Offline Firmware Image Structure Analysis
+DATE: 2026-12-07 15:31:43
+OBJECTIVE: Validate historical ESP32 image structure and classify 65 byte differences
+LOCATION: Raspberry Pi offline firmware binary files
+COMMAND: esptool v5.6.0 offline image-info analysis of OC352 and V92 NOV23
+OUTPUT: Both images valid. Image size, entry point, six segment layouts, flash configuration and application metadata match except ELF SHA256. All 65 differing bytes correspond to ELF SHA256 metadata, checksum and validation digest fields. Both checksums and validation hashes valid. Historical binary comparison only. Active firmware identity and physical safety remain unverified.
+=== ESPTOOL VERSION ===
+esptool v5.6.0
+5.6.0
+=== OC352 FLASH READBACK IMAGE ===
+esptool v5.6.0
+Image size: 372672 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081d54
+Segments: 6
+Flash size: 4MB
+Flash freq: 80m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x137c0  0x3f400020  0x00000018  DROM
+      1  0x04588  0x3ffbdb60  0x000137e0  BYTE_ACCESSIBLE, DRAM
+      2  0x082a0  0x40080000  0x00017d70  IRAM
+      3  0x32edc  0x400d0020  0x00020018  IROM
+      4  0x08068  0x400882a0  0x00052efc  IRAM
+      5  0x00020  0x50000200  0x0005af6c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0x5d (valid)
+Validation hash: 8e5de68ed59dac75d682a76cad1e894af295903fc7ad4d903583790fcff397df (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 99bf39e6d105c579e07c34cd18cdc9aae55958a819a74adcc593987924fed48c
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+=== V92 NOV23 FIRMWARE IMAGE ===
+esptool v5.6.0
+Image size: 372672 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081d54
+Segments: 6
+Flash size: 4MB
+Flash freq: 80m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x137c0  0x3f400020  0x00000018  DROM
+      1  0x04588  0x3ffbdb60  0x000137e0  BYTE_ACCESSIBLE, DRAM
+      2  0x082a0  0x40080000  0x00017d70  IRAM
+      3  0x32edc  0x400d0020  0x00020018  IROM
+      4  0x08068  0x400882a0  0x00052efc  IRAM
+      5  0x00020  0x50000200  0x0005af6c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xe7 (valid)
+Validation hash: e02601e1531c96c726e878f6611ad35744dedbbe72b3b0ef7d1bd79e00f420cf (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 916f9e07288934f6f4812de7ddba79f9bc309494b0906a9a747cc434a549cc71
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+=== OFFLINE IMAGE ANALYSIS COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.7.7 Active Firmware Identity Evidence Consolidation

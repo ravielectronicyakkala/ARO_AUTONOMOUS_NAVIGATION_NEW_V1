@@ -1,0 +1,76 @@
+﻿STEP: ARO-0008.4
+NAME: Current Sensor Software and Configuration Verification
+DATE: 2026-12-06 19:42:28
+OBJECTIVE: Read-only inventory of existing sensor and navigation software files
+LOCATION: Raspberry Pi via Laptop PowerShell SSH
+COMMAND: find /home/airobat -maxdepth 2 with sensor-related filename filters
+OUTPUT: === ARO-0008.4 SENSOR SOFTWARE INVENTORY ===
+/home/airobat/ARO_BACKUPS/V63_ODOMETRY_RESET_TEST.py
+/home/airobat/ARO_BACKUPS/V64_ODOMETRY_RELIABILITY_PASS_20261107.py
+/home/airobat/aro_camera_face_PASS_backup.py
+/home/airobat/aro_camera_health.py
+/home/airobat/aro_camera_server_backup.py
+/home/airobat/aro_camera_server.py
+/home/airobat/aro_camera_web.py
+/home/airobat/ARO_EXPO_READY_BACKUP_20261126_203145/aro_face_tracker_v2_dev.py
+/home/airobat/ARO_FACE_SCAN_FIX_BACKUP/aro_face_tracker_v2_dev.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_ADAPTIVE.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_FACE_LOCK.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_REACQUISITION_FIX.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_REACQUISITION.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_RECOVERY_STATES.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SEARCH_CONFIRM_FIX.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SEARCH.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SINGLE_FRAME.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SURROUNDING_SCAN.py
+/home/airobat/aro_face_tracker_v2_dev.py
+/home/airobat/aro_face_tracker_v53_BEFORE_INTELLIGENT_V2_20261124.py
+/home/airobat/aro_face_tracker_v53_BEFORE_SENSITIVITY.py
+/home/airobat/aro_face_tracker_v53.py
+/home/airobat/aro_face_tracker_v58.py
+/home/airobat/aro_face_tracker_v59.py
+/home/airobat/aro_face_tracker_v60.py
+/home/airobat/aro_face_tracker_v61.py
+/home/airobat/aro_fusion_map.py
+/home/airobat/aro_navigation/navigation_test.py
+/home/airobat/aro_sensor_fusion.py
+/home/airobat/ARO_V3_FINAL_BACKUP_20261125_185358/aro_face_tracker_v2_dev.py
+/home/airobat/aro_wheel_odometry_backup.py
+/home/airobat/aro_wheel_odometry.py
+/home/airobat/aro_wheel_odometry_V63_DEV.py
+/home/airobat/aro_wheel_odometry_V64_DEV.py
+/home/airobat/aro_wheel_odometry_V65_DEV.py
+/home/airobat/lidar_auto.py
+/home/airobat/lidar_back_compare.py
+/home/airobat/lidar_calibrate.py
+/home/airobat/lidar_compare.py
+/home/airobat/lidar_control_backup.py
+/home/airobat/lidar_control.py
+/home/airobat/lidar_control_v2_backup.py
+/home/airobat/lidar_control_v2.py
+/home/airobat/lidar_control_v3.py
+/home/airobat/lidar_control_v4.py
+/home/airobat/lidar_control_v5.py
+/home/airobat/lidar_control_v6.py
+/home/airobat/lidar_control_working_backup.py
+/home/airobat/lidar_direction_compare.py
+/home/airobat/lidar_left_compare.py
+/home/airobat/lidar_monitor_backup.py
+/home/airobat/lidar_monitor.py
+/home/airobat/lidar_monitor_v2.py
+/home/airobat/lidar_monitor_v3.py
+/home/airobat/lidar_motor_off.py
+/home/airobat/lidar_obstacles_backup.py
+/home/airobat/lidar_obstacles.py
+/home/airobat/lidar_python_test_backup2.py
+/home/airobat/lidar_python_test_backup.py
+/home/airobat/lidar_python_test.py
+/home/airobat/lidar_right_compare.py
+/home/airobat/lidar_right_new_compare.py
+/home/airobat/lidar_test.py
+=== END ===
+
+LiDAR, sensor fusion, mapping, wheel odometry, navigation and camera software candidates identified. Standalone GPS, BNO055 and ultrasonic software and configuration files not identified within search scope. Source functionality and active versions not verified. No programs executed. Motor activation prohibited.
+RESULT: PASS
+CHANGED FILES: Local step record only; no Raspberry Pi changes
+NEXT STEP: ARO-0008.5 Current Sensor Firmware and Interface Verification

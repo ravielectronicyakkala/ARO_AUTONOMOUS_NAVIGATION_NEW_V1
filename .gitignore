@@ -1,0 +1,59 @@
+﻿# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+env/
+.venv/
+
+# ===== Build artifacts =====
+build/
+dist/
+*.elf
+*.hex
+*.map
+*.o
+*.a
+.pio/
+
+# ===== Firmware binaries =====
+*.bin
+*.img
+*.flash
+
+# ===== Backup files =====
+*.bak
+*.backup
+*.backup_*
+*.stage_backup_*
+*.BEFORE_*
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Temporary =====
+*.tmp
+*.temp
+
+# ===== Sensitive data =====
+.env
+.env.*
+secrets/
+*.pem
+*.key
+
+# ===== Large backups =====
+06_BACKUPS/ARO_ESP1_FULL_FLASH_*/
+06_BACKUPS/ARO_S3_FULL_FLASH_*/

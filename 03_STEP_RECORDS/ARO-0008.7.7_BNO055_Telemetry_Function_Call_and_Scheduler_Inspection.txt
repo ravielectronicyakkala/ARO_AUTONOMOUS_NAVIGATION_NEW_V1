@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.7
+NAME: BNO055 Telemetry Function Call and Scheduler Inspection
+DATE: 2026-12-07 10:41:46
+OBJECTIVE: Inspect BNO055 safety scheduler and telemetry execution path
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed source lines 1430-1525,1590-1645,2390-2430
+OUTPUT: Main loop calls v82SafetyScheduler; scheduler calls v82TiltStep; tilt step reads BNO055 Euler angles and validates tilt but does not transmit heading; legacy diagnostic block transmits V27_8 BNO heading roll pitch; legacy function name and call sites not yet identified; periodic IMU telemetry and active firmware identity NOT VERIFIED; root cause not fully confirmed.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.8 Legacy sensor telemetry function and call-site verification

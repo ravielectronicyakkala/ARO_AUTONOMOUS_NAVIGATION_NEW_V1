@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.9.2
+NAME: Ultrasonic Telemetry Generation Source Inspection
+DATE: 2026-12-07 11:14:39
+OBJECTIVE: Verify ultrasonic measurement obstacle detection telemetry and timeout safety logic
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect readDistanceCM call sites and S3 source lines1441-1485 1900-1985 2090-2240
+OUTPUT: Trigger10us; echo timeout30000us; timeout returns999; manual obstacle detection uses distance greater than2 and threshold confirmation; timeout may be treated as non-obstacle; manual obstacle action STOP but diagnostic message BACK20 misleading; legacy auto navigation disabled by early return; unreachable legacy logic may interpret timeout as clear distance; continuous Pi ultrasonic telemetry not identified; fail-safe invalid timeout and stale data handling required before autonomous navigation; live sensor functionality and active firmware identity NOT VERIFIED; source inspection PASS only.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.10.1 VL53L0X Live Telemetry Availability Verification

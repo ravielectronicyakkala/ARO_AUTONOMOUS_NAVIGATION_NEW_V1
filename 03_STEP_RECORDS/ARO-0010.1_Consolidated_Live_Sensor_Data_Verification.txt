@@ -1,0 +1,10 @@
+﻿STEP: ARO-0010.1
+NAME: Consolidated Live Sensor Data Verification
+DATE: 2026-12-08 18:11:16
+OBJECTIVE: Establish current sensor telemetry baseline
+LOCATION: Raspberry Pi
+COMMAND: Read-only serial telemetry and camera service inspection
+OUTPUT: ENC_V65 32/32 consecutive samples seq6237-6268 boot737170531 all counts zero; UART PONG 8/8 seq1546-1553; Camera service active; IMU GPS VL53 and ultrasonic not observed in displayed telemetry; LiDAR disconnected; Full sensor functionality not verified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0010.2 Unified Sensor Telemetry Integration Plan

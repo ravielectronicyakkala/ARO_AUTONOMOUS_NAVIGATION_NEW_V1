@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.11.2
+NAME: LiDAR Physical Connection and USB Identification
+DATE: 2026-12-07 12:09:43
+OBJECTIVE: Identify LiDAR USB interface
+LOCATION: Raspberry Pi
+COMMAND: USB device mapping inspection
+OUTPUT: USB mapping unchanged because LiDAR has not been physically connected. User requested postponement. No USB fault confirmed. LiDAR verification deferred.
+RESULT: NOT TESTED
+CHANGED FILES: None
+NEXT STEP: ARO-0008.12.1 Autonomous Navigation Hardware Verification Summary

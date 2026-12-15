@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.4.2
+NAME: Individual Relay Rating and Suitability Verification
+DATE: 2026-12-07 13:21:54
+OBJECTIVE: Identify both safety relays and record marked electrical ratings
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Relay label photo inspection and user confirmation
+OUTPUT: Both installed relays reported as BOSCH 0 986 332 030, 12V 40A. Supplied photo shows BOSCH part number and V23134-K52-X452 marking. Relay1 motor power cutoff; Relay2 GPIO23 enable cutoff. Identification PASS only. Contact configuration, DC inductive switching suitability, low-current contact suitability, coil protection, fuse and wiring suitability remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.4.3 Safety Circuit Electrical Suitability Review

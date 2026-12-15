@@ -1,0 +1,1180 @@
+﻿=====
+OC114_PI_INTEGRATION/OC119_INTEGRATED_UART.txt
+[MUSIC] Stop button ready on GPIO27
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+WAITING FOR UART SESSION...
+SESSION READY
+[VOICE DIAG] TX: @VOICE_DIAG,1795238564,FORWARD*09B6
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238564,FORWARD,MOTOR_OFF*1C45
+FORWARD PASS
+[VOICE DIAG] TX: @VOICE_DIAG,1795238565,BACKWARD*2244
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238565,BACKWARD,MOTOR_OFF*069B
+BACKWARD PASS
+[VOICE DIAG] TX: @VOICE_DIAG,1795238566,LEFT*606D
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238566,LEFT,MOTOR_OFF*A77C
+LEFT PASS
+[VOICE DIAG] TX: @VOICE_DIAG,1795238567,RIGHT*5658
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238567,RIGHT,MOTOR_OFF*D025
+RIGHT PASS
+[VOICE DIAG] TX: @VOICE_DIAG,1795238568,STOP*A1C8
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238568,STOP,MOTOR_OFF*3195
+STOP PASS
+=== OC119 INTEGRATED UART PASS 5/5 ===
+=====
+OC114_PI_INTEGRATION/OC120_LIVE_VOICE_UART.txt
+[MUSIC] Stop button ready on GPIO27
+Loading Vosk...
+Vosk ready
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+[DIAGNOSTIC] Receiver thread started
+[V53] Face tracking worker started
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] mode off
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] little guy guiding more on
+[STOP] driving mode enabled
+[TEACHER HEARD] off on
+[HEAD VOICE] go forward
+[ARO DRIVE DEMO] FORWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'FORWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795238655,FORWARD*2BA0
+[DRIVE ACK] Forward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238655,FORWARD,MOTOR_OFF*F2B4
+[STOP] go fallen
+[STOP] moving forward
+[HEAD VOICE] backward
+[STOP] go met one
+[MUSIC VOICE] what met work
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[HEAD VOICE] go backward
+[ARO DRIVE DEMO] BACKWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'BACKWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795238666,BACKWARD*9614
+[DRIVE ACK] Backward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238666,BACKWARD,MOTOR_OFF*EE26
+[STOP] simulation is enabled goal that would
+[STOP] moving backward
+[HEAD VOICE] left
+[HEAD] -> HEAD_LEFT
+[MUSIC VOICE] left
+[STOP] turn left
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] i am looking left
+[HEAD VOICE] turn left
+[ARO DRIVE DEMO] LEFT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'LEFT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795238676,LEFT*1079
+[DRIVE ACK] Left turn demo.
+[STOP] turn left
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238676,LEFT,MOTOR_OFF*B7EC
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[STOP] turning laughed
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[STOP] done right
+[HEAD VOICE] turn right
+[DRIVE ACK] Driving disabled.
+[STOP] driving mode disabled
+[TEACHER HEARD] off
+[HEAD VOICE] aero
+[STOP] you know
+[MUSIC VOICE] it all
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] bigger me in kilogram like that
+[TEACHER HEARD] on [unk]
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll i mean more on
+[STOP] driving mode enabled
+[MUSIC VOICE] earn right
+[STOP] done right
+[HEAD VOICE] turn right
+[ARO DRIVE DEMO] RIGHT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'RIGHT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795238774,RIGHT*0F6E
+[DRIVE ACK] Right turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238774,RIGHT,MOTOR_OFF*BD2D
+[STOP] turning right
+[HEAD VOICE] aero stop
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795238780,STOP*11A4
+[MUSIC] Stopped
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795238780,STOP,MOTOR_OFF*350F
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+=====
+OC114_PI_INTEGRATION/OC124_FINAL_AUDIO_TEST.txt
+[MUSIC] Stop button ready on GPIO27
+Loading Vosk...
+Vosk ready
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+[DIAGNOSTIC] Receiver thread started
+[V53] Face tracking worker started
+[FACE TRACK TEST] HEAD_CENTER
+[ARO] Waiting for wake word: Aro
+[HEAD] -> HEAD_CENTER
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] on
+[TEACHER HEARD] mode on
+[HEAD VOICE] on driving mode on
+[STOP] the wrong guy be more on
+[MUSIC VOICE] the wrong guy be more on
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] driving is disabled
+[TEACHER HEARD] off
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll be more one
+[STOP] driving mode enabled
+[STOP] go forward
+[TEACHER HEARD] on
+[HEAD VOICE] forward
+[MUSIC VOICE] or what
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] simulation is enabled
+[TEACHER HEARD] off [unk]
+[HEAD VOICE] go backward
+[ARO DRIVE DEMO] BACKWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'BACKWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239004,BACKWARD*F737
+[DRIVE ACK] Backward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239004,BACKWARD,MOTOR_OFF*40CC
+[STOP] all that blood
+[STOP] the moving backward
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[MUSIC VOICE] it'll
+[HEAD VOICE] aero
+[STOP] it'll
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] i am here how can i help you
+[TEACHER HEARD] [unk] [unk] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll driving mode on
+[STOP] driving mode enabled
+[HEAD VOICE] forward
+[STOP] won't fallen
+[MUSIC VOICE] fallen
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] on
+[HEAD VOICE] on
+[MUSIC VOICE] oleg
+[STOP] simulation is an to pull forward
+[TEACHER HEARD] [unk]
+[MUSIC VOICE] go forward
+[HEAD VOICE] go forward
+[ARO DRIVE DEMO] FORWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'FORWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239058,FORWARD*8712
+[DRIVE ACK] Forward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239058,FORWARD,MOTOR_OFF*4524
+[STOP] go full forward
+[STOP] moving forward
+[ARO] Silence timeout -> OFF
+[MUSIC] Stopped
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] off mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] little guy be more on
+[STOP] driving mode enabled
+[MUSIC VOICE] but
+[STOP] or forward
+[TEACHER HEARD] mode on [unk]
+[HEAD VOICE] go forward
+[ARO DRIVE DEMO] FORWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'FORWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239117,FORWARD*6A3A
+[DRIVE ACK] Forward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239117,FORWARD,MOTOR_OFF*EC3F
+[STOP] more followed
+[STOP] moving forward
+[TEACHER HEARD] mode [unk]
+[TEACHER HEARD] mode
+[HEAD VOICE] go backward
+[ARO DRIVE DEMO] BACKWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'BACKWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239130,BACKWARD*218D
+[DRIVE ACK] Backward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239130,BACKWARD,MOTOR_OFF*95E3
+[STOP] will that work
+[STOP] the moving backward
+[HEAD VOICE] turn left
+[ARO DRIVE DEMO] LEFT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'LEFT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239136,LEFT*FD84
+[DRIVE ACK] Left turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239136,LEFT,MOTOR_OFF*DAAE
+[STOP] turn left
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[STOP] turning the left
+[TEACHER HEARD] on [unk]
+[STOP] done right
+[MUSIC VOICE] done right
+[HEAD VOICE] turn right
+[DRIVE ACK] Driving disabled.
+[STOP] driving mode disabled
+[STOP PARTIAL] stop
+[ARO] Stop command
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239146,STOP*A5C6
+[MUSIC] Stopped
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239146,STOP,MOTOR_OFF*EFD7
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[ARO] Silence timeout -> OFF
+[MUSIC] Stopped
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+=====
+OC114_PI_INTEGRATION/OC127_OPTIMIZED_VOICE_TEST.txt
+[MUSIC] Stop button ready on GPIO27
+Loading Vosk...
+Vosk ready
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+[DIAGNOSTIC] Receiver thread started
+[V53] Face tracking worker started
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[HEAD] -> TALK_ON
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] little guy need more on
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving mode on
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving on
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[HEAD VOICE] turn left
+[DRIVE ACK] Driving disabled.
+[STOP] turn left
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[STOP] driving mode this disabled
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[TEACHER HEARD] mode off
+[STOP] zero
+[MUSIC VOICE] fatal
+[HEAD VOICE] aero
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[HEAD] -> TALK_ON
+[STOP] iraq
+[HEAD] -> TALK_OFF
+[STOP] is there his could juggle give us a citizen
+[TEACHER HEARD] [unk] [unk] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll guiding more one
+[STOP] driving mode enabled
+[MUSIC VOICE] and left
+[HEAD VOICE] on left
+[STOP] turn left
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] turning left
+[STOP] done right
+[MUSIC VOICE] done right
+[HEAD VOICE] turn right
+[ARO DRIVE DEMO] RIGHT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'RIGHT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239796,RIGHT*9ED9
+[DRIVE ACK] Right turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239796,RIGHT,MOTOR_OFF*58D1
+[STOP] turning right
+[STOP PARTIAL] stop
+[ARO] Stop command
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795239803,STOP*7E08
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795239803,STOP,MOTOR_OFF*85F7
+[MUSIC] Stopped
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[ARO] Waiting for wake word: Aro
+=====
+OC114_PI_INTEGRATION/OC135_FINAL_LIVE_TEST.txt
+[MUSIC] Stop button ready on GPIO27
+Loading Vosk...
+Vosk ready
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+[DIAGNOSTIC] Receiver thread started
+[V53] Face tracking worker started
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] little dialing more on
+[STOP] driving mode enabled
+[HEAD VOICE] go forward
+[ARO DRIVE DEMO] FORWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'FORWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795240534,FORWARD*1A66
+[DRIVE ACK] Forward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795240534,FORWARD,MOTOR_OFF*8A89
+[STOP] go fallen
+[STOP] moving forward
+[STOP] go back
+[HEAD VOICE] turn left
+[ARO DRIVE DEMO] LEFT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'LEFT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795240545,LEFT*FB6B
+[DRIVE ACK] Left turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795240545,LEFT,MOTOR_OFF*76D2
+[STOP] turn left
+[STOP] turning the last
+[STOP] turning right
+[TEACHER HEARD] [unk]
+[MUSIC VOICE] done right
+[HEAD VOICE] turn right
+[ARO DRIVE DEMO] RIGHT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'RIGHT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795240554,RIGHT*2559
+[DRIVE ACK] Right turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795240554,RIGHT,MOTOR_OFF*5548
+[STOP] done right
+[STOP] turning right
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[HEAD VOICE] go backward
+[DRIVE ACK] Driving disabled.
+[STOP] well met what
+[STOP] driving mode disabled
+[MUSIC VOICE] it'll
+[HEAD VOICE] aero
+[STOP] it'll
+[TEACHER HEARD] [unk]
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] obama with any know i'm gonna go where the with okra and with one
+[TEACHER HEARD] mode off [unk] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll driving mode on
+[STOP] driving mode enabled
+[HEAD VOICE] left
+[HEAD] -> HEAD_LEFT
+[MUSIC VOICE] left
+[STOP] turn left
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] looking life
+[HEAD VOICE] left
+[HEAD] -> HEAD_LEFT
+[STOP] turn left
+[MUSIC VOICE] i left
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] looking left
+[STOP] done right
+[MUSIC VOICE] right
+[HEAD VOICE] right
+[HEAD] -> HEAD_RIGHT
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] looking right
+[TEACHER HEARD] [unk] mode on
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving more on
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving more on
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[MUSIC VOICE] it'll
+[HEAD VOICE] aero
+[STOP] you know
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] the sticky it get what they do that thing
+[TEACHER HEARD] [unk] [unk] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll go anymore on
+[STOP] driving mode enabled
+[MUSIC VOICE] different
+[HEAD VOICE] left
+[HEAD] -> HEAD_LEFT
+[STOP] turn left
+[TEACHER HEARD] [unk]
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[STOP] done right
+[MUSIC VOICE] done right
+[HEAD VOICE] turn right
+[ARO DRIVE DEMO] RIGHT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'RIGHT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795240640,RIGHT*8E08
+[DRIVE ACK] Right turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795240640,RIGHT,MOTOR_OFF*94F1
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[STOP] turning right
+[STOP PARTIAL] stop
+[ARO] Stop command
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[MUSIC] Stopped
+[VOICE DIAG] TX: @VOICE_DIAG,1795240645,STOP*7218
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795240645,STOP,MOTOR_OFF*3177
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+=====
+OC114_PI_INTEGRATION/OC138_FINAL_COMMAND_TEST.txt
+[MUSIC] Stop button ready on GPIO27
+Loading Vosk...
+Vosk ready
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+[DIAGNOSTIC] Receiver thread started
+[V53] Face tracking worker started
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[HEAD VOICE] look left
+[HEAD] -> HEAD_LEFT
+[MUSIC VOICE] you left
+[STOP] you left
+[TEACHER HEARD] mode
+[STOP] right
+[MUSIC VOICE] right
+[HEAD VOICE] look right
+[HEAD] -> HEAD_RIGHT
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] are you looking one
+[HEAD VOICE] look centre
+[HEAD] -> HEAD_CENTER
+[STOP] look thin that
+[MUSIC VOICE] look thin
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] looking life said during head
+[TEACHER HEARD] on [unk] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll drive more on
+[STOP] driving mode enabled
+[HEAD VOICE] forward
+[ARO DRIVE DEMO] FORWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'FORWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242057,FORWARD*CB79
+[DRIVE ACK] Forward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242057,FORWARD,MOTOR_OFF*2CDE
+[STOP] followed
+[STOP] moving forward
+[STOP] that would
+[TEACHER HEARD] mode
+[HEAD VOICE] backward
+[ARO DRIVE DEMO] BACKWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'BACKWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242068,BACKWARD*5544
+[DRIVE ACK] Backward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242068,BACKWARD,MOTOR_OFF*C5E0
+[STOP] that would
+[STOP] moving backward and
+[STOP] lift
+[TEACHER HEARD] [unk]
+[HEAD VOICE] left
+[ARO DRIVE DEMO] LEFT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'LEFT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242076,LEFT*63D0
+[DRIVE ACK] Left turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242076,LEFT,MOTOR_OFF*0330
+[STOP] left
+[STOP] turning left
+[STOP] right
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[TEACHER HEARD] [unk]
+[STOP] right
+[MUSIC VOICE] right
+[HEAD VOICE] right
+[DRIVE ACK] Driving disabled.
+[STOP] driving mode disabled
+[TEACHER HEARD] off
+[STOP] you know
+[MUSIC VOICE] it all
+[HEAD VOICE] aero
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] yes i'm listening
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving more on
+[TEACHER HEARD] [unk]
+[TEACHER HEARD] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving more one
+[HEAD VOICE] look left
+[HEAD] -> HEAD_LEFT
+[STOP] look left
+[MUSIC VOICE] look left
+[TEACHER HEARD] [unk]
+[HEAD VOICE] centre
+[HEAD] -> TALK_ON
+[STOP] center
+[HEAD] -> TALK_OFF
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[STOP] acknowledged turning left
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD VOICE] centre
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[STOP] syntax
+[HEAD] -> TALK_OFF
+[STOP] adjustment complete centering head
+[MUSIC VOICE] right
+[HEAD VOICE] right
+[DRIVE ACK] Driving disabled.
+[STOP] right
+[STOP] driving mode disabled
+[HEAD VOICE] arrow stop
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[MUSIC] Stopped
+[VOICE DIAG] TX: @VOICE_DIAG,1795242183,STOP*ACED
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242183,STOP,MOTOR_OFF*699E
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] little guy the more on
+[STOP] driving mode enabled
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[HEAD VOICE] left
+[ARO DRIVE DEMO] LEFT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'LEFT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242207,LEFT*B092
+[DRIVE ACK] Left turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242207,LEFT,MOTOR_OFF*29F9
+[STOP] lift
+[STOP] turning the last
+[STOP] right
+[STOP] right
+[MUSIC VOICE] right
+[HEAD VOICE] right
+[ARO DRIVE DEMO] RIGHT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'RIGHT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242216,RIGHT*25F6
+[DRIVE ACK] Right turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242216,RIGHT,MOTOR_OFF*D552
+[STOP] turning right
+[TEACHER HEARD] [unk]
+[MUSIC VOICE] right
+[HEAD VOICE] look right
+[HEAD] -> HEAD_RIGHT
+[STOP] right
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] send that looking right
+[HEAD VOICE] centre
+[STOP] cinder
+[MUSIC VOICE] send up
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[HEAD] -> TALK_ON
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD] -> TALK_OFF
+[STOP] centering hirsch
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[STOP PARTIAL] stop
+[ARO] Stop command
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[MUSIC] Stopped
+[VOICE DIAG] TX: @VOICE_DIAG,1795242241,STOP*BDB3
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242241,STOP,MOTOR_OFF*ED1D
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+=====
+OC114_PI_INTEGRATION/OC149_FINAL_VOICE_SAFETY_TEST.txt
+[MUSIC] Stop button ready on GPIO27
+Loading Vosk...
+Vosk ready
+[ESP] Connected: /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00
+[DIAGNOSTIC] Receiver thread started
+[V53] Face tracking worker started
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[ARO] Waiting for wake word: Aro
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[HEAD VOICE] left
+[DRIVE ACK] Driving disabled.
+[STOP] you left
+[STOP] driving mode disabled
+[HEAD VOICE] look left
+[HEAD] -> HEAD_LEFT
+[STOP] luke left
+[STOP] look right
+[MUSIC VOICE] look right
+[HEAD VOICE] look right
+[HEAD] -> HEAD_RIGHT
+[HEAD VOICE] look up
+[HEAD] -> HEAD_UP
+[STOP] look up
+[HEAD VOICE] look down
+[HEAD] -> HEAD_DOWN
+[STOP] you know
+[STOP] new center
+[HEAD VOICE] look centre
+[HEAD] -> HEAD_CENTER
+[TEACHER HEARD] [unk]
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] aero driving mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll driving more on
+[STOP] driving mode enabled
+[STOP] for one
+[TEACHER HEARD] [unk]
+[HEAD VOICE] forward
+[ARO DRIVE DEMO] FORWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'FORWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242830,FORWARD*ABE3
+[DRIVE ACK] Forward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242830,FORWARD,MOTOR_OFF*641D
+[STOP] forward
+[STOP] moving forward
+[MUSIC VOICE] the but
+[STOP] that would
+[TEACHER HEARD] mode
+[HEAD VOICE] backward
+[ARO DRIVE DEMO] BACKWARD - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'BACKWARD', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242840,BACKWARD*A414
+[DRIVE ACK] Backward demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242840,BACKWARD,MOTOR_OFF*9D37
+[STOP] that would
+[STOP] moving backward
+[STOP] lift
+[HEAD VOICE] left
+[ARO DRIVE DEMO] LEFT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'LEFT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795242849,LEFT*608B
+[DRIVE ACK] Left turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795242849,LEFT,MOTOR_OFF*BA63
+[STOP] left
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] TIMEOUT EXPIRED
+[STOP] turning left
+[STOP] right
+[STOP] right
+[MUSIC VOICE] right
+[HEAD VOICE] right
+[DRIVE ACK] Driving disabled.
+[STOP] driving mode disabled
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[STOP] it'll
+[MUSIC VOICE] iraq
+[HEAD VOICE] arrow
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[TEACHER HEARD] [unk] off
+[MUSIC VOICE] they don't
+[HEAD VOICE] aero
+[STOP] you know
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD] -> TALK_ON
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD] -> TALK_OFF
+[STOP] mama someone they mean sick ago on what what to collect the gotta go to me
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] guiding more on
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving mode on
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[TEACHER HEARD] [unk] mode on
+[HEAD VOICE] driving mode on
+[ARO DRIVE MODE] AMBIGUOUS ACTIVATION REJECTED - say 'aro drive mode on'
+[DRIVE ACK] Say the robot name first.
+[DRIVE ACK] Text only: Say the robot name first.
+[STOP] driving more on
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[TEACHER HEARD] [unk]
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero go mode on
+[MUSIC VOICE] it'll grow more on
+[STOP] it'll grow more on
+[HEAD] -> TALK_OFF
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+[STOP] driving is disabled
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[MUSIC VOICE] it'll
+[HEAD VOICE] aero
+[STOP] it'll
+[HEAD] -> TALK_ON
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD] -> TALK_OFF
+[STOP] carly rae more on former someone see to go on over to coma the gotta get new page
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[TEACHER HEARD] mode on
+[HEAD VOICE] mode on
+[STOP] dr more on
+[MUSIC VOICE] or on
+[HEAD] -> TALK_ON
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[HEAD] -> TALK_OFF
+[STOP] driving is disabled
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[STOP PARTIAL] stop
+[ARO] Stop command
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795243010,STOP*E531
+[MUSIC] Stopped
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795243010,STOP,MOTOR_OFF*380F
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[WAKE PARTIAL] aero
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[HEAD] -> TALK_ON
+[FACE TRACK TEST] TRACK_LEFT
+[HEAD] -> TRACK_LEFT
+[HEAD] -> TALK_OFF
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[TEACHER HEARD] mode on [unk]
+[TEACHER HEARD] mode on
+[HEAD VOICE] aero drive mode on
+[ARO DRIVE MODE] DEMO ENABLED - 30s - MOTOR OFF
+[DRIVE ACK] Driving simulation enabled.
+[STOP] it'll grow more one
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[STOP] driving mode enabled
+[STOP] right
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[FACE TRACK TEST] TRACK_RIGHT
+[HEAD] -> TRACK_RIGHT
+[MUSIC VOICE] right
+[HEAD VOICE] right
+[ARO DRIVE DEMO] RIGHT - MOTOR OFF, NO COMMAND SENT
+[INTEGRATION] {'action': 'RIGHT', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795243041,RIGHT*DD2E
+[DRIVE ACK] Right turn demo.
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795243041,RIGHT,MOTOR_OFF*3EC6
+[STOP] right
+[FACE TRACK TEST] TRACK_DOWN
+[HEAD] -> TRACK_DOWN
+[STOP] turning right
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[STOP] stop
+[ARO] Stop command
+[ARO DRIVE MODE] DISABLED
+[ARO DRIVE MODE] DISABLED
+[INTEGRATION] {'action': 'STOP', 'mode': 'SIMULATION', 'hardware_tx': False, 'motor_output': False}
+[VOICE DIAG] TX: @VOICE_DIAG,1795243046,STOP*1177
+[MUSIC] Stopped
+[MUSIC] Stopped
+[VOICE DIAG] ACK: @VOICE_DIAG_ACK,1795243046,STOP,MOTOR_OFF*ABDE
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[ARO DRIVE MODE] DISABLED
+[MUSIC] Stopped
+[ARO] Gemini Live OFF
+[TEACHER] Reset to Normal Mode
+[ARO] Wake lockout 2s
+[ARO] Waiting for wake word: Aro
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[FACE TRACK TEST] TRACK_UP
+[HEAD] -> TRACK_UP
+[FACE TRACK TEST] HEAD_CENTER
+[HEAD] -> HEAD_CENTER
+[WAKE PARTIAL] aro
+[ARO] Wake detected
+[ARO DRIVE MODE] DISABLED
+[ARO] Gemini Live ON
+[HEAD] -> TALK_ON
+[HEAD] -> TALK_OFF
+=====
+OC90_INTEGRATED/OC111_NEGATIVE_TESTS.txt
+UART READY
+TEST: INVALID CRC
+RX: VOICE_DIAG_REJECT
+INVALID CRC PASS
+TEST: INVALID ACTION
+RX: VOICE_DIAG_REJECT
+INVALID ACTION PASS
+TEST: VALID STOP DIAGNOSTIC
+RX: @VOICE_DIAG_ACK,1795233612,STOP,MOTOR_OFF*F09B
+VALID STOP DIAGNOSTIC PASS
+TEST: DUPLICATE REQUEST
+RX: VOICE_DIAG_DUPLICATE_OR_STALE
+DUPLICATE REQUEST PASS
+=== OC111 NEGATIVE TESTS PASS 4/4 ===
+=====
+OC90_INTEGRATED/OC112_LINK_FAILURE.txt
+WAITING FOR LINK FAILURE...
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2a (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037ac76
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+TFT FACE READY
+IP = 192.168.4.1
+==============================
+ESP32-S3 READY
+RGB LED = OFF
+MANUAL WALL = 20CM
+AUTO WALL = 20CM
+SIDE CLEAR = 35CM
+AUTO TURN = 180 DEG
+Open 192.168.4.1
+==============================
+UART -> C_HELLO,716132050
+V22_2_S3 HELLO MOTOR OFF id=716132050
+UART -> C_HELLO,917088799
+V22_2_S3 HELLO MOTOR OFF id=917088799
+UART -> C_HELLO,2574826774
+V22_2_S3 HELLO MOTOR OFF id=2574826774
+TX: @VOICE_DIAG,1795234038,STOP*25C1
+RX: VOICE_DIAG_BLOCKED
+=== OC112 LINK FAILURE TEST PASS ===
+=====
+OC90_INTEGRATED/OC113_RECOVERY.txt
+WAITING FOR UART RECOVERY...
+V22_2_S3 SESSION READY MOTOR OFF
+ESP1 -> V27_8 SESSION READY MOTOR OFF / DIAGNOSTIC ONLY
+V22_2_S3 PONG OK seq=1
+UART RECOVERY PASS
+@VOICE_DIAG_ACK,1795238063,FORWARD,MOTOR_OFF*9417
+FORWARD PASS
+@VOICE_DIAG_ACK,1795238064,BACKWARD,MOTOR_OFF*F9B1
+BACKWARD PASS
+@VOICE_DIAG_ACK,1795238065,LEFT,MOTOR_OFF*4FA7
+LEFT PASS
+@VOICE_DIAG_ACK,1795238066,RIGHT,MOTOR_OFF*56C7
+RIGHT PASS
+@VOICE_DIAG_ACK,1795238067,STOP,MOTOR_OFF*4819
+STOP PASS
+=== OC113 RECOVERY PASS 5/5 ===
+

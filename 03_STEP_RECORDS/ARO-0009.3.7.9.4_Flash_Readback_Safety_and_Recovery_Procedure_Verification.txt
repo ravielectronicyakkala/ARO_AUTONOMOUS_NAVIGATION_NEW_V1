@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.4
+NAME: Flash Readback Safety and Recovery Procedure Verification
+DATE: 2026-12-07 18:42:06
+OBJECTIVE: Confirm physical safety conditions and review controlled ESP1 readback recovery procedure
+LOCATION: Physical robot and laptop
+COMMAND: Manual safety and recovery checklist
+OUTPUT: User confirmed 9/9 checklist items. Motor battery disconnected; bench supply disconnected; E-STOP engaged; motor supply physically isolated; wheels lifted; logic power active; BOOT and EN buttons accessible; recovery readiness and technician supervision confirmed. Proposed recovery includes normal boot restoration, UART heartbeat and motor-off verification. Recovery not yet practically tested. Controller reset approval not yet granted. No flash write, erase, upload or motor activation performed.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.5 Controlled ESP1 Reset and Readback Authorization

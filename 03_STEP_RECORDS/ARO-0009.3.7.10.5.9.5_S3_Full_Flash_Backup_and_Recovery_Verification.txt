@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.10.5.9.5
+NAME: S3 Full Flash Backup and Recovery Verification
+DATE: 2026-12-07 20:16:03
+OBJECTIVE: Read and preserve current S3 flash without firmware modification
+LOCATION: Raspberry Pi and Laptop E Drive
+COMMAND: esptool flash-id; read-flash 0x000000 0x1000000; service recovery; SCP; SHA256 verification
+OUTPUT: ESP32-S3 rev0.2; Flash 16MB; PSRAM 8MB; Full readback 16777216 bytes in 122.1 seconds; Pi backup /home/airobat/ARO_S3_READBACK_20261207_Pu5Op7/S3_FULL_16MB.bin; SHA256 cff6aab7678e59896ef63202fc3b097ed6a7341cd977b0cf00d3927d205285c4; Laptop SHA256 exact match; SCP exit 0; USB recovery PASS; UART ENC 24/24 and PONG 6/6 PASS; Voice initially FAIL then user confirmed PASS 5/5; Face tracking initially FAIL then user confirmed PASS 7/7; Initial fault causes unconfirmed; No firmware write or erase; No Pi or ESP1 reset; Motor activation not authorized; Restore test and current application identity pending
+RESULT: PASS
+CHANGED FILES: Pi and laptop S3 backup files; Voice service temporarily stopped and restored
+NEXT STEP: ARO-0009.3.7.10.6.1 Offline S3 Partition Table Verification

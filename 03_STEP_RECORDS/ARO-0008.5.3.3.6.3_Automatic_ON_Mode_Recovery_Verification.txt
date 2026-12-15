@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.6.3
+NAME: Automatic ON Mode Recovery Verification
+DATE: 2026-12-07 07:29:54
+OBJECTIVE: Verify automatic search recovery after simulated serial reconnection
+LOCATION: /home/airobat/aro_auto_search_recovery_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_recovery_test.py
+OUTPUT: 7/8 PASS, 1 FAIL. AUTOMATIC SEARCH RECOVERY failed. Command history: TRACK_STOP, FACE_SEARCH_UP, TRACK_STOP. Worker search_up_sent remains set after reconnection. ON mode preserved but search not restarted. OFF mode preserved and blocks search after reconnect. Test script SHA256 matched: 1e10a23aeef44bd3faddf791c93d8ef26d782cc788ba461a0409795d42a264b0. No real serial port, hardware or service restart.
+RESULT: FAIL
+CHANGED FILES: Recovery test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.4 - Automatic Recovery Bug Fix

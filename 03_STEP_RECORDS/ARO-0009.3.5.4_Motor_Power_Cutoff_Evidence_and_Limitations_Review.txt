@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.5.4
+NAME: Motor Power Cutoff Evidence and Limitations Review
+DATE: 2026-12-07 14:53:54
+OBJECTIVE: Review cutoff evidence and reset behavior
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Review corrected no-load measurements and user-confirmed reset behavior
+OUTPUT: Relay output to GND: released 12V, pressed 0V, reset immediately restores 12V. Earlier reset reading of 0V corrected by user. No-load hardware cutoff reported PASS. Separate manual power re-enable is absent. Automatic motor restart prevention remains unverified. GPIO23 enable protection, loaded cutoff and cutoff response time require independent validation. Evidence review completed only. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.6 GPIO23 Enable Cutoff Verification

@@ -1,0 +1,115 @@
+﻿=====
+/home/airobat/ARO_MOTOR_BENCH_RESULTS.txt
+ARO MOTOR BENCH TEST RESULTS
+Date: 2026-11-16
+
+Forward:  PASS - 248ms
+Backward: PASS - 248ms
+Left:     PASS - 248ms
+Right:    PASS - 248ms
+
+Scope: FNIRSI 1013D
+Motor supply: 12V
+Current limit: 1.0A
+Wheels: Lifted on stand
+
+Final state:
+E-STOP PRESSED
+12V SUPPLY OFF
+GPIO23 0V
+MOTORS STOPPED
+
+Note: Bench pulse tests only.
+Floor driving and sustained-load safety not yet verified.
+
+POST-BOOT SAFETY STATUS:
+GPIO23: 0V
+used=0 release=1 active=0
+samples=3/3 locked=1 latched=0 mask=1
+Firmware: MOTOR_OFF_EXPECTED
+
+Note: No BENCH_RECOVER or motor pulse was sent
+during this boot safety check.
+
+FLOOR FORWARD TEST
+Date: 2026-11-16
+Movement: PASS - moved forward and stopped
+GPIO23 enable pulse: 248ms
+Bench supply current limit: 1.0A
+Current limit triggered: NO
+Cliff sensors: Recovered, safe before pulse
+Final GPIO23: 0V
+Final motors: STOPPED
+Result: CONTROLLED FORWARD FLOOR PULSE PASS
+Note: Sustained driving and other floor directions not yet verified.
+=====
+/home/airobat/ARO_MOTOR_TEST_SUMMARY_20261123_191055.txt
+ARO EXPO V1 - MOTOR TEST SUMMARY
+
+Previously reported / observed:
+- Motor ESP32 UART communication: PASS
+- STOP command response: PASS
+- PING/PONG repeated test: PASS
+- Continuous heartbeat: PASS
+- USB disconnect detection: PASS
+- Drive Mode disabled on heartbeat failure: PASS
+- Python syntax validation: PASS
+- 250ms GPIO23 cutoff: previously reported oscilloscope test
+- E-STOP motor cutoff: previously reported test
+
+Pending:
+- Heartbeat task lifecycle cleanup
+- Serial port conflict resolution
+- Independent hardware safety validation
+- Physical motor movement test
+
+IMPORTANT:
+This summary is reconstructed from previous test outputs.
+It is not a substitute for original test logs.
+Motor lockout must remain active.
+=====
+/home/airobat/ARO_MOTOR_TEST_SUMMARY_20261123_191241.txt
+ARO EXPO V1 - MOTOR TEST SUMMARY
+
+Previously reported / observed:
+- Motor ESP32 UART communication: PASS
+- STOP command response: PASS
+- PING/PONG repeated test: PASS
+- Continuous heartbeat: PASS
+- USB disconnect detection: PASS
+- Drive Mode disabled on heartbeat failure: PASS
+- Python syntax validation: PASS
+- 250ms GPIO23 cutoff: previously reported oscilloscope test
+- E-STOP motor cutoff: previously reported test
+
+Pending:
+- Heartbeat task lifecycle cleanup
+- Serial port conflict resolution
+- Independent hardware safety validation
+- Physical motor movement test
+
+IMPORTANT:
+This summary is reconstructed from previous test outputs.
+It is not a substitute for original test logs.
+Motor lockout must remain active.
+=====
+/home/airobat/ARO_MOTOR_TEST_SUMMARY_20261123_191346.txt
+ARO MOTOR TEST SUMMARY
+UART STOP: PASS
+PING/PONG: PASS
+Continuous heartbeat: PASS
+USB disconnect detection: PASS
+Drive Mode failure disable: PASS
+Python syntax: PASS
+250ms cutoff: Previously reported
+E-STOP cutoff: Previously reported
+
+PENDING:
+Heartbeat cleanup
+Serial conflict fix
+Independent hardware safety validation
+Physical motor test
+
+Original terminal logs may not be available.
+Motor lockout remains active.
+

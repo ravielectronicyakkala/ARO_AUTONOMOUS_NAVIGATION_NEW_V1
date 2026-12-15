@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.5
+NAME: BNO055 IMU Telemetry Availability Verification
+DATE: 2026-12-07 10:32:43
+OBJECTIVE: Verify recent BNO055 IMU telemetry availability
+LOCATION: Raspberry Pi via SSH
+COMMAND: tail -n 1000 telemetry log and filter IMU BNO055 HEADING ROLL PITCH
+OUTPUT: 2026-12-07 10:32:17; No matching IMU telemetry records found in latest 1000 log records; BNO055 functionality NOT VERIFIED; Root cause unknown; No firmware changes or restart performed.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.6 BNO055 telemetry generation source inspection

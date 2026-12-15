@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.11.1
+NAME: LiDAR Hardware Connection Preparation
+DATE: 2026-12-07 11:25:03
+OBJECTIVE: Capture USB device baseline before connecting LiDAR
+LOCATION: Raspberry Pi via SSH
+COMMAND: lsusb and serial device mapping inspection
+OUTPUT: ESP1 CP210x USB ID10c4:ea60 mapped ttyUSB0; ESP32-S3 USB ID303a:1001 mapped ttyACM0; PCM2902 audio ID08bb:2902 present; serial by-id mappings available; LiDAR not connected; baseline verification PASS; LiDAR functionality NOT TESTED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.11.2 LiDAR Physical Connection and USB Identification

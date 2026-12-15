@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.2
+NAME: Existing Sensor Telemetry Interface Inspection
+DATE: 2026-12-07 10:28:51
+OBJECTIVE: Identify existing sensor telemetry and odometry software interfaces
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep source inspection of sensor fusion, fusion map and wheel odometry Python files
+OUTPUT: aro_sensor_fusion.py and aro_wheel_odometry_V65_DEV.py read /home/airobat/aro_serial_live.jsonl; Encoder and BNO055 position estimation source found; IMU timeout 2s; Encoder gap limit 3s; Encoder baseline reset and heading calculations present; aro_fusion_map.py plots encoder and BNO055 path. Source inspection PASS only. Log existence, freshness, live sensor accuracy and runtime functionality NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.3 Existing telemetry log availability and freshness verification

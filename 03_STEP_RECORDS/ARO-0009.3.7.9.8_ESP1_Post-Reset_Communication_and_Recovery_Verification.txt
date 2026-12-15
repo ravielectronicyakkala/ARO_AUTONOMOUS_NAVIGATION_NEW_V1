@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.8
+NAME: ESP1 Post-Reset Communication and Recovery Verification
+DATE: 2026-12-07 18:53:36
+OBJECTIVE: Verify normal application communication recovery after authorized ESP1 reset
+LOCATION: Raspberry Pi via SSH
+COMMAND: Read-only service status, recent ESP1 telemetry and serial log inspection
+OUTPUT: Inspection time 2026-12-07 18:51:05. Voice and face tracker services active. ESP1 boot ID 1007945852. Encoder telemetry 24 consecutive records sequence 448-471, all four counts zero. UART PONG 6 consecutive records sequence 887-892. Latest telemetry 18:51:04. Serial log updated 18:51:04.941752946, size 643225406 bytes. Post-reset application communication recovery PASS. Active firmware identity, physical GPIO23 and PWM safety remain unverified. No additional reset, firmware write, erase or motor activation performed.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.9 Controlled ESP1 Full Flash Readback

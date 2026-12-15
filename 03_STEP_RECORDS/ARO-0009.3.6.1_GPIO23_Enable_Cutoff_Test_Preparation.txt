@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.6.1
+NAME: GPIO23 Enable Cutoff Test Preparation
+DATE: 2026-12-07 14:55:23
+OBJECTIVE: Verify preparation for independent GPIO23 enable cutoff testing
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User-confirmed safety preparation checklist
+OUTPUT: All 7/7 items confirmed: motor battery electrically disconnected; external bench supply disconnected; E-STOP engaged; wheels securely lifted; GPIO23 enable relay identified; 10k ohm pull-down resistor identified; qualified technician ready for isolated enable signal testing. Preparation only PASS. Electrical cutoff functionality and restart prevention remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.6.2 GPIO23 Enable Cutoff Test Method Review

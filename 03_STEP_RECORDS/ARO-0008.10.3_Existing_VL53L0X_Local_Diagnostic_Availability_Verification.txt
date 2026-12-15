@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.10.3
+NAME: Existing VL53L0X Local Diagnostic Availability Verification
+DATE: 2026-12-07 11:18:15
+OBJECTIVE: Verify existing ESP1 USB diagnostic interface and user permissions without opening serial port
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect ttyUSB0 device fuser serial source configuration and user groups
+OUTPUT: ttyUSB0 available; root dialout permissions; no process reported by fuser; source Serial baud115200; S3 UART115200 8N1; airobat member of dialout; serial port not opened; no reset initiated; DTR RTS reset risk remains unverified; live VL53L0X measurements NOT TESTED; interface inspection PASS only.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.10.4 Safe Local Diagnostic Method Verification

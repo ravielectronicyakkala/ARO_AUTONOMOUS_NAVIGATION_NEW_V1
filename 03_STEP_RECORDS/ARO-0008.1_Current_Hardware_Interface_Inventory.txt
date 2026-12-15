@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.1
+NAME: Current Hardware Interface Inventory
+DATE: 2026-12-06 19:29:17
+OBJECTIVE: Read-only verification of current Raspberry Pi hardware interfaces
+LOCATION: Raspberry Pi via Laptop PowerShell SSH
+COMMAND: ssh -o ConnectTimeout=10 airobat@192.168.43.91; hostname; date; lsusb; list serial and I2C interfaces
+OUTPUT: Inventory completed at 2026-12-06 18:51:54. CP210x USB UART 10c4:ea60 detected on ttyUSB0. Espressif USB JTAG 303a:1001 detected on ttyACM0. PCM2902 USB Audio Codec 08bb:2902 detected. Serial by-id mappings verified. I2C interfaces 11,13,14 detected; i2c-4 alias to i2c-11. LiDAR physically disconnected as confirmed by user. BNO055, GPS, encoders, sensor functionality and active firmware identity not verified. Motor activation not authorized.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi; local step record only
+NEXT STEP: ARO-0008.2 Current Sensor Inventory Verification

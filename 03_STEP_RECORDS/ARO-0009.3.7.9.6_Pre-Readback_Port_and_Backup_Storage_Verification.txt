@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.6
+NAME: Pre-Readback Port and Backup Storage Verification
+DATE: 2026-12-07 18:44:38
+OBJECTIVE: Verify ESP1 port mapping, detected ownership, backup storage and active services before flash readback
+LOCATION: Laptop and Raspberry Pi via SSH
+COMMAND: Get-PSDrive E; ls -l ESP1 serial interfaces; fuser; df -h; test -w; systemctl is-active
+OUTPUT: Laptop E drive free 148818055168 bytes. Raspberry Pi available storage 26G, usage 54 percent. CP2102 by-id maps to ttyUSB0. No port owner detected by unprivileged fuser. Home directory writable. Voice and face tracker services both active. Storage sufficient. Exclusive serial availability still requires final verification. No controller reset or flash readback performed.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.7 Final Port Availability and ESP1 Flash Identification

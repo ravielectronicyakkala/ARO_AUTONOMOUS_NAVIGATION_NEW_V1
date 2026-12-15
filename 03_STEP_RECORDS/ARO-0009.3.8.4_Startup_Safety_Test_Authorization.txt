@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.8.4
+NAME: Startup Safety Test Authorization
+DATE: 2026-12-07 22:08:47
+OBJECTIVE: Record explicit authorization for supervised ESP1 logic-only reset safety testing
+LOCATION: Robot Hardware and Laptop
+COMMAND: Startup safety authorization checklist 8 items
+OUTPUT: User confirmed 8/8 PASS; ESP1 logic-only reset testing authorized under technician supervision; Motor battery and bench supply disconnected; E-STOP engaged; Motor drivers physically isolated from motor power; Oscilloscope monitoring required; Stop testing on unexpected signals; Firmware upload erase unlock and motor commands prohibited; Raspberry Pi and S3 restart NOT AUTHORIZED; Motor activation NOT AUTHORIZED; Actual startup waveform measurements pending
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.5 ESP1 Logic-only Reset Signal Measurement

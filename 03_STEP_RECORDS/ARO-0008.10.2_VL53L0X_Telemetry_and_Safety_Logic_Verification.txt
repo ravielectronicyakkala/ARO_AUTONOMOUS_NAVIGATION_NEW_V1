@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.10.2
+NAME: VL53L0X Telemetry and Safety Logic Verification
+DATE: 2026-12-07 11:16:35
+OBJECTIVE: Verify four ToF sensor safety logic and telemetry interfaces
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect ESP1 source lines1170-1390 and 1630-1675
+OUTPUT: Four VL53L0X sensors have initialization mux range validity timeout stale data cliff threshold and complete cycle checks; cycle timeout450ms; sensor faults invoke safetyLatch; unsafe scheduler condition invokes motorsOff; local USB Serial SENSOR_DIAG every500ms includes RL RR FL FR; inspected S3 UART telemetry transmits ENC_V65 but no ToF distance data; source inspection PASS only; live sensor functionality active firmware identity and physical motor cutoff NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.10.3 Existing VL53L0X Local Diagnostic Availability Verification

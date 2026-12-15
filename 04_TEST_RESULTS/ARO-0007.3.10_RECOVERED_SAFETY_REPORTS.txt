@@ -1,0 +1,189 @@
+﻿=====
+ARO_BACKUPS/V62_HARDWARE_SAFETY_PASS_20261107/TEST_REPORT.txt
+ARO AI ROBOT ΓÇö V62 MOTOR-OFF HARDWARE SAFETY REPORT
+Date: 2026-11-07
+
+ESP1 V62 firmware upload and flash verification: PASS
+Battery voltage: 12.35ΓÇô12.43 V
+Sensors safe: 1
+Recovery stability: 3/3
+UART session: 1
+UART ping: 1
+
+LEFT90 WEB UART TEST:
+V21C PENDING SIMULATION, MOTOR OFF
+V22_2_S3 RX C_REJECT,SAFETY_LOCK
+UART -> STOP
+V22_2_S3 REJECT -> STOP MOTOR OFF
+V27_8 STOP RECEIVED MOTOR OFF / LOCKOUT
+V21B ESP1 STOP CONFIRMED
+
+SAFETY:
+latched=1 locked=1 pulse=0
+12V motor driver power physically disconnected.
+Real motor turning NOT TESTED.
+GPIO23/PWM electrical output not independently verified.
+
+ESP1 V62 source SHA256:
+49445cba2a214ebf6d2361f97c4f17bd2878c09ecb54bfcf8b8987df8baa2240
+
+Pre-V62 full flash backup SHA256:
+6ca378718768aee8b72265f3664e18ebaec9e734fe34b0ec6e38f882e65aaef8
+
+V58 Voice and V61 Face Tracking left running.
+S3 V62 development firmware NOT uploaded.
+=====
+ARO_BACKUPS/V63_GPIO_SAFETY_PASS_20261107/TEST_REPORT.txt
+ARO ROBOT ΓÇö V63 GPIO STATIC VOLTAGE SAFETY TEST
+Date: 2026-11-07
+
+ESP1 GPIO23 MOTOR ENABLE = 0V PASS
+ESP1 GPIO25 PWM1 = 0V PASS
+ESP1 GPIO26 PWM2 = 0V PASS
+ESP1 GPIO18 PWM3 = 0V PASS
+ESP1 GPIO19 PWM4 = 0V PASS
+
+All five outputs measured at 0V with multimeter.
+
+TEST CONDITIONS:
+12V motor driver power OFF.
+ESP1 USB power ON.
+Safety lock ACTIVE.
+Motor output authorization disabled.
+
+LIMITATIONS:
+Static DC voltage test only.
+Short PWM pulses not ruled out by multimeter.
+No real motor movement performed.
+No V63 firmware uploaded.
+
+V58 Voice and V61 Face Tracking unchanged.
+=====
+ARO_ESP1_V93_CUTOFF_DEV/V93_VERIFICATION_REPORT.txt
+V93 VERIFICATION REPORT
+Baseline compilation: PASS
+Source integrity: PASS
+Motor output disabled: PASS
+550ms offline logic: PASS 5/5
+550ms ESP32 timer validation: PENDING
+Independent hardware cutoff: PENDING
+Real motor authorization: NOT APPROVED
+=====
+ARO_EXPO_V1_INTEGRATION_20261120_155154/OC67_RUNTIME_SAFETY_SUMMARY.txt
+=== RUNTIME SAFETY SUMMARY ===
+=== SENSOR STATUS ===
+[ESP1] V82 SENSOR_DIAG state=0 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=186 RR=141 FL=154 FR=192
+[ESP1] V82 SENSOR_DIAG state=0 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=143 FL=134 FR=186
+[ESP1] V82 SENSOR_DIAG state=0 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=144 FL=153 FR=190
+[ESP1] V82 SENSOR_DIAG state=0 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=186 RR=144 FL=150 FR=193
+[ESP1] V82 SENSOR_DIAG state=0 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=187 RR=142 FL=153 FR=189
+[ESP1] V82 SENSOR_DIAG state=0 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=189 RR=147 FL=140 FR=188
+[ESP1] V82 SENSOR_DIAG state=0 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=190 RR=145 FL=134 FR=186
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=0 cliff=0 battery=0 tilt=1 safe=0 locked=1 latched=0 pulse=0 RL=0 RR=0 FL=0 FR=0
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=183 RR=143 FL=134 FR=183
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=184 RR=144 FL=137 FR=185
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=140 FL=154 FR=190
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=142 FL=152 FR=188
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=189 RR=144 FL=134 FR=190
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=190 RR=143 FL=151 FR=193
+[ESP1] V82 SENSOR_DIAG state=2 mask=00 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=190 RR=144 FL=131 FR=186
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=186 RR=141 FL=155 FR=188
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=186 RR=144 FL=138 FR=186
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=187 RR=141 FL=153 FR=192
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=187 RR=146 FL=139 FR=186
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=144 FL=136 FR=187
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=189 RR=142 FL=153 FR=190
+[ESP1] V82 SENSOR_DIAG state=2 mask=01 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=189 RR=147 FL=134 FR=182
+[ESP1] V82 SENSOR_DIAG state=2 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=186 RR=145 FL=135 FR=184
+[ESP1] V82 SENSOR_DIAG state=2 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=187 RR=143 FL=153 FR=194
+[ESP1] V82 SENSOR_DIAG state=2 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=145 FL=134 FR=160
+[ESP1] V82 SENSOR_DIAG state=2 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=189 RR=145 FL=136 FR=188
+[ESP1] V82 SENSOR_DIAG state=2 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=190 RR=141 FL=153 FR=190
+[ESP1] V82 SENSOR_DIAG state=2 mask=03 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=190 RR=142 FL=151 FR=191
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=184 RR=144 FL=154 FR=194
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=187 RR=144 FL=131 FR=183
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=187 RR=146 FL=150 FR=189
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=141 FL=152 FR=192
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=188 RR=143 FL=152 FR=192
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=189 RR=147 FL=137 FR=185
+[ESP1] V82 SENSOR_DIAG state=2 mask=07 cycle=1 cliff=1 battery=1 tilt=1 safe=1 locked=1 latched=0 pulse=0 RL=192 RR=146 FL=137 FR=184
+=== LINK AND SESSION STATUS ===
+[S3] UART -> C_HELLO,2445328309
+[S3] V22_2_S3 HELLO MOTOR OFF id=2445328309
+[S3] UART -> C_HELLO,3910511669
+[S3] V22_2_S3 HELLO MOTOR OFF id=3910511669
+[S3] UART -> C_HELLO,146660967
+[S3] V22_2_S3 HELLO MOTOR OFF id=146660967
+=== FAULT AND WARNING CHECK ===
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+[ESP1] V88 FIRST_LATCH_REASON=NONE
+=== SAFETY STATUS ===
+     34 [ESP1] V82 SAFETY_STATUS latched=0 locked=1 pulse=0 MOTOR_OFF
+=== MOTOR OFF CONFIGURATION ===
+{
+    "mode": "SIMULATION",
+    "hardware_tx_enabled": false,
+    "motor_control_enabled": false,
+    "esp32_s3": {
+        "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00",
+        "baudrate": 115200
+    },
+    "esp1": {
+        "port": "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0",
+        "baudrate": 115200,
+        "diagnostic_only": true
+    }
+}
+=== OC67 COMPLETE ===
+=====
+ARO_EXPO_V1_INTEGRATION_20261120_155154/SAFETY_APPROVAL_RECORD.txt
+Integrated safety approval: USER CONFIRMED
+Independent cutoff: REPORTED PASS
+550ms cutoff: REPORTED PASS
+Firmware identity: SPECIALIST RECORD REQUIRED
+Motor control: SIMULATION ONLY
+=====
+ARO_EXPO_V1_INTEGRATION_20261120_155154/SAFETY_READINESS_REVIEW.txt
+STEP 419.4: REVIEW COMPLETE
+S3 V93 source SHA256: PASS
+ESP1 V93 source SHA256: PASS
+Flashed firmware identity: UNVERIFIED
+Independent cutoff: REPORTED PASS
+550ms cutoff: REPORTED PASS
+Independent hardware validation: PENDING
+Motor activation: NOT AUTHORIZED
+Operating mode: SIMULATION ONLY
+

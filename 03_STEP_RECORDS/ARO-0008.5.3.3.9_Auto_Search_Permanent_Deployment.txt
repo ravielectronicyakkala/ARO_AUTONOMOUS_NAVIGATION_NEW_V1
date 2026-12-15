@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.9
+NAME: Auto Search Permanent Deployment
+DATE: 2026-12-07 08:16:29
+OBJECTIVE: Permanently deploy verified voice auto search ON OFF software
+LOCATION: Laptop and Raspberry Pi
+COMMAND: SHA256 verification; persistent systemd drop-in creation; temporary drop-in removal; daemon-reload; service and journal verification
+OUTPUT: Original and backup SHA256 MATCH. Development SHA256 c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16 MATCH. Persistent configuration creation PASS. Temporary configuration removed. Effective ExecStart verified. Service enabled and active. PID 16966 unchanged. NRestarts=0. Result=success. No error-priority journal entries in final 5 minutes. Previous live functional tests PASS. Actual reboot startup and live USB recovery NOT TESTED. Independent motor safety NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: /etc/systemd/system/aro-voice-v2.service.d/zz-aro-auto-search.conf created. Temporary runtime drop-in removed. Original source and configuration preserved. No service restart, firmware upload or Pi reboot during permanent deployment.
+NEXT STEP: ARO-0008.5.3.3.10 - Final Laptop Backup

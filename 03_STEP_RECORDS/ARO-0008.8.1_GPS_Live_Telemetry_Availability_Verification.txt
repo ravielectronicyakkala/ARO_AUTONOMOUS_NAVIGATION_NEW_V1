@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.8.1
+NAME: GPS Live Telemetry Availability Verification
+DATE: 2026-12-07 11:02:28
+OBJECTIVE: Check existing telemetry log for GPS messages
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect last2000 JSONL records using GPS keyword filter
+OUTPUT: 2026-12-07 11:01:53; no matching GPS telemetry messages found; GPS fix satellite count and module functionality NOT VERIFIED; absence of GPS messages does not establish hardware failure.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.8.2 Existing S3 GPS Web Interface Verification

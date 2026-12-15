@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.5.2
+NAME: Independent Motor Power Cutoff Test Method Review
+DATE: 2026-12-07 14:31:35
+OBJECTIVE: Review safe cutoff test method and hardware independence
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted test method and wiring review
+OUTPUT: Reported checklist 8/8 confirmed. Technician confirmed hardware wiring independence from software. E-STOP controls motor supply cutoff between battery and BTS7960 drivers and separate GPIO23 enable cutoff. Raspberry Pi remains powered independently of E-STOP. ESP32 controllers receive USB 5V from Pi. Pi has separate power switch and GPIO shutdown push button. Safe test load and supply selected by technician. Motor isolation and measurement points reported confirmed. Review PASS only. Detailed test parameters and actual voltage measurements not supplied. Functional cutoff and restart prevention remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.5.3 Independent Motor Power Cutoff Functional Verification

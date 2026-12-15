@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.10
+NAME: Auto Search Final Laptop Backup
+DATE: 2026-12-07 08:23:01
+OBJECTIVE: Preserve verified source code regression tests and live test logs
+LOCATION: Laptop E drive and Raspberry Pi
+COMMAND: Backup folder creation; SCP source and test scripts; filtered journal export; SCP log transfer; Get-FileHash SHA256
+OUTPUT: 8 of 8 files copied and SHA256 hashes matched. Source files 3/3. Regression test scripts 4/4. Live test log 1/1, 454 lines, 30012 bytes. Final development SHA256 c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Backup restore NOT TESTED. Actual reboot startup and live USB recovery NOT TESTED. Independent motor safety NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\06_BACKUPS\ARO_AUTO_SEARCH_FINAL_20261207; Pi filtered log export created. No source or firmware modifications.
+NEXT STEP: Optional Web Control decision followed by Project Master and Handover Update

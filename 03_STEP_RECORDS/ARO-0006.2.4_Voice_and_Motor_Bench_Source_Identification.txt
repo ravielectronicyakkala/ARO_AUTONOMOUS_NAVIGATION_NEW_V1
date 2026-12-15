@@ -1,0 +1,10 @@
+﻿STEP: ARO-0006.2.4
+NAME: Voice and Motor Bench Source Identification
+DATE: 2026-12-06 16:20:12
+OBJECTIVE: Preserve previous voice drive, UART and motor bench source identification
+LOCATION: Windows Laptop E Drive
+COMMAND: Review 179 source paths in navigation shortlist
+OUTPUT: Voice candidates: aro_live_VOICE_DRIVE_DEV.py, aro_simple_drive.py, aro_integration_adapter.py, aro_audio_router_dev.py, aro_voice_uart_diag.py, aro_esp32_motor_adapter.py, test_aro_offline_regression.py. Motor candidates: ARO_MOTOR_BENCH_V1, V2_SAFE_DEV, MOTOR_INTEGRATION_V3, V67-V70 motor bench, V88 real motor bench and UART guard. Historical backup names OC120, OC129, OC139, OC151, V70, V73 and V74 identified. Actual source contents and historical test results not yet verified.
+RESULT: PASS
+CHANGED FILES: None - identification record only
+NEXT STEP: ARO-0006.3 Final Discovery Record and Master Update

@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.9.6.5
+NAME: ESP1 Successful Full Flash Readback and Recovery
+DATE: 2026-12-07 19:16:32
+OBJECTIVE: Record successful full ESP1 flash backup at 115200 baud and normal communication recovery
+LOCATION: Raspberry Pi and Laptop PowerShell
+COMMAND: Substeps .1 SSH connection; .2 guarded esptool read-flash 0x000000 0x400000 at 115200 baud; .3 read-only communication recovery verification; .4 SSH exit
+OUTPUT: ESP32-D0WD-V3 revision 3.1. Esptool 5.6.0. Full flash readback PASS at 115200 baud. Read 4194304 bytes in 373.1 seconds at 89.9 kbit/s. Backup file /home/airobat/ARO_ESP1_READBACK_115200_20261207_yqN0Qw/ESP1_FULL_4MB.bin. File permission 600. SHA256 d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842. Hard reset via RTS reported. Recovery inspection 2026-12-07 19:12:56. Voice and face tracker services active. New ESP1 boot ID 3389838. Encoder sequence 168-183, 16 consecutive records, all counts zero. PONG sequence 1340-1343, 4 consecutive records. Log updated 19:12:56.339331952, size 643544011 bytes. Communication recovery PASS. Original 460800 baud failure cause remains unconfirmed. No firmware write, erase or motor activation performed. Laptop backup, active firmware identity, restore verification and physical motor output safety pending.
+RESULT: PASS
+CHANGED FILES: Protected Raspberry Pi full flash backup and laptop step record
+NEXT STEP: ARO-0009.3.7.9.10 Laptop Flash Backup Transfer and SHA256 Verification

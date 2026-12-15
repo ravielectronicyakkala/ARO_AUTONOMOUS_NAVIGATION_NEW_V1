@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.8
+NAME: Auto Search Live Deployment and Testing
+DATE: 2026-12-07 08:12:30
+OBJECTIVE: Verify voice auto search ON OFF and normal face tracking
+LOCATION: Laptop and Raspberry Pi
+COMMAND: Temporary systemd deployment; service restart; physical tests; journalctl verification
+OUTPUT: Offline regression 46/46 PASS. Development SHA256 c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. PID 16966. Startup STOP PASS. Default OFF 60s PASS. Voice ON 08:02:44 PASS. Voice OFF 08:03:55 PASS. Scan stopped and did not restart within 60s. Face tracking LEFT RIGHT UP DOWN PASS. Filtered logs show no errors. Previous record save failed due to execution policy. Process RemoteSigned correction PASS. Battery disconnected. E-STOP engaged. Wheels lifted. Live USB recovery NOT TESTED. Independent motor safety NOT VERIFIED. Permanent deployment NOT DONE.
+RESULT: PASS
+CHANGED FILES: Temporary systemd drop-in created. Voice service restarted. Original source preserved. No firmware upload.
+NEXT STEP: ARO-0008.5.3.3.9 - Permanent Deployment subject to user approval

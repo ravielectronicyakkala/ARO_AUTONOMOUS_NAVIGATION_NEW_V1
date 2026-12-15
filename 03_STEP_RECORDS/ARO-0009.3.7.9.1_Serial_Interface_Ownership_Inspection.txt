@@ -1,0 +1,23 @@
+﻿STEP: ARO-0009.3.7.9.1
+NAME: Serial Interface Ownership Inspection
+DATE: 2026-12-07 18:34:07
+OBJECTIVE: Identify controller serial interfaces and existing process ownership before controlled flash readback
+LOCATION: Raspberry Pi
+COMMAND: Read-only ls, fuser and systemctl inspection
+OUTPUT: ESP32 DevKit CP2102 mapped to ttyUSB0. ESP32-S3 USB JTAG mapped to ttyACM0. Python PID 1464 owns ttyACM0. No ttyUSB0 owner detected by unprivileged fuser; exclusive availability remains unverified. Voice and face tracker services active. No serial port opened, service stopped or controller reset.
+=== SERIAL INTERFACES ===
+lrwxrwxrwx  1 root root        13 Dec  7 15:33 /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00 -> ../../ttyACM0
+lrwxrwxrwx  1 root root        13 Dec  7 15:33 /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 -> ../../ttyUSB0
+crw-rw----+ 1 root plugdev 166, 0 Dec  7 18:32 /dev/ttyACM0
+crw-rw----  1 root dialout 188, 0 Dec  7 15:33 /dev/ttyUSB0
+=== SERIAL PORT OWNERSHIP ===
+                     USER        PID ACCESS COMMAND
+/dev/ttyACM0:        airobat    1464 F.... python
+=== ACTIVE ROBOT SERVICES ===
+active
+active
+=== SERIAL INTERFACE INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.2 Privileged Serial Port Ownership Verification

@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.7
+NAME: Active Firmware Identity Evidence Consolidation
+DATE: 2026-12-07 18:31:17
+OBJECTIVE: Consolidate historical firmware identity evidence and outstanding verification requirements
+LOCATION: Laptop project records and Raspberry Pi historical firmware evidence
+COMMAND: Review completed firmware evidence inspection records
+OUTPUT: Historical firmware discovery, metadata collection, SHA256 repeat verification of 9 files, binary comparison and offline image analysis completed. OC352 and V92 NOV23 images match except 65 bytes associated with ELF SHA256 metadata, checksum and validation digest. Both images have valid checksums and validation hashes. Historical evidence review PASS only. Current ESP32 and ESP32-S3 flashed firmware identities remain NOT VERIFIED. Physical safety equivalence NOT VERIFIED. No controller reset, serial access, firmware upload or motor activation performed. PowerShell execution policy error resolved using Process scope RemoteSigned.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.8 Active Firmware Verification Method and Safety Review

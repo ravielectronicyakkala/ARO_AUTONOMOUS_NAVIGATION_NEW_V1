@@ -1,0 +1,19 @@
+﻿STEP: ARO-0010.4.6
+NAME: S3 Original Firmware Source and Build Identification
+DATE: 2026-12-08 19:16:47
+OBJECTIVE: Identify and verify original S3 firmware binary, source code and build configuration before sensor telemetry integration
+LOCATION: /home/airobat/ARO_TWO_LEVEL_SCAN_V3_BUILD
+COMMAND: ARO-0010.4.1 through ARO-0010.4.5 consolidated firmware inventory, binary comparison, source hash comparison, build configuration inspection and normalized source comparison
+OUTPUT: Original APP0 binary exact match PASS. Binary size 1022608 bytes. Binary SHA256 5324dbf72a5825f049beb1133b31ef3d1d9e30513a28e9a2baf66afc1a6942c9. Source SHA256 8326d4c3d2d270771e9b48979a0866f0ce00edaa261814812beba7793e55565f. Original FQBN esp32:esp32:esp32s3:FlashSize=16M,FlashMode=qio,PSRAM=opi,USBMode=hwcdc,CDCOnBoot=cdc. ESP32 Core 3.3.12. Normalized source comparison 3402/3402 lines identical, zero differences. Original source identification PASS. Independent rebuild reproducibility and live regression validation pending. No firmware upload or source modification.
+=== NORMALIZED SOURCE COMPARISON ===
+CURRENT SOURCE LINES: 3402
+BUILD SOURCE LINES: 3402
+NORMALIZED EXACT MATCH: True
+DIFF LINES: 0
+FILES MODIFIED: NONE
+FIRMWARE UPLOAD: NONE
+=== COMPARISON COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: NONE
+NEXT STEP: ARO-0010.5 Final Sensor Telemetry Firmware Preparation

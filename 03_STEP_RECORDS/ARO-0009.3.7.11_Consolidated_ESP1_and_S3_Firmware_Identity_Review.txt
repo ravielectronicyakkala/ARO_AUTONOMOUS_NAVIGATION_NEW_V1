@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.11
+NAME: Consolidated ESP1 and S3 Firmware Identity Review
+DATE: 2026-12-07 20:21:33
+OBJECTIVE: Consolidate current firmware backup identity and integrity evidence before further safety validation
+LOCATION: Laptop E Drive
+COMMAND: Review completed ESP1 and S3 flash readback and offline verification records
+OUTPUT: ESP1 full flash 4194304 bytes SHA256 d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842; ESP1 app0 size 372672 SHA256 55534cde475390150230bddd699b941d05aadf732c11408e3cdbbf1b12ff2075 exact historical V92 binary match; S3 full flash 16777216 bytes SHA256 cff6aab7678e59896ef63202fc3b097ed6a7341cd977b0cf00d3927d205285c4; S3 app0 size 1022608 SHA256 5324dbf72a5825f049beb1133b31ef3d1d9e30513a28e9a2baf66afc1a6942c9 no historical binary match found; Both laptop backup hashes PASS; Both partition MD5 and OTA CRC checks PASS; Both internal application SHA256 checks PASS; S3 XOR PASS; ESP1 independent XOR NOT TESTED; Both app0 boot candidates supported by offline evidence; Exact source reproducibility and runtime partition identities NOT VERIFIED; Backup restore NOT TESTED; UART recovery PASS; Voice and face tracking recovery user confirmed PASS; Initial recovery fault causes unconfirmed; Independent motor safety NOT VERIFIED; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8 Startup and Restart Safety Verification

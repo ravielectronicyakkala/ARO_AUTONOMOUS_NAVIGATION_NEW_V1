@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.6.5
+NAME: Offline Regression and Recovery Testing
+DATE: 2026-12-07 07:41:27
+OBJECTIVE: Verify all offline control, worker, serial reconnection and automatic recovery tests after Patch Part 4
+LOCATION: /home/airobat/
+COMMAND: Execute four aro_auto_search regression test scripts
+OUTPUT: Regression preparation script SHA256: 12cf5cebe1f398ce1c1e584ee95b7c62adc7ea95ba52e2a021a0c72098830b8a. Regression copies 4/4 PASS. Original test scripts unchanged. Test expectations unchanged. Offline control 10/10 PASS. Offline worker 13/13 PASS. Serial reconnection 15/15 PASS. Automatic recovery 8/8 PASS. TOTAL 46/46 PASS, FAILED 0. ON recovery command history: TRACK_STOP, FACE_SEARCH_UP, TRACK_STOP, FACE_SEARCH_UP. OFF mode preserved and blocks search after reconnect. Development SHA256: c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Real serial port used NO. Robot hardware used NO. Service restart NO. Physical USB disconnect detection and ESP acknowledgement not verified.
+RESULT: PASS
+CHANGED FILES: Four regression test copies created on Pi. Preparation script saved on Laptop and Pi. Original test scripts and development source unchanged.
+NEXT STEP: ARO-0008.5.3.3.7 - Live Testing Preparation and Safety Verification

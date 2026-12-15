@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.6.1
+NAME: Offline Worker Testing
+DATE: 2026-12-07 07:21:53
+OBJECTIVE: Verify automatic search worker, STOP retry and normal face tracking logic using isolated mock tests
+LOCATION: /home/airobat/aro_auto_search_worker_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_worker_test.py
+OUTPUT: 13/13 PASS. Startup STOP, OFF blocks search, ON starts search, no duplicate search, automatic STOP retry, pending cleared, pending STOP blocks search, STOP before search, face tracking with search OFF, face confirmation STOP, centered face STOP, temporary face loss STOP and final scenario head commands only PASS. Script SHA256 matched: 2c235d653220dc62c75535c804dd7a4beaeacaf10877e750eddc47526036dec2. No real serial port, hardware or service restart. Serial reconnection and live hardware behavior not yet verified.
+RESULT: PASS
+CHANGED FILES: Worker test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.2 - Offline Serial Reconnection Testing

@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.7
+NAME: Live Testing Preparation and Safety Verification
+DATE: 2026-12-07 07:54:43
+OBJECTIVE: Verify physical safety, active voice service, source integrity and service configuration backup before live deployment
+LOCATION: Laptop and Raspberry Pi
+COMMAND: Physical safety checklist; systemctl show; sha256sum; sudo systemctl cat; protected configuration backup and cmp verification
+OUTPUT: Physical safety checklist 5/5 user confirmed. Motor battery disconnected, E-STOP engaged, wheels lifted. Voice service active, PID 1581. Original and backup SHA256: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. Development SHA256: c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Permission denied and sudo authentication issues resolved using interactive SSH. Main service and override configuration inspected with environment values redacted. Main service backup PASS. Override backup PASS. Backup location: /root/ARO_AUTO_SEARCH_SERVICE_BACKUP_20261207. Original configuration unchanged. Independent motor safety validation NOT VERIFIED. Live hardware testing NOT TESTED. Service restart NO. Firmware upload NO.
+RESULT: PASS
+CHANGED FILES: Protected service configuration backup created on Raspberry Pi only. Original source and service configuration unchanged.
+NEXT STEP: ARO-0008.5.3.3.8 - Live Testing Deployment subject to user approval

@@ -1,0 +1,123 @@
+﻿STEP: ARO-0009.3.7.9.3
+NAME: Controlled Flash Readback Procedure Review
+DATE: 2026-12-07 18:40:54
+OBJECTIVE: Verify esptool readback command compatibility and reset options without accessing hardware
+LOCATION: Raspberry Pi via laptop SSH
+COMMAND: esptool read-flash --help; esptool --help
+OUTPUT: === ESPTOOL READ FLASH OPTIONS ===
+esptool v5.6.0
+                                                                                
+ Usage: esptool read-flash [OPTIONS] ADDRESS SIZE OUTPUT                        
+                                                                                
+ Read SPI flash memory content.                                                 
+                                                                                
+Γò¡ΓöÇ Flash options ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé --flash-size      -fs  [detect|keep|256KB|512KB|  SPI flash memory size.     Γöé
+Γöé                        1MB|2MB|2MB-c1|4MB|4MB-c1  ESP8266-only sizes: 256KB, Γöé
+Γöé                        |8MB|16MB|32MB|64MB|128MB  512KB, 2MB-c1, 4MB-c1.     Γöé
+Γöé                        ]                                                     Γöé
+Γöé --spi-connection  -sc  SPI-CONNECTION             Override default SPI flash Γöé
+Γöé                                                   memory connection. Value   Γöé
+Γöé                                                   can be SPI, HSPI or a      Γöé
+Γöé                                                   comma-separated list of 5  Γöé
+Γöé                                                   I/O numbers to use for SPI Γöé
+Γöé                                                   flash (CLK,Q,D,HD,CS).     Γöé
+Γöé                                                   Target chips with built-in Γöé
+Γöé                                                   custom pin mapping         Γöé
+Γöé                                                   support: ESP32, ESP32-S2,  Γöé
+Γöé                                                   ESP32-S3, ESP32-C3.        Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Arguments ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé *  ADDRESS  INTEGER  [required]                                              Γöé
+Γöé *  SIZE     INTEGER  [required]                                              Γöé
+Γöé *  OUTPUT   PATH     [required]                                              Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Options ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé --no-progress  -p  Suppress progress output.                                 Γöé
+Γöé --help         -h  Show this message and exit.                               Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+=== ESPTOOL GLOBAL OPTIONS ===
+                                                                                
+ Usage: esptool [OPTIONS] COMMAND [ARGS]...                                     
+                                                                                
+ esptool v5.6.0 - serial utility for flashing, provisioning, and interacting    
+ with Espressif SoCs.                                                           
+                                                                                
+Γò¡ΓöÇ Options ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé --chip              -c  [auto|esp8266|esp32|esp3  Target chip type.          Γöé
+Γöé                         2s2|esp32s3|esp32c3|esp3                             Γöé
+Γöé                         2c2|esp32c6|esp32c61|esp                             Γöé
+Γöé                         32c5|esp32e22|esp32h2|es                             Γöé
+Γöé                         p32h21|esp32p4|esp32h4|e                             Γöé
+Γöé                         sp32s31]                                             Γöé
+Γöé --port              -p  SERIAL-PORT               Serial port device.        Γöé
+Γöé --baud              -b  BAUD-RATE                 Serial port baud rate used Γöé
+Γöé                                                   when flashing/reading.     Γöé
+Γöé --port-filter           [TEXT]                    Serial port device filter, Γöé
+Γöé                                                   can be vid=NUMBER,         Γöé
+Γöé                                                   pid=NUMBER,                Γöé
+Γöé                                                   name=SUBSTRING,            Γöé
+Γöé                                                   serial=SUBSTRING.          Γöé
+Γöé --before                [default-reset|usb-reset  Which reset to perform     Γöé
+Γöé                         |no-reset|no-reset-no-sy  before connecting to the   Γöé
+Γöé                         nc]                       chip.                      Γöé
+Γöé --after             -a  [hard-reset|soft-reset|n  Which reset to perform     Γöé
+Γöé                         o-reset|no-reset-stub|wa  after operation is         Γöé
+Γöé                         tchdog-reset]             finished.                  Γöé
+Γöé --no-stub                                         Disable launching the      Γöé
+Γöé                                                   flasher stub, only talk to Γöé
+Γöé                                                   ROM bootloader. Some       Γöé
+Γöé                                                   features will not be       Γöé
+Γöé                                                   available.                 Γöé
+Γöé --trace             -t                            Enable trace-level output  Γöé
+Γöé                                                   of esptool interactions.   Γöé
+Γöé --verbose           -v                            Print all output, disable  Γöé
+Γöé                                                   collapsing output stages.  Γöé
+Γöé --silent            -s                            Silence all output except  Γöé
+Γöé                                                   for errors.                Γöé
+Γöé --override-vddsdio      [1.8V|1.9V|OFF]           Override ESP32 VDDSDIO     Γöé
+Γöé                                                   internal voltage regulator Γöé
+Γöé                                                   (use with care).           Γöé
+Γöé --connect-attempts      INTEGER                   Number of attempts to      Γöé
+Γöé                                                   connect, negative or 0 for Γöé
+Γöé                                                   infinite. Default: 7.      Γöé
+Γöé --help              -h                            Show this message and      Γöé
+Γöé                                                   exit.                      Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Basic commands ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé write-flash         Write a binary blob to flash. The address is followed by Γöé
+Γöé                     binary filename, separated by space.                     Γöé
+Γöé read-flash          Read SPI flash memory content.                           Γöé
+Γöé erase-flash         Erase the SPI flash memory.                              Γöé
+Γöé erase-region        Erase a region of the SPI flash memory.                  Γöé
+Γöé read-mac            Print the device MAC address.                            Γöé
+Γöé flash-id            Print the SPI flash memory manufacturer and device ID.   Γöé
+Γöé elf2image           Create an application image from ELF file                Γöé
+Γöé image-info          Print information about a firmware image (bootloader or  Γöé
+Γöé                     application).                                            Γöé
+Γöé merge-bin           Merge multiple raw binary files into a single flashable  Γöé
+Γöé                     file.                                                    Γöé
+Γöé version             Print esptool version.                                   Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Advanced commands ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé verify-flash        Verify a binary blob against the flash memory content.   Γöé
+Γöé load-ram            Download an image to RAM and execute.                    Γöé
+Γöé dump-mem            Dump arbitrary memory to a file.                         Γöé
+Γöé read-mem            Read arbitrary memory location.                          Γöé
+Γöé write-mem           Modify or write to arbitrary memory location.            Γöé
+Γöé read-flash-status   Read SPI flash memory status register.                   Γöé
+Γöé write-flash-status  Write SPI flash memory status register.                  Γöé
+Γöé read-flash-sfdp     Read SPI flash SFDP (Serial Flash Discoverable           Γöé
+Γöé                     Parameters).                                             Γöé
+Γöé get-security-info   Print security information report.                       Γöé
+Γöé verify-sdc-certifΓÇª  Verify SDC certificate on the device for Secure Debug    Γöé
+Γöé                     Controller Authentication.                               Γöé
+Γöé read-sdc-chip-info  Generate SDC chip info on the device                     Γöé
+Γöé chip-id             Print the device chip ID.                                Γöé
+Γöé run                 Run application code loaded in flash.                    Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+=== READBACK PROCEDURE INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only. No firmware or hardware changes.
+NEXT STEP: ARO-0009.3.7.9.4 Flash Readback Safety and Recovery Procedure Verification

@@ -1,0 +1,52 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261206151915
+Username: DESKTOP-15IF5H1\A S U S
+RunAs User: DESKTOP-15IF5H1\A S U S
+Configuration Name: 
+Machine: DESKTOP-15IF5H1 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2392
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\Terminal_20261206_151915.txt
+ARO-0003 LOGGING STARTED
+LOG FILE: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\Terminal_20261206_151915.txt
+PS C:\Users\A S U S> Write-Host "ARO-0003.1 AUTOMATIC LOGGING TEST"; Get-Date; Get-Item $Log | Select-Object Name,Length,LastWriteTime; Get-Content $Log -Tail 15
+ARO-0003.1 AUTOMATIC LOGGING TEST
+
+Sunday, December 6, 2026 3:20:03 PM
+
+Name          : Terminal_20261206_151915.txt
+Length        : 1088
+LastWriteTime : 12/6/2026 3:20:03 PM
+
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\Terminal_20261206_151915.txt
+ARO-0003 LOGGING STARTED
+LOG FILE: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\Terminal_20261206_151915.txt
+PS C:\Users\A S U S> Write-Host "ARO-0003.1 AUTOMATIC LOGGING TEST"; Get-Date; Get-Item $Log | Select-Object Name,Length,LastWriteTime; Get-Content $Log -Tail 15
+ARO-0003.1 AUTOMATIC LOGGING TEST
+
+Sunday, December 6, 2026 3:20:03 PM
+
+Name          : Terminal_20261206_151915.txt
+Length        : 1088
+LastWriteTime : 12/6/2026 3:20:03 PM
+
+
+
+PS C:\Users\A S U S> Stop-Transcript; Get-Content -LiteralPath $Log -Tail 30
+**********************
+Windows PowerShell transcript end
+End time: 20261206152043
+**********************

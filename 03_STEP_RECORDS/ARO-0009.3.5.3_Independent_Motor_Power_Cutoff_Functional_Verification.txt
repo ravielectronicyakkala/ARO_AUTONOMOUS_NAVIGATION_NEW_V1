@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.5.3
+NAME: Independent Motor Power Cutoff Functional Verification
+DATE: 2026-12-07 14:48:07
+OBJECTIVE: Verify hardware motor power cutoff using a no-load voltage test
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted no-load voltage measurement and correction review
+OUTPUT: Test supply 12V; reported current limit 1A; no load; relay input 12V. Initial released 0V and pressed 12V readings were accidentally reversed. Corrected released 12V and pressed 0V. Measurement points confirmed as relay output to GND. Original reset reading 0V requires further review. Motors electrically isolated; Pi remained ON; hardware cutoff without software command reported confirmed; no motor movement; test supply disconnected and E-STOP engaged after test. Reported no-load cutoff PASS only. Loaded cutoff, response time, restart prevention and original technician measurement report remain unverified. Initial record saving blocked by PowerShell execution policy; Process RemoteSigned confirmed. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no permanent hardware or firmware changes reported
+NEXT STEP: ARO-0009.3.5.4 Motor Power Cutoff Evidence and Limitations Review

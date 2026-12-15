@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.2
+NAME: Historical Firmware Upload Evidence Inspection
+DATE: 2026-12-07 15:23:28
+OBJECTIVE: Locate historical firmware binaries and flash readback evidence
+LOCATION: Raspberry Pi Arduino cache and home directory
+COMMAND: Read-only SSH historical firmware file discovery
+OUTPUT: Historical cached firmware binaries found including ESP1 V92 MANUAL SAFE DEV, V93 ONE SHOT DEV, V94 DIAG MOTOR OFF, V95 FIRST BLOCK MOTOR OFF, S3 V94 DIAG MOTOR OFF and S3 V57 SMOOTH TRACK DEV. Historical readback files OC342_ESP1_FLASH_READBACK.bin and OC352_ESP1_FLASH_READBACK.bin found. File discovery PASS only. Dates, sizes, hashes, readback contents and active firmware identity remain unverified. Search limited to last 150 sorted paths. No serial port opened, firmware uploaded, restart performed or motor command sent.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.3 Historical Firmware Binary Metadata Verification

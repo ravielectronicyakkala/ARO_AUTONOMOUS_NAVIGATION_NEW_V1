@@ -1,0 +1,10 @@
+﻿STEP: ARO-0006.1
+NAME: Previous Pi File Discovery
+DATE: 2026-12-06 16:12:24
+OBJECTIVE: Discover and preserve previous Raspberry Pi project file paths
+LOCATION: Raspberry Pi and Windows Laptop E Drive
+COMMAND:  ssh -o ConnectTimeout=10 airobat@192.168.43.91 "set -o pipefail; find /home/airobat -maxdepth 3 | grep -v '/[.]' | grep -Ei 'aro|lidar|navigation|obstacle|bno055|gps|motor|sensor|slam|encoder|odometry|test' | sort" 
+OUTPUT: Discovery retry COMPLETED; 4292 lines; 309664 bytes; Full file list saved at E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt; SSH quotation error resolved and recorded at E:\ARO_AUTONOMOUS_NAVIGATION_V1\07_ERRORS_AND_FIXES\ARO-0006.1_SSH_Find_Quotation_Error.txt. Source contents and previous test results not yet verified.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\07_ERRORS_AND_FIXES\ARO-0006.1_SSH_Find_Quotation_Error.txt
+NEXT STEP: ARO-0006.2 Previous Source Code Identification

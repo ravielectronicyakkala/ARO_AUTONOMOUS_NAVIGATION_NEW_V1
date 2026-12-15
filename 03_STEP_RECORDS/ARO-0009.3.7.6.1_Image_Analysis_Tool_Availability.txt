@@ -1,0 +1,16 @@
+﻿STEP: ARO-0009.3.7.6.1
+NAME: Image Analysis Tool Availability
+DATE: 2026-12-07 15:30:30
+OBJECTIVE: Locate existing esptool installations for offline firmware image analysis
+LOCATION: Raspberry Pi Python environments
+COMMAND: Read-only esptool executable discovery
+OUTPUT: === ESPTOOL AVAILABILITY ===
+/home/airobat/airobat_voice/venv/bin/esptool
+/home/airobat/airobat_voice/venv/bin/esptool.py
+/home/airobat/aro_esptool_env/bin/esptool
+/home/airobat/aro_esptool_env/bin/esptool.py
+=== TOOL AVAILABILITY INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.6.2 Offline Firmware Image Structure Analysis

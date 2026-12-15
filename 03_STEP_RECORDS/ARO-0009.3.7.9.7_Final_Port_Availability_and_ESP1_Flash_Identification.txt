@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.7
+NAME: Final Port Availability and ESP1 Flash Identification
+DATE: 2026-12-07 18:48:54
+OBJECTIVE: Verify privileged port ownership and identify actual ESP1 chip and flash capacity
+LOCATION: Raspberry Pi interactive SSH
+COMMAND: sudo fuser -v /dev/ttyUSB0; guarded esptool flash-id with default-reset and hard-reset
+OUTPUT: Substep 7.1 SSH connection PASS. Substep 7.2 privileged fuser returned exit status 1 with no owner detected. Substep 7.3 device mapping and ownership rechecked before esptool access. Esptool v5.6.0 connected successfully. Chip ESP32-D0WD-V3 revision v3.1, CPU 240MHz, crystal 40MHz, flash manufacturer 5E, device 4016, detected capacity 4MB (4194304 bytes), flash voltage 3.3V. Stub flasher running. Hard reset via RTS reported. SSH logout successful. No firmware write, erase, upload or motor activation performed. Exclusive port availability not guaranteed. Normal boot recovery and active firmware identity remain unverified.
+RESULT: PASS
+CHANGED FILES: Step record only. ESP1 reset performed with authorization.
+NEXT STEP: ARO-0009.3.7.9.8 ESP1 Post-Reset Communication and Recovery Verification

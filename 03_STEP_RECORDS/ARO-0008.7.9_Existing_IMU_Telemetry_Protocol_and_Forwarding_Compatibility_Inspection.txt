@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.9
+NAME: Existing IMU Telemetry Protocol and Forwarding Compatibility Inspection
+DATE: 2026-12-07 10:45:41
+OBJECTIVE: Verify S3 source compatibility with IMU telemetry forwarding
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep and sed inspection of readESP1Status and processESP1Status
+OUTPUT: S3 receiver accepts legacy non-control telemetry; maximum120 characters; partial timeout500ms; control frame validation retained; processESP1Status lines1743-1747 forwards generic messages using ESP1 prefix and Serial.println; IMU forwarding source compatibility PASS; live IMU forwarding, Pi parser compatibility and active firmware identity NOT VERIFIED; S3 firmware modification may not be necessary.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.10 Raspberry Pi IMU telemetry parser compatibility inspection

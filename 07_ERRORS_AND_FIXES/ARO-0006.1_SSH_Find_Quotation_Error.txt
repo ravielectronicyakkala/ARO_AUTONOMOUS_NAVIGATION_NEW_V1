@@ -1,0 +1,11 @@
+﻿ERROR STEP: ARO-0006.1
+ERROR: find: paths must precede expression: aro_audio_health.py
+LIKELY CAUSE: SSH quotation handling and wildcard expansion
+FIX STEP: ARO-0006.1.1
+FIX COMMAND:  ssh -o ConnectTimeout=10 airobat@192.168.43.91 "set -o pipefail; find /home/airobat -maxdepth 3 | grep -v '/[.]' | grep -Ei 'aro|lidar|navigation|obstacle|bno055|gps|motor|sensor|slam|encoder|odometry|test' | sort" 
+RETRY RESULT: COMPLETED
+DISCOVERY FILE: E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt
+TOTAL LINES: 4292
+FILE SIZE: 309664 bytes
+FULL LIST REVIEW: PASS
+STATUS: RESOLVED

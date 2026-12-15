@@ -1,0 +1,30 @@
+﻿STEP: ARO-0010.6.5
+NAME: Pre-upload Compatibility and Recovery Verification
+DATE: 2026-12-08 20:21:07
+OBJECTIVE: Consolidate firmware compatibility, recovery evidence and SSH setup
+LOCATION: Raspberry Pi 5 and Laptop
+COMMAND: ARO-0010.6.1 through ARO-0010.6.4
+OUTPUT: ARO-0010.6.1 to ARO-0010.6.4 completed. ESP1 and S3 original partition tables and bootloaders exactly match final builds. Application header, chip ID, flash configuration and partition capacity checks PASS. Recovery backup and final application SHA256 hashes match previous records. USB interfaces verified. Four services active. Motor output disabled in ESP1 development source. ED25519 SSH authentication configured and verified. Firmware upload NONE. Full image validation, original ESP1 build profile confirmation, physical isolation confirmation and runtime regression testing pending. Backup restoration not tested. Independent safety approval PENDING. Motor activation NOT AUTHORIZED.
+
+=== RECOVERY BACKUP INTEGRITY ===
+d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842  /home/airobat/ARO_ESP1_READBACK_115200_20261207_yqN0Qw/ESP1_FULL_4MB.bin
+cff6aab7678e59896ef63202fc3b097ed6a7341cd977b0cf00d3927d205285c4  /home/airobat/ARO_S3_READBACK_20261207_Pu5Op7/S3_FULL_16MB.bin
+=== FINAL APPLICATION INTEGRITY ===
+90c536b25e57fdd6293514f05643bad3091b04c46bd684fe12ae8f943e473372  /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bin
+803f411320a823db6b18ab95eb74849b440e486c5ae01efe93280aed6fceebcd  /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bin
+=== USB INTERFACES ===
+total 0
+lrwxrwxrwx 1 root root 13 Dec  7 22:36 usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00 -> ../../ttyACM0
+lrwxrwxrwx 1 root root 13 Dec  7 22:36 usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 -> ../../ttyUSB0
+=== ACTIVE SERVICES ===
+active
+active
+active
+active
+=== MOTOR DISABLE SOURCE CHECK ===
+183:static const bool V28_MOTOR_OUTPUT_ENABLED = false;
+=== READ-ONLY REVIEW COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Laptop SSH configuration and key pair; Pi authorized_keys; no firmware changes
+NEXT STEP: ARO-0010.7 Final upload authorization and controlled sensor firmware integration

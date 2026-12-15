@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.8.5.3
+NAME: Combined PWM Startup Test
+DATE: 2026-12-08 17:40:13
+OBJECTIVE: Complete remaining PWM startup signal measurements
+LOCATION: ESP32 GPIO26 GPIO18 GPIO19
+COMMAND: Logic-only reset oscilloscope measurements
+OUTPUT: GPIO26 Before 0.00V Vmax 0.01V After 0.00V; GPIO18 Before 0.00V Vmax 0.01V After 0.00V; GPIO19 Before 0.00V Vmax 0.02V After 0.00V; No unexpected HIGH pulses observed on all three pins; All five startup signal measurements completed; Scope capture adequacy and driver input thresholds not independently verified; Full safety acceptance pending; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.6 Combined Startup Safety and Recovery Review

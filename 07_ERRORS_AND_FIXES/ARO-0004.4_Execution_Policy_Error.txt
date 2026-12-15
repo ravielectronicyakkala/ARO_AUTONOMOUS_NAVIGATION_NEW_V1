@@ -1,0 +1,12 @@
+﻿PROJECT: ARO AUTONOMOUS NAVIGATION V1
+ERROR STEP: ARO-0004.4
+DATE: 2026-12-06 15:28:01
+ERROR: Running scripts is disabled on this system
+ERROR TYPE: PSSecurityException - UnauthorizedAccess
+FIX STEP: ARO-0004.4.1
+FIX COMMAND: Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned -Force
+RETRY STEP: ARO-0004.4.2
+RETRY RESULT: PASS
+DUPLICATE PROTECTION: PASS
+NOTE: Policy applies only to the current PowerShell session
+STATUS: RESOLVED

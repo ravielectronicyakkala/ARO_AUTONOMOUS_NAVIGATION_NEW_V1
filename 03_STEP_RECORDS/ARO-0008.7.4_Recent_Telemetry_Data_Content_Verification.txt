@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.4
+NAME: Recent Telemetry Data Content Verification
+DATE: 2026-12-07 10:31:41
+OBJECTIVE: Verify fresh encoder telemetry and UART heartbeat
+LOCATION: Raspberry Pi via SSH
+COMMAND: date; tail -n 30 /home/airobat/aro_serial_live.jsonl
+OUTPUT: Live ENC_V65 records from 10:30:44 to 10:30:52; Session380936632; Sequence1805-1821; 17 consecutive encoder records; Missing sequences0; Raw counts stable at 0,11,18,31; PING/PONG sequences439-442 PASS 4/4; Live encoder telemetry PASS; Stationary count stability PASS within observed window; IMU records not present in sample; Encoder movement accuracy and independent motor safety NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.5 BNO055 IMU telemetry availability verification

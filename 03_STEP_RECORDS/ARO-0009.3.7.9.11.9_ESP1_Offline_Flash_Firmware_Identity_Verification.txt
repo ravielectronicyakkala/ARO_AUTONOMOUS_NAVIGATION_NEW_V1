@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.11.9
+NAME: ESP1 Offline Flash Firmware Identity Verification
+DATE: 2026-12-07 19:25:14
+OBJECTIVE: Identify and verify installed ESP1 application firmware using verified full flash backup
+LOCATION: Laptop E Drive Offline Analysis
+COMMAND: Substeps .11.1 through .11.8: partition parsing, MD5 verification, OTA metadata inspection, CRC32 verification, image header inspection, segment parsing, APP0 extraction, historical SHA256 comparison and internal SHA256 verification
+OUTPUT: Partition table at 0x8000 contains 6 partitions: nvs 0x9000 size 0x5000; otadata 0xE000 size 0x2000; app0 0x10000 size 0x140000; app1 0x150000 size 0x140000; spiffs 0x290000 size 0x160000; coredump 0x3F0000 size 0x10000. Partition MD5 marker 0x80C0. Stored and computed MD5 972dae2ff872a0142d60bad124c0666b PASS. OTA entry 0xE000 sequence 1 state 0xFFFFFFFF CRC32 0x4743989A PASS. OTA entry 0xF000 sequence 0 state 0xFFFFFFFF CRC32 0xFFFFFFFF matches but not eligible. APP0 magic 0xE9; APP1 magic 0xFF. APP0 is strongly supported boot candidate. APP0 header: 6 segments, SPI mode 0x02, flash config 0x2F, entry 0x40081D54, chip ID 0, appended hash 1. Segment lengths 79808,17800,33440,208604,32872,32 bytes. Structure and bounds PASS. Checksum offset 0x6AF9F. Image end exclusive 0x6AFC0. Extracted image size 372672 bytes. SHA256 55534cde475390150230bddd699b941d05aadf732c11408e3cdbbf1b12ff2075 exactly matches historical ARO_ESP1_V92_MANUAL_SAFE_DEV binary dated 2026-11-23. Internal hashed data size 372640 bytes. Stored and computed validation SHA256 e02601e1531c96c726e878f6611ad35744dedbbe72b3b0ef7d1bd79e00f420cf PASS. Stored APP0 firmware binary identity VERIFIED. Runtime partition not directly queried. Independent segment checksum calculation, source-to-binary reproducibility, physical motor output safety and restore capability remain unverified. No firmware write, erase, controller reset or motor activation during offline analysis.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\06_BACKUPS\ARO_ESP1_FULL_FLASH_20261207\ESP1_APP0_EXTRACTED.bin and step record
+NEXT STEP: ARO-0009.3.7.10 ESP32-S3 Firmware Identity Evidence Review

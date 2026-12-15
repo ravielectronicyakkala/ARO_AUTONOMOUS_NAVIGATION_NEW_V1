@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.10
+NAME: Raspberry Pi IMU Telemetry Parser Compatibility Inspection
+DATE: 2026-12-07 10:47:51
+OBJECTIVE: Verify existing sensor fusion parser and telemetry logger compatibility
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed sensor fusion source and grep active voice software telemetry references
+OUTPUT: Fusion parser accepts ESP1 source and IMU comma prefix; heading range0 to below360; IMU timeout2s; heading jump rejection90deg; wheel fallback present; legacy encoder parser expects ENC comma prefix and rejects current ENC_V65 records; protocol mismatch CONFIRMED; wheel diameter0.125m CPR618.775 effective track0.3453m are existing configuration values not currently revalidated; active voice source contains telemetry log path at line305; full logger behavior and live IMU functionality NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.11 Active telemetry logger function inspection

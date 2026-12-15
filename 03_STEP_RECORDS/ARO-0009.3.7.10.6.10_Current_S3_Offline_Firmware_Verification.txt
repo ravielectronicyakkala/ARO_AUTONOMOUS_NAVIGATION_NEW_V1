@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.10.6.10
+NAME: Current S3 Offline Firmware Verification
+DATE: 2026-12-07 20:20:50
+OBJECTIVE: Verify current S3 stored application structure and integrity
+LOCATION: Laptop E Drive and Raspberry Pi read-only file search
+COMMAND: Partition inspection; MD5 verification; OTA sequence and CRC32 verification; application extraction; historical binary search; internal SHA256 and XOR checksum verification
+OUTPUT: Full flash size 16777216 bytes; Partition count 6; Partition MD5 972dae2ff872a0142d60bad124c0666b PASS; OTA CRC 2/2 PASS; OTA sequence 1 selects app0 candidate at 0x10000; app1 magic FF; Chip ID 9; Entry address 0x40375D90; Segments 6; Application size 1022608 bytes; Application SHA256 5324dbf72a5825f049beb1133b31ef3d1d9e30513a28e9a2baf66afc1a6942c9; Internal SHA256 6be00292ece4c458a090d7dd67a5e0bcef9dfff948aef214664ac37811168ef7 PASS; Stored and computed XOR 0x1A PASS; Historical Head Range binary differs by 288 bytes in size; No matching size BIN found in searched Pi files; Exact source version and runtime partition identity NOT VERIFIED; Backup restore NOT TESTED; Motor safety validation pending; No firmware write erase or reset performed
+RESULT: PASS
+CHANGED FILES: Laptop backup folder S3_APP0_EXTRACTED.bin created; Original full flash backup unchanged by offline commands
+NEXT STEP: ARO-0009.3.7.11 Consolidated ESP1 and S3 Firmware Identity Review

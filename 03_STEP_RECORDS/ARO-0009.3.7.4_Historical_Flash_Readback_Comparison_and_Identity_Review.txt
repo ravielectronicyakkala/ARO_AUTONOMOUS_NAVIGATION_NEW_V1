@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.4
+NAME: Historical Flash Readback Comparison and Identity Review
+DATE: 2026-12-07 15:28:06
+OBJECTIVE: Compare historical ESP1 flash readbacks against V92 November 23 binary
+LOCATION: Raspberry Pi existing binary files
+COMMAND: Read-only cmp -l byte difference counting
+OUTPUT: All three files are 372672 bytes. OC342 vs OC352: 336179 different bytes. OC342 vs V92 NOV23: 336179 different bytes. OC352 vs V92 NOV23: 65 different bytes, approximately 99.9826 percent matching. Comparison completed. Difference locations and significance remain unverified. Active firmware identity and safety equivalence NOT VERIFIED. No controller accessed or modified.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.5 Historical Binary Difference Location Inspection

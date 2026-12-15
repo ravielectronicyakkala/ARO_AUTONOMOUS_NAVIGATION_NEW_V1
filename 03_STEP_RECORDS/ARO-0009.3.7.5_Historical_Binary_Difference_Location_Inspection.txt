@@ -1,0 +1,78 @@
+﻿STEP: ARO-0009.3.7.5
+NAME: Historical Binary Difference Location Inspection
+DATE: 2026-12-07 15:29:22
+OBJECTIVE: Locate all 65 byte differences between OC352 readback and V92 NOV23 binary
+LOCATION: Raspberry Pi existing binary files
+COMMAND: Read-only cmp -l binary comparison
+OUTPUT: 65 differences located. Positions 177-208: 32 bytes. Position 372640: 1 byte. Positions 372641-372672: 32 bytes. Remaining 372607 bytes identical. Possible ELF SHA256 metadata, image checksum and appended SHA256 digest differences; interpretation requires image structure verification. Active firmware identity and safety equivalence NOT VERIFIED.
+=== BYTE POSITION AND OCTAL VALUES ===
+   177 231 221
+   178 277 157
+   179  71 236
+   180 346   7
+   181 321  50
+   182   5 211
+   183 305  64
+   184 171 366
+   185 340 364
+   186 174 201
+   187  64  55
+   188 315 347
+   189  30 335
+   190 315 272
+   191 311 171
+   192 252 371
+   193 345 274
+   194 131  60
+   195 130 224
+   196 250 224
+   197  31 260
+   198 247 220
+   199 112 152
+   200 334 232
+   201 305 164
+   202 223 174
+   203 230 304
+   204 171  64
+   205  44 245
+   206 376 111
+   207 324 314
+   208 214 161
+372640 135 347
+372641 216 340
+372642 135  46
+372643 346   1
+372644 216 341
+372645 325 123
+372646 235  34
+372647 254 226
+372648 165 307
+372649 326  46
+372650 202 350
+372651 247 170
+372652 154 366
+372653 255 141
+372654  36  32
+372655 211 323
+372656 112 127
+372657 362 104
+372658 225 336
+372659 220 333
+372660  77 276
+372661 307 162
+372662 255 263
+372663 115 260
+372664 220 357
+372665  65 175
+372666 203  33
+372667 171 327
+372668  17 236
+372669 317   0
+372670 363 364
+372671 227  40
+372672 337 317
+=== BINARY DIFFERENCE LOCATION INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.6 Historical ESP32 Firmware Image Structure Verification

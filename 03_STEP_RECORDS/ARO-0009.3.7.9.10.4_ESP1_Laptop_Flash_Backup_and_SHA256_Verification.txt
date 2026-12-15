@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.10.4
+NAME: ESP1 Laptop Flash Backup and SHA256 Verification
+DATE: 2026-12-07 19:18:25
+OBJECTIVE: Preserve verified ESP1 full flash backup on laptop
+LOCATION: Raspberry Pi and Laptop E Drive
+COMMAND: Substep .1 New-Item backup directory; .2 SCP binary transfer with existing-file guard; .3 Get-FileHash SHA256 and file size comparison
+OUTPUT: Backup directory created 2026-12-07 19:17:06. Raspberry Pi source /home/airobat/ARO_ESP1_READBACK_115200_20261207_yqN0Qw/ESP1_FULL_4MB.bin. Laptop destination E:\ARO_AUTONOMOUS_NAVIGATION_V1\06_BACKUPS\ARO_ESP1_FULL_FLASH_20261207\ESP1_FULL_4MB.bin. SCP transfer PASS. Source and destination size 4194304 bytes. Expected and actual SHA256 d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842. Exact hash match PASS. Backup integrity PASS. No firmware write, erase, controller reset or motor activation during transfer and verification. Laptop access permissions, restore capability, active firmware identity and physical output safety remain unverified.
+RESULT: PASS
+CHANGED FILES: Laptop backup directory, ESP1_FULL_4MB.bin and step record
+NEXT STEP: ARO-0009.3.7.9.11 Offline ESP1 Flash Partition and Firmware Identity Analysis

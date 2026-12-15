@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.6.2
+NAME: Offline Serial Reconnection Testing
+DATE: 2026-12-07 07:25:20
+OBJECTIVE: Verify startup STOP, reconnection STOP, partial serial write detection and error cleanup using mock serial connections
+LOCATION: /home/airobat/aro_auto_search_reconnect_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_reconnect_test.py
+OUTPUT: 15/15 PASS. Startup connection, startup STOP, existing connection reuse, reconnection, reconnection STOP, STOP before head command, partial write rejection, serial failure rejection, error cleanup and recovery STOP before search all PASS. Script SHA256 matched: f1b2e3f51895c96441225dca36628e455329b685eba94bbf9c777c63b5538c35. Total offline tests 38/38 PASS. No real serial port, robot hardware or service restart. Automatic worker ON mode recovery and hardware acknowledgement not yet verified.
+RESULT: PASS
+CHANGED FILES: Reconnection test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.3 - Automatic ON Mode Recovery Verification

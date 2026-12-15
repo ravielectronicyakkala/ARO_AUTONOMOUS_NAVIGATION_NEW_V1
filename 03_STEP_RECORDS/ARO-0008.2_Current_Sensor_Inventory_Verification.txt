@@ -1,0 +1,20 @@
+﻿STEP: ARO-0008.2
+NAME: Current Sensor Inventory Verification
+DATE: 2026-12-06 19:33:45
+OBJECTIVE: Read-only identification of current ARO and sensor-related services
+LOCATION: Raspberry Pi via Laptop PowerShell SSH
+COMMAND: systemctl list-units --type=service --all --no-pager with ARO and sensor keyword filter
+OUTPUT: === ARO-0008.2 SENSOR SERVICES ===
+ΓùÅ aro-classroom-v2-test.service                               not-found inactive dead    aro-classroom-v2-test.service
+  aro-classroom-v2.service                                    loaded    active   running ARO Smart Classroom V2 Server
+  aro-classroom.service                                       loaded    active   running ARO Smart Classroom Server
+  aro-face-tracker.service                                    loaded    active   running ARO IMX708 Camera Face Tracker
+  aro-voice-v2.service                                        loaded    active   running ARO Smart Classroom V2 Voice Assistant
+  aro-voice.service                                           loaded    inactive dead    Aro Robot Voice Assistant
+  aro-wifi-watchdog.service                                   loaded    inactive dead    ARO Galaxy S9 WiFi Reconnect Watchdog
+=== END ===
+
+Four services running. Two inactive. One not found. LiDAR disconnected. Sensor functionality not verified. No services changed. Motor activation not authorized.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi; local step record only
+NEXT STEP: ARO-0008.3 Physical Sensor Inventory Verification

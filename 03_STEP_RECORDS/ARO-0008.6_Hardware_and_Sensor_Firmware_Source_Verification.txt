@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.6
+NAME: Hardware and Sensor Firmware Source Verification
+DATE: 2026-12-07 10:26:11
+OBJECTIVE: Read-only firmware source inspection
+LOCATION: Raspberry Pi via SSH
+COMMAND: find, sha256sum, grep, sed
+OUTPUT: ESP1 V92 SHA256=e41c9e984716690be98f0c2a238866470e20488c2d00a7ef4435e494e92dd880; S3 V94 SHA256=8326d4c3d2d270771e9b48979a0866f0ce00edaa261814812beba7793e55565f; BNO055=0x28; I2C SDA21 SCL22 MUX0x70; VL53L0X x4=0x29; GPS RX5 TX4 baud9600; HC-SR04 TRIG10 ECHO11 timeout30000us; ESP1 UART RX16 TX17; S3 UART RX18 TX17; UART115200 8N1; Encoder raw GPIO pairs 34/35,32/33,36/39,27/14; CPR618.775; Source inspection PASS only; Active firmware identity and live sensor functionality NOT VERIFIED; ESP1 source contains motor-enabled bench build warning; Independent motor safety NOT VERIFIED; Earlier temporary inspection IDs consolidated without changing previous records.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7 Read-only sensor functionality verification

@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.1
+NAME: Active Firmware Identity Evidence Inspection
+DATE: 2026-12-07 15:20:45
+OBJECTIVE: Identify active firmware from existing telemetry messages
+LOCATION: Raspberry Pi existing telemetry log
+COMMAND: Read-only SSH inspection of last 20000 telemetry lines
+OUTPUT: Initial SSH connection timed out. Subsequent SSH attempt succeeded without reported restart. Inspection completion marker received but no matching firmware identification messages returned. Active ESP32 and ESP32-S3 firmware identities remain unverified. No serial port opened, firmware uploaded or motor command sent.
+RESULT: NOT TESTED
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.2 Historical Firmware Upload Evidence Inspection

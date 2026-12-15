@@ -1,0 +1,55 @@
+﻿STEP: ARO-0010.5.10
+NAME: Final Sensor Telemetry Firmware Preparation
+DATE: 2026-12-08 19:35:20
+OBJECTIVE: Consolidate final firmware preparation and offline validation evidence
+LOCATION: Raspberry Pi 5 and Laptop
+COMMAND: ARO-0010.5.1 through ARO-0010.5.9
+OUTPUT: ARO-0010.5.1 to ARO-0010.5.9 completed. ESP1 and S3 telemetry development corrections completed. Pi packet compatibility and controller boot tracking updated. Sensor freshness and retired boot rejection implemented. ESP1 compile PASS: 373347 bytes flash, 27672 bytes RAM. S3 compile PASS: 1023099 bytes flash, 49436 bytes RAM. Combined offline validation 13/13 PASS. Navigation lock PASS. Firmware upload NONE. Live telemetry, UART timing, regression testing, original ESP1 build profile comparison and partition compatibility verification pending. Independent safety approval PENDING. Motor activation NOT AUTHORIZED.
+
+=== FINAL FIRMWARE ARTIFACTS ===
+-rw-r--r-- 1 airobat airobat 8.0K Dec  8 19:23 BUILD_ESP1_FINAL/boot_app0.bin
+f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  BUILD_ESP1_FINAL/boot_app0.bin
+-rw-rw-r-- 1 airobat airobat 3.0K Dec  8 19:23 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.partitions.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.partitions.bin
+-rw-rw-r-- 1 airobat airobat 365K Dec  8 19:23 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bin
+90c536b25e57fdd6293514f05643bad3091b04c46bd684fe12ae8f943e473372  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bin
+-rw-rw-r-- 1 airobat airobat 25K Dec  8 19:22 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bootloader.bin
+47bbbfca119fe87190f63a67af9d85adff6433bcf3812ec92a9b9c9416a53ad1  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bootloader.bin
+-rw-rw-r-- 1 airobat airobat 4.0M Dec  8 19:23 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.merged.bin
+fa38287c2b12b3750e3cf5e3610d98717370f40b5e9dcc9523fc192e33b0f22c  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.merged.bin
+-rw-rw-r-- 1 airobat airobat 16M Dec  8 19:25 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.merged.bin
+e41bd4efe451265a55e7a4d565c8df44ffe108ab1a0032b2b514a9ef17f4d5c1  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.merged.bin
+-rw-rw-r-- 1 airobat airobat 20K Dec  8 19:23 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bootloader.bin
+84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bootloader.bin
+-rw-r--r-- 1 airobat airobat 8.0K Dec  8 19:25 BUILD_S3_FINAL/boot_app0.bin
+f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  BUILD_S3_FINAL/boot_app0.bin
+-rw-rw-r-- 1 airobat airobat 3.0K Dec  8 19:25 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.partitions.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.partitions.bin
+-rw-rw-r-- 1 airobat airobat 1000K Dec  8 19:25 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bin
+803f411320a823db6b18ab95eb74849b440e486c5ae01efe93280aed6fceebcd  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bin
+=== BUILD CONFIGURATIONS ===
+{
+  "additionalFiles": "../..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32",
+  "hardwareFolders": "/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12,/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12",
+  "otherLibrariesFolders": "/home/airobat/Arduino/libraries",
+  "sketchLocation": "/home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/ARO_ESP1_V92_MANUAL_SAFE_DEV"
+}{
+  "additionalFiles": "",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32s3:FlashSize=16M,FlashMode=qio,PSRAM=opi,USBMode=hwcdc,CDCOnBoot=cdc",
+  "hardwareFolders": "/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12,/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12",
+  "otherLibrariesFolders": "/home/airobat/Arduino/libraries",
+  "sketchLocation": "/home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/ARO_S3_V94_DIAG_MOTOR_OFF"
+}
+=== ACTIVE SERVICES ===
+active
+active
+=== READ-ONLY REVIEW COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: ESP1 and S3 development firmware, aro_unified_sensor_v1.py, aro_sensor_validation_v1.py, aro_sensor_state_v1.py, BUILD_ESP1_FINAL, BUILD_S3_FINAL
+NEXT STEP: ARO-0010.6 Pre-upload compatibility and safety verification

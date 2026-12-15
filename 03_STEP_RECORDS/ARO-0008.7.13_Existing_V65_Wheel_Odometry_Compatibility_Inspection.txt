@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.13
+NAME: Existing V65 Wheel Odometry Compatibility Inspection
+DATE: 2026-12-07 11:00:03
+OBJECTIVE: Identify reusable V65 odometry components for future sensor fusion
+LOCATION: Raspberry Pi via SSH
+COMMAND: cat /home/airobat/aro_wheel_odometry_V65_DEV.py
+OUTPUT: ENC_V65 parsing available; boot ID and sequence validation; stale replay rejection; sequence gap and baseline reset; timestamp validation; maximum encoder gap3s; differential wheel odometry and X Y heading travel calculation available; wheel diameter0.125m track0.3453m CPR618.775; IMU fusion not implemented; physical mapping direction calibration and abnormal count handling require validation; source inspection PASS only; no runtime tests or software changes.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.14 Live sensor telemetry verification summary

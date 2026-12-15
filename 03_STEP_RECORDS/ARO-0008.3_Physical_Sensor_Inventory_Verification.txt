@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.3
+NAME: Physical Sensor Inventory Verification
+DATE: 2026-12-06 19:40:41
+OBJECTIVE: Verify currently installed hardware and physical sensor connections
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User-confirmed physical hardware inventory
+OUTPUT: Raspberry Pi 5: CONNECTED; ESP32 DevKit: CONNECTED; ESP32-S3: CONNECTED; LiDAR: DISCONNECTED; BNO055: CONNECTED; GPS: CONNECTED; Motor Encoders x4: CONNECTED; Ultrasonic Sensors: CONNECTED; IMX708 Camera: CONNECTED; BTS7960 x2: CONNECTED; DC Motors x4: CONNECTED; 12V Motor Battery: FITTED BUT ELECTRICALLY DISCONNECTED; Dual NC E-STOP and Safety Relay: CONNECTED. Physical inventory confirmed by user. Sensor functionality and independent safety validation remain unverified. Motor activation prohibited.
+RESULT: PASS
+CHANGED FILES: Local step record only; no hardware or firmware changes
+NEXT STEP: ARO-0008.4 Current Sensor Software and Configuration Verification

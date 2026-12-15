@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.8.3
+NAME: S3 GPS Web Interface Live Read Verification
+DATE: 2026-12-07 11:10:35
+OBJECTIVE: Verify network access to existing S3 GPS web endpoint
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect S3 WiFi source ip neigh ip route and nmcli active connections
+OUTPUT: S3 source WIFI_AP and HTTP port80 confirmed; Pi connected to Galaxy S9+888d hotspot on 192.168.43.0/24; iw unavailable; S3 actual IP unverified; direct S3 AP access not established; no HTTP request sent; GPS live functionality NOT TESTED; network configuration preserved.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.9.1 Ultrasonic Live Telemetry Availability Verification

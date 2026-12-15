@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.12
+NAME: Telemetry Receiver Parser Inspection
+DATE: 2026-12-07 10:50:10
+OBJECTIVE: Verify IMU message compatibility in Raspberry Pi serial receiver
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep receive_available import and cat aro_serial_diagnostic.py
+OUTPUT: parse_message recognizes ESP1 prefix and preserves generic status including IMU; timestamp generated at Pi reception with second resolution; JSON fields time source status; receive_available reads maximum1024 bytes per call; buffer limit4096 bytes with overflow clear; newline parsing; reset_receiver_buffer available; no IMU-specific filtering; source compatibility PASS; live IMU reception and runtime performance NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.13 Existing V65 wheel odometry compatibility inspection

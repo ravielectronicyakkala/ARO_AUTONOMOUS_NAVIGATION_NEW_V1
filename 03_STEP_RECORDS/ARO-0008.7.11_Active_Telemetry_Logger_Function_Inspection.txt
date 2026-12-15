@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.11
+NAME: Active Telemetry Logger Function Inspection
+DATE: 2026-12-07 10:48:51
+OBJECTIVE: Verify existing telemetry logger source behavior
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed lines270-380 and grep logger references
+OUTPUT: diagnostic_receiver uses existing esp_serial connection protected by esp_lock; receive_available limit10; polling delay0.1s; messages appended as JSON lines to /home/airobat/aro_serial_live.jsonl; no IMU-specific filtering inside logger function; receive_available parsing and timestamp generation NOT VERIFIED; live IMU functionality NOT VERIFIED; no software changes.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.12 Telemetry receive_available parser inspection

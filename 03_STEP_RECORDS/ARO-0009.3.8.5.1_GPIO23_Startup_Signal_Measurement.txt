@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.8.5.1
+NAME: GPIO23 Startup Signal Measurement
+DATE: 2026-12-07 22:24:16
+OBJECTIVE: Measure ESP1 motor enable signal during logic-only reset
+LOCATION: ESP32 GPIO23 and downstream safety relay output
+COMMAND: Technician supervised FNIRSI 1013D oscilloscope measurement
+OUTPUT: Point A before reset 0.00V; Startup Vmax 0.75V; After boot 0.00V; Waveform reported LOW; No unexpected HIGH pulse observed; Point B downstream relay output startup Vmax 0.05V with E-STOP engaged; Pulse duration not measured; Driver input threshold not verified; Measurement completed; Full startup safety and independent cutoff not verified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.5.2 GPIO25 Startup Signal Measurement

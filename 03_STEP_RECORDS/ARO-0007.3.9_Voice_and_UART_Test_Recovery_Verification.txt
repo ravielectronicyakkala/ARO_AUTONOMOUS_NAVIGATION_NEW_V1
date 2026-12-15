@@ -1,0 +1,10 @@
+﻿STEP: ARO-0007.3.9
+NAME: Voice and UART Test Recovery Verification
+DATE: 2026-12-06 18:12:40
+OBJECTIVE: Preserve historical voice UART and software safety test evidence
+LOCATION: Windows Laptop E Drive
+COMMAND: Read-only SSH recovery, file saving, SHA256 verification and full review of ten reports
+OUTPUT: OC119 PASS 5/5. OC120 all five commands acknowledged. OC124 four of five unique commands acknowledged. OC127 two of five acknowledged. OC135 four of five acknowledged. OC138 and OC149 all five acknowledged across sessions. OC111 negative tests PASS 4/4. OC112 link failure blocking PASS. OC113 recovery PASS 5/5. Invalid CRC, invalid action, duplicate rejection, ambiguous activation rejection, 30s timeout and disabled-mode blocking observed. Head and drive command separation demonstrated. Voice recognition errors remain. All drive tests were MOTOR_OFF diagnostic or simulation only. Physical motor safety not established. File size 37000 bytes. Content verification PASS. Uploaded file SHA256 MATCH: 735DFE28944D7987AF86D637EE666ED4DE79C9429C2F069537F410BDF118A6E9.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.5_RECOVERED_VOICE_UART_REPORTS.txt
+NEXT STEP: ARO-0007.3.10 Safety Test Results Recovery

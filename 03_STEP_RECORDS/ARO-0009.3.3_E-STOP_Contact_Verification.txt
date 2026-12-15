@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.3
+NAME: E-STOP Contact Verification
+DATE: 2026-12-07 13:06:04
+OBJECTIVE: Verify both normally closed E-STOP contacts
+LOCATION: ARO Robot Physical Hardware
+COMMAND: E-STOP dual NC continuity test
+OUTPUT: Reported results 6/6 PASS. NC1 Released CLOSED; Pressed OPEN; Reset CLOSED. NC2 Released CLOSED; Pressed OPEN; Reset CLOSED. All reported results match expected states. Contact resistance values and original technician measurement report not supplied. Final E-STOP engaged state must be reconfirmed. Independent motor power cutoff and GPIO23 cutoff remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.4 Safety Relay and Component Suitability

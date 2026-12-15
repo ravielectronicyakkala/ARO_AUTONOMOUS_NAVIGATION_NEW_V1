@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.5
+NAME: Controlled ESP1 Reset and Readback Authorization
+DATE: 2026-12-07 18:43:37
+OBJECTIVE: Record explicit user approval for controlled ESP1 reset and flash readback
+LOCATION: Project authorization
+COMMAND: Manual user approval
+OUTPUT: User explicitly approved ESP1 reset and flash readback only. Flash size detection, backup and normal boot recovery permitted within the reviewed procedure. Firmware write, erase, upload, ESP32-S3 reset, Raspberry Pi restart and motor activation prohibited. Physical motor isolation must remain in place. Serial port availability and backup storage must be verified before execution. No reset or readback performed yet.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.6 Pre-Readback Port and Backup Storage Verification

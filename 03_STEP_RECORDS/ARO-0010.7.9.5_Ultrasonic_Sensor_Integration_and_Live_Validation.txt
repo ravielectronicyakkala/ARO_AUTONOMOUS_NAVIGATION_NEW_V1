@@ -1,0 +1,10 @@
+﻿STEP: ARO-0010.7.9.5
+NAME: Ultrasonic Sensor Integration and Live Validation
+DATE: 2026-12-09 18:45:38
+OBJECTIVE: Enable stationary ultrasonic telemetry with motor power isolated
+LOCATION: Raspberry Pi 5 and ESP32-S3
+COMMAND: Consolidated steps ARO-0010.7.9.2 through ARO-0010.7.9.4.16
+OUTPUT: Root cause: stationary ultrasonic sampling absent. Separate development copy created. Interrupt-based echo sampling, 30ms timeout, sample age correction and 100ms trigger guard implemented. Compilation PASS: flash 1026387 bytes, RAM 50060 bytes. Binary SHA256 001fa0e4e5e00a35d5a7c422866a354e968d22888dfd2ce2cc6086a1f78efcaa. Bootloader and partition exact match. Authorized application-only upload at 0x10000 PASS, 1026528 bytes, written hash verified. Four system services active. Live US_V1 packets 120/120 valid, sequence 1152-1271, no sequence gaps, distance 19.35-93.83cm, maximum reported age 239ms. User confirmed voice, face tracking and auto search ON/OFF regression 4/4 PASS. Limitations: calibrated accuracy, no-echo handling, unified live state validation and trigger conflict runtime behavior remain unverified. Legacy 3cm fallback is not a physical measurement. Motor operation not authorized. Independent safety approval pending.
+RESULT: PASS
+CHANGED FILES: ULTRASONIC_DEV/ARO_S3_V94_DIAG_MOTOR_OFF/ARO_S3_V94_DIAG_MOTOR_OFF.ino; ULTRASONIC_DEV/BUILD_S3_ULTRASONIC_FINAL; ESP32-S3 application partition
+NEXT STEP: Consolidated unified live sensor validation with motor power isolated

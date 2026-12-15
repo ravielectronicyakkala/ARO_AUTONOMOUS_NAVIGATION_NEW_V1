@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.1
+NAME: Independent Hardware Safety Test Plan
+DATE: 2026-12-07 12:55:01
+OBJECTIVE: Establish sequential independent safety validation plan
+LOCATION: Laptop Project Records
+COMMAND: Prepare safety validation test sequence
+OUTPUT: Planned tests: ARO-0009.3.2 electrical isolation; 3.3 E-STOP contacts; 3.4 relay and component suitability; 3.5 independent motor power cutoff; 3.6 GPIO23 enable cutoff; 3.7 active firmware identity; 3.8 startup restart safety; 3.9 PWM output safety; 3.10 watchdog deadman cutoff; 3.11 communication failure protection; 3.12 independent final review. Qualified technician review required before electrical testing. Verify and save each step. Planning PASS only. No electrical tests performed. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.2 Electrical Isolation Verification

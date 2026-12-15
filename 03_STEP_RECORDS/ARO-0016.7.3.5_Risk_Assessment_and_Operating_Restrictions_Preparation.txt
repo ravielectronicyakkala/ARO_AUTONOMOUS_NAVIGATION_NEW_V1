@@ -1,0 +1,10 @@
+﻿STEP: ARO-0016.7.3.5
+NAME: Risk Assessment and Operating Restrictions Preparation
+DATE: 2026-12-11 07:12:01
+OBJECTIVE: Prepare preliminary risk assessment and operating restrictions for independent examiner
+LOCATION: Laptop and ARO Project Records
+COMMAND: Review existing safety evidence and prepare A4 risk assessment document
+OUTPUT: Eight hazard categories, existing safeguards, outstanding safety requirements and operating restrictions documented. ARO_Risk_Assessment_Operating_Restrictions.docx prepared and user accepted. Final risk acceptance and examiner disposition remain pending. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Risk assessment Word document and local step record only
+NEXT STEP: ARO-0016.7.3.6 Final Safety Inspection File

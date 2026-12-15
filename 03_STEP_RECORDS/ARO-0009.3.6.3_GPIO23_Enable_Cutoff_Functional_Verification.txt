@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.6.3
+NAME: GPIO23 Enable Cutoff Functional Verification
+DATE: 2026-12-07 15:07:21
+OBJECTIVE: Verify independent GPIO23 enable cutoff functionality
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted isolated voltage measurement
+OUTPUT: GPIO23 released 0V and pressed 0V. Driver 1 and Driver 2 enable inputs measured 0V in released, pressed and reset conditions. GPIO23 after reset not measured. Motor power isolation, no movement, hardware cutoff and final test supply disconnection reported confirmed. Idle LOW verification PASS. Independent HIGH signal cutoff NOT TESTED because GPIO23 remained LOW throughout. Automatic restart prevention under active command remains unverified. Motor activation NOT AUTHORIZED.
+RESULT: NOT TESTED
+CHANGED FILES: Step record only; no hardware or firmware changes reported
+NEXT STEP: ARO-0009.3.6.4 Independent Enable Cutoff Evidence Review

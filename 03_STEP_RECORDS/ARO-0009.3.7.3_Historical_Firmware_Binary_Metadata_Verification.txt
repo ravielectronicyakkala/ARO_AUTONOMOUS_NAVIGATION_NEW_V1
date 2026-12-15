@@ -1,0 +1,29 @@
+﻿STEP: ARO-0009.3.7.3
+NAME: Historical Firmware Binary Metadata Verification
+DATE: 2026-12-07 15:26:48
+OBJECTIVE: Collect historical firmware binary dates sizes and SHA256 hashes
+LOCATION: Raspberry Pi Arduino cache and home directory
+COMMAND: Read-only metadata and SHA256 inspection using xargs
+OUTPUT: -rw-rw-r-- 1 airobat airobat 374656 2026-11-14 14:51:43.911599009 +0530 /home/airobat/.cache/arduino/sketches/C80BCDB0021784DF90860E8FDB262AD5/ARO_ESP1_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+505bb1f33243c3b2f952cbea558a48596d4ba30cadcb695e2f31c3f56846569f  /home/airobat/.cache/arduino/sketches/C80BCDB0021784DF90860E8FDB262AD5/ARO_ESP1_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 372016 2026-11-17 19:30:08.121854810 +0530 /home/airobat/.cache/arduino/sketches/C9EFEB4A98408DC4BFA91F9D6F893D35/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+c8b1ed4f5b252394d0b27d39885e70faa9408bfdfbcd6f8bfa1eac6e46099975  /home/airobat/.cache/arduino/sketches/C9EFEB4A98408DC4BFA91F9D6F893D35/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 372672 2026-11-23 20:51:17.703091469 +0530 /home/airobat/.cache/arduino/sketches/09A192C3475BB1E16D4055C948FC562C/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+55534cde475390150230bddd699b941d05aadf732c11408e3cdbbf1b12ff2075  /home/airobat/.cache/arduino/sketches/09A192C3475BB1E16D4055C948FC562C/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 374240 2026-11-14 06:25:51.706462623 +0530 /home/airobat/.cache/arduino/sketches/BB9D4C6FA9B9A13A990827C1B6280030/ARO_ESP1_V93_ONE_SHOT_DEV.ino_flashed.bin
+04ef0b270db287205c0fcb13ce7dd3fb21346e50bf4039d54e05fdd81a20f22e  /home/airobat/.cache/arduino/sketches/BB9D4C6FA9B9A13A990827C1B6280030/ARO_ESP1_V93_ONE_SHOT_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 375872 2026-11-14 16:04:31.293637610 +0530 /home/airobat/.cache/arduino/sketches/A01F475BAD7BAEFF878FBA317DD4C313/ARO_ESP1_V95_FIRST_BLOCK_MOTOR_OFF.ino_flashed.bin
+a07fe0b02682c23f5a9bbdf1fc96dbd10f6eef73c55069114feef0b073f1c834  /home/airobat/.cache/arduino/sketches/A01F475BAD7BAEFF878FBA317DD4C313/ARO_ESP1_V95_FIRST_BLOCK_MOTOR_OFF.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 1009088 2026-11-05 20:07:22.105690189 +0530 /home/airobat/.cache/arduino/sketches/C7D4640E11A93C6C144AB3E5C0C0CEA8/ARO_S3_V57_SMOOTH_TRACK_DEV.ino_flashed.bin
+f97d8ce41816df71d20ad0d84e12a57fd66b14a486ca60727e9317452ed3bcc0  /home/airobat/.cache/arduino/sketches/C7D4640E11A93C6C144AB3E5C0C0CEA8/ARO_S3_V57_SMOOTH_TRACK_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 1014752 2026-11-14 15:07:48.670040330 +0530 /home/airobat/.cache/arduino/sketches/FF5C84AF46E81D3E41D5C68C7B11E4D7/ARO_S3_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+0e358742d9ece6768e862fe751be3c68d090c8b89c08cd036a61e0579f71f428  /home/airobat/.cache/arduino/sketches/FF5C84AF46E81D3E41D5C68C7B11E4D7/ARO_S3_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 372672 2026-11-21 17:15:44.658783829 +0530 /home/airobat/OC342_ESP1_FLASH_READBACK.bin
+-rw-rw-r-- 1 airobat airobat 372672 2026-11-21 17:24:23.679901517 +0530 /home/airobat/OC352_ESP1_FLASH_READBACK.bin
+1377c3bd480a3f3cca568f71b265076b11d1d264e771aaf2d8d67fb3dfc91732  /home/airobat/OC342_ESP1_FLASH_READBACK.bin
+7f55fadbd572a22f31e8d82332425766a2ae15ac671f5ca38facde3f7e80fa78  /home/airobat/OC352_ESP1_FLASH_READBACK.bin
+=== FIRMWARE METADATA VERIFICATION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.7.4 Historical Flash Readback Comparison and Identity Review

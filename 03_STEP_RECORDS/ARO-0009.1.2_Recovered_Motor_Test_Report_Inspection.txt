@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.1.2
+NAME: Recovered Motor Test Report Inspection
+DATE: 2026-12-07 12:15:25
+OBJECTIVE: Review historical motor movement and cutoff safety evidence
+LOCATION: Laptop Project Test Results
+COMMAND: Read ARO-0007.3.1_RECOVERED_MOTOR_TEST_REPORTS.txt
+OUTPUT: 2026-11-16 historical bench tests forward backward left right PASS 4/4 at248ms using FNIRSI1013D scope 12V supply 1A current limit wheels lifted; final GPIO23 0V motors stopped; post-boot locked1 active0; controlled forward floor pulse PASS at248ms without current limit trigger; sustained driving and other floor directions unverified. Nov23 reconstructed summaries report UART STOP PING/PONG heartbeat USB disconnect and drive failure disable PASS; E-STOP and 250ms cutoff previously reported; original logs incomplete; heartbeat cleanup serial conflict resolution and independent hardware validation pending. Current firmware identity unverified. Motor activation NOT AUTHORIZED. Report inspection PASS only.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.1.3 Consolidated Safety Evidence Classification

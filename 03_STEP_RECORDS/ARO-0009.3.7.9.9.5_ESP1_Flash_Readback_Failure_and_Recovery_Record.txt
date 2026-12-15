@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.9.5
+NAME: ESP1 Flash Readback Failure and Recovery Record
+DATE: 2026-12-07 19:03:22
+OBJECTIVE: Document failed 460800 baud flash readback, USB diagnostics and successful communication recovery
+LOCATION: Raspberry Pi and Laptop PowerShell
+COMMAND: Substeps .1 SSH connection; .2 esptool read-flash 0x000000 0x400000 at 460800 baud; .3 backup directory, kernel journal and lsusb inspection; .4 post-failure telemetry and service verification
+OUTPUT: SSH PASS. ESP32-D0WD-V3 connected and RAM stub started. Baud changed to 460800. Readback failed at address 0x0006a000, 424 KB, 10.4 percent, with Packet content transfer stopped error. Hard reset via RTS reported. Backup directory /home/airobat/ARO_ESP1_READBACK_20261207_fjr6iG exists with permission 700 but no binary file. No matching USB kernel error events in inspected 15-minute window. CP2102 and S3 USB devices detected. Exact failure cause unconfirmed. Recovery inspection at 2026-12-07 19:02:05: voice and face tracker services active; new ESP1 boot ID 670019768; encoder sequence 320-335, 16 consecutive records, all counts zero; PONG sequence 1203-1206, 4 consecutive records; live log updated 19:02:05.598585476, size 643437652 bytes. Communication recovery PASS. Full flash readback FAIL. No firmware write, erase or motor activation performed. Active firmware identity and physical output safety remain unverified.
+RESULT: FAIL
+CHANGED FILES: Empty protected backup directory and laptop step record
+NEXT STEP: ARO-0009.3.7.9.9.6 Controlled ESP1 Flash Readback Retry at 115200 Baud

@@ -1,0 +1,13 @@
+﻿STEP: ARO-0004.7.5
+NAME: SSH Capture Verification
+DATE: 2026-12-06 15:33:05
+OBJECTIVE: Verify automatic Raspberry Pi SSH command and output capture
+LOCATION: Windows Laptop to Raspberry Pi
+COMMAND:  ssh -o ConnectTimeout=10 airobat@192.168.43.91 "hostname; date; echo ARO_SSH_CAPTURE_TEST" 
+OUTPUT: airobat
+Sun  6 Dec 15:32:25 +0530 2026
+ARO_SSH_CAPTURE_TEST
+
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0004.7.6 Capture and Record Integration Verification

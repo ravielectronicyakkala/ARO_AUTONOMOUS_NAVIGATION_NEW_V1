@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.10.5.4.7
+NAME: S3 Readback Method and Explicit Authorization
+DATE: 2026-12-07 19:51:15
+OBJECTIVE: Record verified prerequisites and explicit authorization for controlled ESP32-S3 flash readback and recovery
+LOCATION: Laptop E Drive and Raspberry Pi
+COMMAND: Read-only serial ownership inspection, storage verification and explicit user authorization checklist
+OUTPUT: Privileged serial ownership verified: ttyACM0 owned by voice service Python PID 1464; ttyUSB0 no owner detected. Initial sudo noninteractive authentication failure resolved using interactive SSH. Raspberry Pi storage 26G available. Laptop E Drive free 148813451264 bytes. Backup folder exists True. Safety readiness previously confirmed 10/10. User explicitly authorized 7/7 operations: temporary voice service stop, S3 serial release, S3 download mode reset, flash ID and full flash readback, normal boot reset, voice service restoration and function verification, Pi and laptop backup saving. Firmware write, erase, ESP1 reset, Raspberry Pi restart and motor activation NOT AUTHORIZED. Current S3 flash capacity, firmware identity and actual recovery remain unverified. No controller or service changes performed during this step.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.10.5.5 Controlled S3 Serial Port Release

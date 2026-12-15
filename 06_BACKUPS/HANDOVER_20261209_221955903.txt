@@ -1,0 +1,2309 @@
+﻿ARO AUTONOMOUS NAVIGATION V1 - CHAT HANDOVER
+GENERATED: 2026-12-09 19:39:30
+
+=== PROJECT MASTER ===
+PROJECT: ARO AUTONOMOUS NAVIGATION V1
+START DATE: 2026-12-06
+LAST UPDATE: 2026-12-09 19:39:30
+CURRENT STAGE: Sensor Fusion MOTOR OFF - Safety Approval Pending
+LAST COMPLETED STEP: ARO-0011.7.2
+ARO-0001: Create Project Folders - PASS
+ARO-0001.1: First Step Record Saved - PASS
+CURRENT STEP: ARO-0012 - Sensor Fusion MOTOR OFF
+NEXT STEP: ARO-0012.1 - Existing Sensor Fusion Code and IMU Evidence Review
+RECORD FOLDER: 03_STEP_RECORDS
+SAFETY: Motor battery disconnected and E-STOP engaged until safety validation
+RULE: Verify and save every step before proceeding
+ARO-0002: Create Project Master File - PASS
+ARO-0003: Automatic Terminal Logging - PASS (PowerShell and non-interactive SSH)
+ARO-0004.7.5: SSH Capture Verification - PASS
+ARO-0004: Automatic Step Record System - PASS
+ARO-0005: Chat Handover System - PASS
+ARO-0005.5.4: Final Handover Verification - PASS
+ARO-0006.1: Previous Pi File Discovery - PASS
+ARO-0006: Previous Pi Project Discovery - PASS
+ARO-0007: Previous Test Record Recovery - PASS
+ARO-0008.5.3.3.10: Auto Search Final Laptop Backup - PASS
+ARO-0008.12.1: Autonomous Navigation Hardware Verification Summary - PASS
+ARO-0009.3.12: Final Independent Safety Review - PASS
+ARO-0010.8.25: Consolidated LiDAR and Unified Live Sensor Integration - PASS
+ARO-0011.7.2: Consolidated Wheel Odometry Development and Validation - PASS
+
+=== STEP RECORDS ===
+=== ARO-0001_Create_Project_Folders.txt ===
+STEP: ARO-0001
+NAME: Create Project Folders
+DATE: 2026-12-06 15:17:18
+RESULT: PASS
+VERIFIED FOLDERS: 10/10
+NEXT STEP: ARO-0002
+FOLDER LIST:
+00_PROJECT_MASTER
+01_PREVIOUS_WORK
+02_HARDWARE_DETAILS
+03_STEP_RECORDS
+04_TEST_RESULTS
+05_SOURCE_CODES
+06_BACKUPS
+07_ERRORS_AND_FIXES
+08_SAFETY_RECORDS
+09_CHAT_HANDOVER
+
+=== ARO-0002_Create_Project_Master_File.txt ===
+STEP: ARO-0002
+NAME: Create Project Master File
+DATE: 2026-12-06 15:18:40
+RESULT: PASS
+VERIFIED FILE: E:\ARO_AUTONOMOUS_NAVIGATION_V1\00_PROJECT_MASTER\PROJECT_MASTER.txt
+NEXT STEP: ARO-0003
+
+=== ARO-0003_Automatic_Terminal_Logging.txt ===
+STEP: ARO-0003
+NAME: Automatic Terminal Logging
+DATE: 2026-12-06 15:22:24
+RESULT: PASS
+POWERSHELL LOGGING: PASS
+NON-INTERACTIVE SSH LOGGING: PASS
+INTERACTIVE SSH LOGGING: NOT TESTED
+POWERSHELL LOG: Terminal_20261206_151915.txt
+SSH LOG: SSH_Test_20261206_152125.txt
+NEXT STEP: ARO-0004
+
+=== ARO-0004.3_Script_Syntax_Verification.txt ===
+STEP: ARO-0004.3
+NAME: Script Syntax Verification
+DATE: 2026-12-06 15:26:34
+OBJECTIVE: Verify PowerShell script syntax
+LOCATION: Windows Laptop
+COMMAND: [System.Management.Automation.Language.Parser]::ParseFile($Script,[ref]$Tokens,[ref]$ParseErrors)
+OUTPUT: ARO-0004.3 SYNTAX CHECK PASS
+RESULT: PASS
+CHANGED FILES: None
+NEXT STEP: ARO-0004.4 Record Saving Verification
+
+=== ARO-0004.7.5_SSH_Capture_Verification.txt ===
+STEP: ARO-0004.7.5
+NAME: SSH Capture Verification
+DATE: 2026-12-06 15:33:05
+OBJECTIVE: Verify automatic Raspberry Pi SSH command and output capture
+LOCATION: Windows Laptop to Raspberry Pi
+COMMAND:  ssh -o ConnectTimeout=10 airobat@192.168.43.91 "hostname; date; echo ARO_SSH_CAPTURE_TEST" 
+OUTPUT: airobat
+Sun  6 Dec 15:32:25 +0530 2026
+ARO_SSH_CAPTURE_TEST
+
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0004.7.6 Capture and Record Integration Verification
+
+=== ARO-0004_Automatic_Step_Record_System.txt ===
+STEP: ARO-0004
+NAME: Automatic Step Record System
+DATE: 2026-12-06 15:37:38
+OBJECTIVE: Create and verify automatic project documentation tools
+LOCATION: Windows Laptop E Drive
+COMMAND: Save-ARO-Step.ps1; Invoke-ARO-Command.ps1; Update-ARO-Master.ps1
+OUTPUT: ARO-0004.1 Folder PASS; 4.2 Record Script PASS; 4.3 Syntax PASS; 4.4 Record Saving PASS after policy fix; 4.5 Duplicate Protection PASS; 4.6 Error Recording PASS; 4.7 Command Capture, Controlled Error Capture, SSH Capture and Record Integration PASS; 4.8 Master Update, Backup and Missing Record Protection PASS. LIMITATIONS: Interactive SSH, SSH failure handling, FAIL record rejection and backup restore NOT TESTED. Capture and Save require separate calls.
+RESULT: PASS
+CHANGED FILES: Three PowerShell automation scripts, step records, error record, master file and master backup
+NEXT STEP: ARO-0004.10 Final Master Update
+
+=== ARO-0005.5.4_Final_Handover_Verification.txt ===
+STEP: ARO-0005.5.4
+NAME: Final Handover Verification
+DATE: 2026-12-06 15:46:46
+OBJECTIVE: Verify refreshed handover content and previous handover backup
+LOCATION: Windows Laptop E Drive
+COMMAND: New-ARO-Handover.ps1 and SHA256 backup verification
+OUTPUT: HANDOVER GENERATED; ARO-0005.5.4 FINAL HANDOVER VERIFICATION PASS; File size 6226 bytes; Backup SHA256 PASS; Updated master, final step record and error record verified
+RESULT: PASS
+CHANGED FILES: LATEST_HANDOVER.txt and previous handover backup
+NEXT STEP: ARO-0006 Previous Pi Project Discovery
+
+=== ARO-0005_Chat_Handover_System.txt ===
+STEP: ARO-0005
+NAME: Chat Handover System
+DATE: 2026-12-06 15:45:00
+OBJECTIVE: Generate a reusable project handover file for new ChatGPT conversations
+LOCATION: Windows Laptop E Drive
+COMMAND: New-ARO-Handover.ps1
+OUTPUT: ARO-0005.1 Initial creation FAIL; 5.1.1 Diagnosis PASS; 5.1.2 Single-line creation retry PASS; 5.2 Syntax PASS; 5.3 Handover generation PASS (4827 bytes); 5.4 Content verification PASS; 5.5.1 Error record saved PASS. LIMITATIONS: Handover backup and new chat continuation NOT TESTED. Only saved records are included. Manual generation and upload required.
+RESULT: PASS
+CHANGED FILES: New-ARO-Handover.ps1, LATEST_HANDOVER.txt and script creation error record
+NEXT STEP: ARO-0005.5.3 Master Update
+
+=== ARO-0006.1_Previous_Pi_File_Discovery.txt ===
+STEP: ARO-0006.1
+NAME: Previous Pi File Discovery
+DATE: 2026-12-06 16:12:24
+OBJECTIVE: Discover and preserve previous Raspberry Pi project file paths
+LOCATION: Raspberry Pi and Windows Laptop E Drive
+COMMAND:  ssh -o ConnectTimeout=10 airobat@192.168.43.91 "set -o pipefail; find /home/airobat -maxdepth 3 | grep -v '/[.]' | grep -Ei 'aro|lidar|navigation|obstacle|bno055|gps|motor|sensor|slam|encoder|odometry|test' | sort" 
+OUTPUT: Discovery retry COMPLETED; 4292 lines; 309664 bytes; Full file list saved at E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt; SSH quotation error resolved and recorded at E:\ARO_AUTONOMOUS_NAVIGATION_V1\07_ERRORS_AND_FIXES\ARO-0006.1_SSH_Find_Quotation_Error.txt. Source contents and previous test results not yet verified.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\07_ERRORS_AND_FIXES\ARO-0006.1_SSH_Find_Quotation_Error.txt
+NEXT STEP: ARO-0006.2 Previous Source Code Identification
+
+=== ARO-0006.2.4_Voice_and_Motor_Bench_Source_Identification.txt ===
+STEP: ARO-0006.2.4
+NAME: Voice and Motor Bench Source Identification
+DATE: 2026-12-06 16:20:12
+OBJECTIVE: Preserve previous voice drive, UART and motor bench source identification
+LOCATION: Windows Laptop E Drive
+COMMAND: Review 179 source paths in navigation shortlist
+OUTPUT: Voice candidates: aro_live_VOICE_DRIVE_DEV.py, aro_simple_drive.py, aro_integration_adapter.py, aro_audio_router_dev.py, aro_voice_uart_diag.py, aro_esp32_motor_adapter.py, test_aro_offline_regression.py. Motor candidates: ARO_MOTOR_BENCH_V1, V2_SAFE_DEV, MOTOR_INTEGRATION_V3, V67-V70 motor bench, V88 real motor bench and UART guard. Historical backup names OC120, OC129, OC139, OC151, V70, V73 and V74 identified. Actual source contents and historical test results not yet verified.
+RESULT: PASS
+CHANGED FILES: None - identification record only
+NEXT STEP: ARO-0006.3 Final Discovery Record and Master Update
+
+=== ARO-0006.2_Previous_Source_Code_Identification.txt ===
+STEP: ARO-0006.2
+NAME: Previous Source Code Identification
+DATE: 2026-12-06 16:18:48
+OBJECTIVE: Identify reusable navigation and safety source code candidates
+LOCATION: Windows Laptop E Drive
+COMMAND: Review saved navigation source shortlist
+OUTPUT: 179 unique source paths reviewed. Key candidates: lidar_control_v6.py, lidar_monitor_v3.py, lidar_calibrate.py, lidar_obstacles.py, lidar_auto.py, aro_sensor_fusion.py, aro_fusion_map.py, aro_wheel_odometry_V65_DEV.py, navigation_test.py, aro_exhibition_nav_decision_v2_motor_off.py, aro_c1_safety_v234.py, aro_90_turn_diagnostic.py. Motor safety development versions V70 to V95 identified. Source contents, active firmware and historical test results remain unverified.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.2.1_NAVIGATION_SOURCE_LIST.txt
+NEXT STEP: ARO-0007 Previous Test Record Recovery
+
+=== ARO-0006_Previous_Pi_Project_Discovery.txt ===
+STEP: ARO-0006
+NAME: Previous Pi Project Discovery
+DATE: 2026-12-06 16:20:51
+OBJECTIVE: Recover and identify previous ARO navigation, voice drive, motor bench and safety development files
+LOCATION: Raspberry Pi and Windows Laptop E Drive
+COMMAND: Review ARO-0006.1, ARO-0006.2 and ARO-0006.2.4 records
+OUTPUT: 4292 discovered paths saved; 179 source paths shortlisted and reviewed; LiDAR, navigation, mapping, sensor fusion, odometry, voice drive, UART, motor bench and safety firmware candidates identified. SSH discovery error resolved. Source contents, active firmware identity and historical test results remain unverified. Discovery limited to non-hidden paths within depth 3.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.2.1_NAVIGATION_SOURCE_LIST.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\07_ERRORS_AND_FIXES\ARO-0006.1_SSH_Find_Quotation_Error.txt
+NEXT STEP: ARO-0006.4 Master and Handover Update
+
+=== ARO-0007.3.13_Safety_Test_Recovery_Verification.txt ===
+STEP: ARO-0007.3.13
+NAME: Safety Test Recovery Verification
+DATE: 2026-12-06 18:29:41
+OBJECTIVE: Preserve historical hardware and software safety evidence
+LOCATION: Windows Laptop E Drive
+COMMAND: Read-only SSH recovery of six safety reports, content review, file saving and SHA256 verification
+OUTPUT: V62 firmware verification and motor-off safety lock reported PASS. V63 GPIO23,25,26,18,19 static voltage 0V PASS 5/5. Short PWM pulses not ruled out. V93 compilation and source integrity PASS. 550ms offline logic PASS 5/5. ESP32 timer validation pending in V93 report. OC67 recorded 34 locked motor-off safety states. Independent cutoff and 550ms cutoff later REPORTED PASS, but independent hardware validation remains PENDING. Flashed firmware identity UNVERIFIED. Motor activation NOT AUTHORIZED. SIMULATION ONLY. File size 9629 bytes. Content verification PASS. SHA256: 66152A86C25B9413AC09AA0A3762A04C0DE859CE597403FC7F1BC61797BF5039. Captured text contains minor encoding errors. Original Pi file byte-level integrity and current hardware safety not established.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.10_RECOVERED_SAFETY_REPORTS.txt
+NEXT STEP: ARO-0007.3.14 Sensor and Navigation Test Results Recovery
+
+=== ARO-0007.3.18_Sensor_and_Navigation_Test_Recovery.txt ===
+STEP: ARO-0007.3.18
+NAME: Sensor and Navigation Test Recovery
+DATE: 2026-12-06 18:41:39
+OBJECTIVE: Preserve historical navigation and sensor test evidence
+LOCATION: Windows Laptop E Drive
+COMMAND: Read-only SSH recovery, local file saving, integrity verification and selective report review
+OUTPUT: BNO055 manual heading PASS 4/4. Encoder mapping and manual forward directions PASS 4/4. M1 ENC1 GPIO34/35 positive, M2 ENC3 GPIO36/39 negative, M3 ENC2 GPIO32/33 positive, M4 ENC4 GPIO27/14 negative. Offline odometry PASS 4/4. Live encoder parsing, manual odometry and straight calculation PASS. V63 offline protocol simulation PASS 7/7. V66 ESP1-S3-Pi telemetry and metadata parsing PASS. Stationary travel 0.000m. Historical LiDAR health status 0 and raw scan data available. LiDAR full stability not verified; report separators merged in raw logs. Real motor-driven odometry, movement accuracy, real reset recovery and autonomous navigation not verified. File size 53928658 bytes. Local content verification PASS. SHA256 D73573D4CD4CFE879471E6755551449793B02936A487AE68BA25BAD2A2E411AC. Original Pi file hashes not verified. Current hardware safety not established.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.14_RECOVERED_SENSOR_NAVIGATION_REPORTS.txt
+NEXT STEP: ARO-0007.4 Final Previous Work Recovery Verification
+
+=== ARO-0007.3.4_Motor_Test_Recovery_Verification.txt ===
+STEP: ARO-0007.3.4
+NAME: Motor Test Recovery Verification
+DATE: 2026-12-06 16:27:57
+OBJECTIVE: Preserve historical motor test results and recovered report integrity
+LOCATION: Windows Laptop E Drive
+COMMAND: Recover four motor reports using read-only SSH, save and verify content and SHA256
+OUTPUT: Four reports recovered. 2026-11-16: Forward, Backward, Left and Right bench pulses recorded PASS at 248ms. Controlled forward floor pulse recorded PASS. Final GPIO23 0V and motors stopped. 2026-11-23: UART, STOP, PING/PONG, heartbeat, USB disconnect detection and drive failure disable reported PASS. Three November 23 summaries are reconstructed reports, not original logs. Pending: heartbeat cleanup, serial conflict resolution, independent hardware safety validation, voice-integrated physical movement and sustained driving. Saved file 3171 bytes. Content verification PASS. SHA256: 1016BB800EB6CCE76D7CF5CDF33730BE7EC99210FD770EF70188B3C85EBBFA5E. Historical results do not establish current hardware safety.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.1_RECOVERED_MOTOR_TEST_REPORTS.txt
+NEXT STEP: ARO-0007.3.5 Voice and UART Test Results Recovery
+
+=== ARO-0007.3.9_Voice_and_UART_Test_Recovery_Verification.txt ===
+STEP: ARO-0007.3.9
+NAME: Voice and UART Test Recovery Verification
+DATE: 2026-12-06 18:12:40
+OBJECTIVE: Preserve historical voice UART and software safety test evidence
+LOCATION: Windows Laptop E Drive
+COMMAND: Read-only SSH recovery, file saving, SHA256 verification and full review of ten reports
+OUTPUT: OC119 PASS 5/5. OC120 all five commands acknowledged. OC124 four of five unique commands acknowledged. OC127 two of five acknowledged. OC135 four of five acknowledged. OC138 and OC149 all five acknowledged across sessions. OC111 negative tests PASS 4/4. OC112 link failure blocking PASS. OC113 recovery PASS 5/5. Invalid CRC, invalid action, duplicate rejection, ambiguous activation rejection, 30s timeout and disabled-mode blocking observed. Head and drive command separation demonstrated. Voice recognition errors remain. All drive tests were MOTOR_OFF diagnostic or simulation only. Physical motor safety not established. File size 37000 bytes. Content verification PASS. Uploaded file SHA256 MATCH: 735DFE28944D7987AF86D637EE666ED4DE79C9429C2F069537F410BDF118A6E9.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.5_RECOVERED_VOICE_UART_REPORTS.txt
+NEXT STEP: ARO-0007.3.10 Safety Test Results Recovery
+
+=== ARO-0007_Previous_Test_Record_Recovery.txt ===
+STEP: ARO-0007
+NAME: Previous Test Record Recovery
+DATE: 2026-12-06 18:43:07
+OBJECTIVE: Recover and preserve historical ARO test evidence for autonomous navigation development
+LOCATION: Windows Laptop E Drive
+COMMAND: Read-only SSH report recovery, local saving, selective review and final SHA256 verification
+OUTPUT: Motor, Voice UART, Safety, Sensor and Navigation report recovery completed. All four local report hashes and corresponding PASS step records verified. Historical motor pulse tests, manual encoder tests, BNO055 heading tests, odometry logic and telemetry evidence preserved. Limitations: LiDAR full stability not verified. Original Pi file hashes not verified. Uploaded voice report hash was not independently checked; only local file hash matched. Initial discovery keyword filter matched the home path and was limited to non-hidden paths within depth 3. Source inventory is not exhaustive and source contents remain incompletely reviewed. Current firmware identity and independent hardware safety remain unverified. Autonomous navigation and real motor-driven odometry not verified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.1_RECOVERED_MOTOR_TEST_REPORTS.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.5_RECOVERED_VOICE_UART_REPORTS.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.10_RECOVERED_SAFETY_REPORTS.txt; E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.14_RECOVERED_SENSOR_NAVIGATION_REPORTS.txt
+NEXT STEP: ARO-0007.6 Master and Handover Update
+
+=== ARO-0008.1_Current_Hardware_Interface_Inventory.txt ===
+STEP: ARO-0008.1
+NAME: Current Hardware Interface Inventory
+DATE: 2026-12-06 19:29:17
+OBJECTIVE: Read-only verification of current Raspberry Pi hardware interfaces
+LOCATION: Raspberry Pi via Laptop PowerShell SSH
+COMMAND: ssh -o ConnectTimeout=10 airobat@192.168.43.91; hostname; date; lsusb; list serial and I2C interfaces
+OUTPUT: Inventory completed at 2026-12-06 18:51:54. CP210x USB UART 10c4:ea60 detected on ttyUSB0. Espressif USB JTAG 303a:1001 detected on ttyACM0. PCM2902 USB Audio Codec 08bb:2902 detected. Serial by-id mappings verified. I2C interfaces 11,13,14 detected; i2c-4 alias to i2c-11. LiDAR physically disconnected as confirmed by user. BNO055, GPS, encoders, sensor functionality and active firmware identity not verified. Motor activation not authorized.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi; local step record only
+NEXT STEP: ARO-0008.2 Current Sensor Inventory Verification
+
+=== ARO-0008.10.1_VL53L0X_Live_Telemetry_Availability_Verification.txt ===
+STEP: ARO-0008.10.1
+NAME: VL53L0X Live Telemetry Availability Verification
+DATE: 2026-12-07 11:15:32
+OBJECTIVE: Check existing telemetry log for four VL53L0X sensors
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect last2000 JSONL records using VL53L0X and cliff sensor keyword filter
+OUTPUT: 2026-12-07 11:15:08; no matching VL53L0X telemetry messages found; four sensor live measurements and cliff detection functionality NOT VERIFIED; absence of telemetry does not establish sensor failure.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.10.2 VL53L0X Telemetry and Safety Logic Verification
+
+=== ARO-0008.10.2_VL53L0X_Telemetry_and_Safety_Logic_Verification.txt ===
+STEP: ARO-0008.10.2
+NAME: VL53L0X Telemetry and Safety Logic Verification
+DATE: 2026-12-07 11:16:35
+OBJECTIVE: Verify four ToF sensor safety logic and telemetry interfaces
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect ESP1 source lines1170-1390 and 1630-1675
+OUTPUT: Four VL53L0X sensors have initialization mux range validity timeout stale data cliff threshold and complete cycle checks; cycle timeout450ms; sensor faults invoke safetyLatch; unsafe scheduler condition invokes motorsOff; local USB Serial SENSOR_DIAG every500ms includes RL RR FL FR; inspected S3 UART telemetry transmits ENC_V65 but no ToF distance data; source inspection PASS only; live sensor functionality active firmware identity and physical motor cutoff NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.10.3 Existing VL53L0X Local Diagnostic Availability Verification
+
+=== ARO-0008.10.3_Existing_VL53L0X_Local_Diagnostic_Availability_Verification.txt ===
+STEP: ARO-0008.10.3
+NAME: Existing VL53L0X Local Diagnostic Availability Verification
+DATE: 2026-12-07 11:18:15
+OBJECTIVE: Verify existing ESP1 USB diagnostic interface and user permissions without opening serial port
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect ttyUSB0 device fuser serial source configuration and user groups
+OUTPUT: ttyUSB0 available; root dialout permissions; no process reported by fuser; source Serial baud115200; S3 UART115200 8N1; airobat member of dialout; serial port not opened; no reset initiated; DTR RTS reset risk remains unverified; live VL53L0X measurements NOT TESTED; interface inspection PASS only.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.10.4 Safe Local Diagnostic Method Verification
+
+=== ARO-0008.10.4_Safe_Local_Diagnostic_Method_Verification.txt ===
+STEP: ARO-0008.10.4
+NAME: Safe Local Diagnostic Method Verification
+DATE: 2026-12-07 11:24:02
+OBJECTIVE: Identify safe existing VL53L0X diagnostic access without controller reset
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect existing serial scripts and historical V92_SENSOR_STABILITY.log
+OUTPUT: V234 script is LiDAR specific at460800; ESP32 motor adapter opens serial and writes commands without explicit DTR RTS reset prevention; historical log dated2026-11-17 shows five samples RL145-149 RR137-140 FL139-146 FR166-172mm; cycle cliff battery tilt safe flags1; locked1 latched0 pulse0 MOTOR_OFF; historical evidence recovered; reset-free live diagnostic method NOT VERIFIED; current VL53L0X functionality NOT TESTED; serial port not opened.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.11.1 LiDAR Hardware Connection Preparation
+
+=== ARO-0008.11.1_LiDAR_Hardware_Connection_Preparation.txt ===
+STEP: ARO-0008.11.1
+NAME: LiDAR Hardware Connection Preparation
+DATE: 2026-12-07 11:25:03
+OBJECTIVE: Capture USB device baseline before connecting LiDAR
+LOCATION: Raspberry Pi via SSH
+COMMAND: lsusb and serial device mapping inspection
+OUTPUT: ESP1 CP210x USB ID10c4:ea60 mapped ttyUSB0; ESP32-S3 USB ID303a:1001 mapped ttyACM0; PCM2902 audio ID08bb:2902 present; serial by-id mappings available; LiDAR not connected; baseline verification PASS; LiDAR functionality NOT TESTED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.11.2 LiDAR Physical Connection and USB Identification
+
+=== ARO-0008.11.2_LiDAR_Physical_Connection_and_USB_Identification.txt ===
+STEP: ARO-0008.11.2
+NAME: LiDAR Physical Connection and USB Identification
+DATE: 2026-12-07 12:09:43
+OBJECTIVE: Identify LiDAR USB interface
+LOCATION: Raspberry Pi
+COMMAND: USB device mapping inspection
+OUTPUT: USB mapping unchanged because LiDAR has not been physically connected. User requested postponement. No USB fault confirmed. LiDAR verification deferred.
+RESULT: NOT TESTED
+CHANGED FILES: None
+NEXT STEP: ARO-0008.12.1 Autonomous Navigation Hardware Verification Summary
+
+=== ARO-0008.12.1_Autonomous_Navigation_Hardware_Verification_Summary.txt ===
+STEP: ARO-0008.12.1
+NAME: Autonomous Navigation Hardware Verification Summary
+DATE: 2026-12-07 12:10:59
+OBJECTIVE: Consolidate hardware inventory and sensor verification results
+LOCATION: Laptop Project Records
+COMMAND: Review completed ARO-0008 verification results
+OUTPUT: Pi and ESP32 USB interfaces verified; UART heartbeat and ENC_V65 live telemetry verified; Pi telemetry logger active; BNO055 GPS ultrasonic VL53L0X live data pending; VL53L0X historical data recovered; LiDAR deferred by user; camera service active; firmware source inspected but active flashed identity unverified; legacy fusion ENC_V65 incompatibility identified; ultrasonic timeout safety correction required; independent motor safety validation pending. Summary completed but overall hardware readiness NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0008.12.2 Project Master and Handover Update
+
+=== ARO-0008.12.2.4_Final_Documentation_Verification.txt ===
+STEP: ARO-0008.12.2.4
+NAME: Final Documentation Verification
+DATE: 2026-12-07 12:13:20
+OBJECTIVE: Verify project master handover and hardware summary consistency
+LOCATION: Laptop Project Records
+COMMAND: Compare master handover and summary record
+OUTPUT: Master stage match True; current step match True; handover master match True; summary record count1; summary result PASS True; summary in handover True; total existing step records66; handover size67699 bytes; all documentation checks PASS. Hardware readiness and independent motor safety remain unverified.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.1 Existing Safety Evidence Review
+
+=== ARO-0008.2_Current_Sensor_Inventory_Verification.txt ===
+STEP: ARO-0008.2
+NAME: Current Sensor Inventory Verification
+DATE: 2026-12-06 19:33:45
+OBJECTIVE: Read-only identification of current ARO and sensor-related services
+LOCATION: Raspberry Pi via Laptop PowerShell SSH
+COMMAND: systemctl list-units --type=service --all --no-pager with ARO and sensor keyword filter
+OUTPUT: === ARO-0008.2 SENSOR SERVICES ===
+ΓùÅ aro-classroom-v2-test.service                               not-found inactive dead    aro-classroom-v2-test.service
+  aro-classroom-v2.service                                    loaded    active   running ARO Smart Classroom V2 Server
+  aro-classroom.service                                       loaded    active   running ARO Smart Classroom Server
+  aro-face-tracker.service                                    loaded    active   running ARO IMX708 Camera Face Tracker
+  aro-voice-v2.service                                        loaded    active   running ARO Smart Classroom V2 Voice Assistant
+  aro-voice.service                                           loaded    inactive dead    Aro Robot Voice Assistant
+  aro-wifi-watchdog.service                                   loaded    inactive dead    ARO Galaxy S9 WiFi Reconnect Watchdog
+=== END ===
+
+Four services running. Two inactive. One not found. LiDAR disconnected. Sensor functionality not verified. No services changed. Motor activation not authorized.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi; local step record only
+NEXT STEP: ARO-0008.3 Physical Sensor Inventory Verification
+
+=== ARO-0008.3_Physical_Sensor_Inventory_Verification.txt ===
+STEP: ARO-0008.3
+NAME: Physical Sensor Inventory Verification
+DATE: 2026-12-06 19:40:41
+OBJECTIVE: Verify currently installed hardware and physical sensor connections
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User-confirmed physical hardware inventory
+OUTPUT: Raspberry Pi 5: CONNECTED; ESP32 DevKit: CONNECTED; ESP32-S3: CONNECTED; LiDAR: DISCONNECTED; BNO055: CONNECTED; GPS: CONNECTED; Motor Encoders x4: CONNECTED; Ultrasonic Sensors: CONNECTED; IMX708 Camera: CONNECTED; BTS7960 x2: CONNECTED; DC Motors x4: CONNECTED; 12V Motor Battery: FITTED BUT ELECTRICALLY DISCONNECTED; Dual NC E-STOP and Safety Relay: CONNECTED. Physical inventory confirmed by user. Sensor functionality and independent safety validation remain unverified. Motor activation prohibited.
+RESULT: PASS
+CHANGED FILES: Local step record only; no hardware or firmware changes
+NEXT STEP: ARO-0008.4 Current Sensor Software and Configuration Verification
+
+=== ARO-0008.4_Current_Sensor_Software_and_Configuration_Verification.txt ===
+STEP: ARO-0008.4
+NAME: Current Sensor Software and Configuration Verification
+DATE: 2026-12-06 19:42:28
+OBJECTIVE: Read-only inventory of existing sensor and navigation software files
+LOCATION: Raspberry Pi via Laptop PowerShell SSH
+COMMAND: find /home/airobat -maxdepth 2 with sensor-related filename filters
+OUTPUT: === ARO-0008.4 SENSOR SOFTWARE INVENTORY ===
+/home/airobat/ARO_BACKUPS/V63_ODOMETRY_RESET_TEST.py
+/home/airobat/ARO_BACKUPS/V64_ODOMETRY_RELIABILITY_PASS_20261107.py
+/home/airobat/aro_camera_face_PASS_backup.py
+/home/airobat/aro_camera_health.py
+/home/airobat/aro_camera_server_backup.py
+/home/airobat/aro_camera_server.py
+/home/airobat/aro_camera_web.py
+/home/airobat/ARO_EXPO_READY_BACKUP_20261126_203145/aro_face_tracker_v2_dev.py
+/home/airobat/ARO_FACE_SCAN_FIX_BACKUP/aro_face_tracker_v2_dev.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_ADAPTIVE.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_FACE_LOCK.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_REACQUISITION_FIX.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_REACQUISITION.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_RECOVERY_STATES.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SEARCH_CONFIRM_FIX.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SEARCH.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SINGLE_FRAME.py
+/home/airobat/aro_face_tracker_v2_dev_BEFORE_SURROUNDING_SCAN.py
+/home/airobat/aro_face_tracker_v2_dev.py
+/home/airobat/aro_face_tracker_v53_BEFORE_INTELLIGENT_V2_20261124.py
+/home/airobat/aro_face_tracker_v53_BEFORE_SENSITIVITY.py
+/home/airobat/aro_face_tracker_v53.py
+/home/airobat/aro_face_tracker_v58.py
+/home/airobat/aro_face_tracker_v59.py
+/home/airobat/aro_face_tracker_v60.py
+/home/airobat/aro_face_tracker_v61.py
+/home/airobat/aro_fusion_map.py
+/home/airobat/aro_navigation/navigation_test.py
+/home/airobat/aro_sensor_fusion.py
+/home/airobat/ARO_V3_FINAL_BACKUP_20261125_185358/aro_face_tracker_v2_dev.py
+/home/airobat/aro_wheel_odometry_backup.py
+/home/airobat/aro_wheel_odometry.py
+/home/airobat/aro_wheel_odometry_V63_DEV.py
+/home/airobat/aro_wheel_odometry_V64_DEV.py
+/home/airobat/aro_wheel_odometry_V65_DEV.py
+/home/airobat/lidar_auto.py
+/home/airobat/lidar_back_compare.py
+/home/airobat/lidar_calibrate.py
+/home/airobat/lidar_compare.py
+/home/airobat/lidar_control_backup.py
+/home/airobat/lidar_control.py
+/home/airobat/lidar_control_v2_backup.py
+/home/airobat/lidar_control_v2.py
+/home/airobat/lidar_control_v3.py
+/home/airobat/lidar_control_v4.py
+/home/airobat/lidar_control_v5.py
+/home/airobat/lidar_control_v6.py
+/home/airobat/lidar_control_working_backup.py
+/home/airobat/lidar_direction_compare.py
+/home/airobat/lidar_left_compare.py
+/home/airobat/lidar_monitor_backup.py
+/home/airobat/lidar_monitor.py
+/home/airobat/lidar_monitor_v2.py
+/home/airobat/lidar_monitor_v3.py
+/home/airobat/lidar_motor_off.py
+/home/airobat/lidar_obstacles_backup.py
+/home/airobat/lidar_obstacles.py
+/home/airobat/lidar_python_test_backup2.py
+/home/airobat/lidar_python_test_backup.py
+/home/airobat/lidar_python_test.py
+/home/airobat/lidar_right_compare.py
+/home/airobat/lidar_right_new_compare.py
+/home/airobat/lidar_test.py
+=== END ===
+
+LiDAR, sensor fusion, mapping, wheel odometry, navigation and camera software candidates identified. Standalone GPS, BNO055 and ultrasonic software and configuration files not identified within search scope. Source functionality and active versions not verified. No programs executed. Motor activation prohibited.
+RESULT: PASS
+CHANGED FILES: Local step record only; no Raspberry Pi changes
+NEXT STEP: ARO-0008.5 Current Sensor Firmware and Interface Verification
+
+=== ARO-0008.5.1_Existing_Auto_Search_Code_Inspection.txt ===
+STEP: ARO-0008.5.1
+NAME: Existing Auto Search Code Inspection
+DATE: 2026-12-07 06:42:45
+OBJECTIVE: Inspect existing auto search and voice control logic
+LOCATION: Raspberry Pi and ESP32-S3
+COMMAND: Read-only grep, sed and systemctl inspection
+OUTPUT: 20 second scan interval verified in source. FACE_SEARCH_UP and TRACK_STOP commands identified. Active voice file aro_live_SMART_CLASSROOM_V2_DEV.py identified. Runtime behavior not yet verified.
+RESULT: PASS
+CHANGED FILES: None
+NEXT STEP: ARO-0008.5.2 - Source Code Backup
+
+=== ARO-0008.5.2_Source_Code_Backup.txt ===
+STEP: ARO-0008.5.2
+NAME: Source Code Backup
+DATE: 2026-12-07 06:44:00
+OBJECTIVE: Create and verify backup before auto search control integration
+LOCATION: /home/airobat
+COMMAND: cp -p --no-clobber, ls -l, sha256sum and cmp
+OUTPUT: Original and backup size 43658 bytes. SHA256 matched: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. BACKUP VERIFICATION PASS.
+RESULT: PASS
+CHANGED FILES: Created or retained verified backup: /home/airobat/aro_live_SMART_CLASSROOM_V2_DEV_BEFORE_AUTO_SEARCH_CONTROL.py. Original unchanged.
+NEXT STEP: ARO-0008.5.3 - Voice Auto Search ON/OFF Integration
+
+=== ARO-0008.5.3.1_Voice_Grammar_Inspection.txt ===
+STEP: ARO-0008.5.3.1
+NAME: Voice Grammar Inspection
+DATE: 2026-12-07 06:45:38
+OBJECTIVE: Identify voice recognition and auto search control integration points
+LOCATION: /home/airobat/aro_live_SMART_CLASSROOM_V2_DEV.py
+COMMAND: Read-only grep and sed inspection
+OUTPUT: HEAD_GRAMMAR, parse_head_command, Vosk recognizer, voice command execution and face tracking worker identified. Auto search ON/OFF commands not yet implemented. Existing drive commands remain motor-off demo only.
+RESULT: PASS
+CHANGED FILES: None
+NEXT STEP: ARO-0008.5.3.2 - Auto Search Control Logic Verification
+
+=== ARO-0008.5.3.2_Auto_Search_Control_Logic_Verification.txt ===
+STEP: ARO-0008.5.3.2
+NAME: Auto Search Control Logic Verification
+DATE: 2026-12-07 06:47:17
+OBJECTIVE: Verify existing ESP32-S3 scan start and stop logic
+LOCATION: ESP32-S3 V94 source
+COMMAND: Read-only sed inspection of lines 1030-1255
+OUTPUT: 20000ms scan interval verified. Start function enables scan. Stop function disables scan and resets targets to current position. Normal tracking stops active scan. Existing commands can potentially support Python ON/OFF control without firmware modification. Runtime behavior and flashed firmware identity not verified.
+RESULT: PASS
+CHANGED FILES: None
+NEXT STEP: ARO-0008.5.3.3 - Python Auto Search ON/OFF Implementation
+
+=== ARO-0008.5.3.3.1_Development_Copy_Creation.txt ===
+STEP: ARO-0008.5.3.3.1
+NAME: Development Copy Creation
+DATE: 2026-12-07 06:50:56
+OBJECTIVE: Create isolated development copy for voice auto search ON/OFF implementation
+LOCATION: /home/airobat
+COMMAND: cp -p --no-clobber, sha256sum and cmp
+OUTPUT: DEVELOPMENT COPY PASS. SHA256 matched: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. Serial connection source inspected. Default OFF approved by user.
+RESULT: PASS
+CHANGED FILES: Development copy: /home/airobat/aro_live_SMART_CLASSROOM_V2_AUTO_SEARCH_DEV.py. Original unchanged.
+NEXT STEP: ARO-0008.5.3.3.2 - Python Auto Search ON/OFF Code Implementation
+
+=== ARO-0008.5.3.3.10_Auto_Search_Final_Laptop_Backup.txt ===
+STEP: ARO-0008.5.3.3.10
+NAME: Auto Search Final Laptop Backup
+DATE: 2026-12-07 08:23:01
+OBJECTIVE: Preserve verified source code regression tests and live test logs
+LOCATION: Laptop E drive and Raspberry Pi
+COMMAND: Backup folder creation; SCP source and test scripts; filtered journal export; SCP log transfer; Get-FileHash SHA256
+OUTPUT: 8 of 8 files copied and SHA256 hashes matched. Source files 3/3. Regression test scripts 4/4. Live test log 1/1, 454 lines, 30012 bytes. Final development SHA256 c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Backup restore NOT TESTED. Actual reboot startup and live USB recovery NOT TESTED. Independent motor safety NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\06_BACKUPS\ARO_AUTO_SEARCH_FINAL_20261207; Pi filtered log export created. No source or firmware modifications.
+NEXT STEP: Optional Web Control decision followed by Project Master and Handover Update
+
+=== ARO-0008.5.3.3.2_Python_Auto_Search_Implementation_Part_1.txt ===
+STEP: ARO-0008.5.3.3.2
+NAME: Python Auto Search Implementation Part 1
+DATE: 2026-12-07 07:05:44
+OBJECTIVE: Add default OFF variable and voice recognition grammar
+LOCATION: /home/airobat/aro_live_SMART_CLASSROOM_V2_AUTO_SEARCH_DEV.py
+COMMAND: Transfer verified Python patch script using SCP and execute using Python3
+OUTPUT: PASS. Default OFF variable and ON/OFF grammar added. Python syntax PASS. Original SHA256 unchanged: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. Development SHA256: e403c75a7e531cd4d18f5344bdf0fe18a7777256fe2cbe919aa9cb096ca54f5b. Previous PowerShell parser and Python syntax errors resolved using separate patch script and SCP.
+RESULT: PASS
+CHANGED FILES: Development Python file and aro_auto_search_patch.py on Laptop and Pi. Original unchanged.
+NEXT STEP: ARO-0008.5.3.3.3 - Auto Search ON/OFF Execution Logic
+
+=== ARO-0008.5.3.3.3_Auto_Search_ON_OFF_Execution_Logic.txt ===
+STEP: ARO-0008.5.3.3.3
+NAME: Auto Search ON OFF Execution Logic
+DATE: 2026-12-07 07:09:23
+OBJECTIVE: Implement voice controlled auto search ON OFF logic with thread lock and STOP retry
+LOCATION: /home/airobat/aro_live_SMART_CLASSROOM_V2_AUTO_SEARCH_DEV.py
+COMMAND: Transfer SHA256 verified aro_auto_search_patch_part2.py using SCP and execute using Python3
+OUTPUT: PASS. ON OFF logic, default OFF, search restart block, thread lock and STOP retry logic added. Python syntax PASS. Original SHA256 unchanged: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. Development SHA256: 0b7c73e15e70c0a99e0993fb06e86c547ac9596287c386b8afb28a44c79cde14. Runtime behavior and serial acknowledgement not yet verified.
+RESULT: PASS
+CHANGED FILES: Development Python file and aro_auto_search_patch_part2.py on Laptop and Pi. Original unchanged.
+NEXT STEP: ARO-0008.5.3.3.4 - Startup and Reconnection Control
+
+=== ARO-0008.5.3.3.4_Startup_and_Reconnection_Control.txt ===
+STEP: ARO-0008.5.3.3.4
+NAME: Startup and Reconnection Control
+DATE: 2026-12-07 07:13:21
+OBJECTIVE: Implement startup STOP, reconnection STOP, partial serial write detection and serial error cleanup
+LOCATION: /home/airobat/aro_live_SMART_CLASSROOM_V2_AUTO_SEARCH_DEV.py
+COMMAND: Transfer SHA256 verified aro_auto_search_patch_part3.py using SCP and execute using Python3
+OUTPUT: PASS. Startup STOP, reconnection STOP, partial write detection and serial error cleanup added. Python syntax PASS. Original SHA256 unchanged: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. Development SHA256: 24cff777eb0771863040a9837c9d2cf17e87eea6f9fe7ae5bd3a55b2f18b549c. Runtime behavior, STOP acknowledgement and ON mode recovery not yet verified.
+RESULT: PASS
+CHANGED FILES: Development Python file and aro_auto_search_patch_part3.py on Laptop and Pi. Original unchanged.
+NEXT STEP: ARO-0008.5.3.3.5 - Offline Functional Testing
+
+=== ARO-0008.5.3.3.5_Offline_Functional_Testing.txt ===
+STEP: ARO-0008.5.3.3.5
+NAME: Offline Functional Testing
+DATE: 2026-12-07 07:18:34
+OBJECTIVE: Verify Auto Search ON OFF control logic using isolated Python mock tests
+LOCATION: /home/airobat/aro_auto_search_offline_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_offline_test.py
+OUTPUT: 10/10 PASS. Default OFF, startup STOP pending, Auto Search ON, Auto Search OFF, mock STOP command, pending cleared, failed STOP remains pending, STOP resend, generation updated and final OFF all PASS. Test script SHA256 matched: 45e1e64a19beaeb19d95c7be71294878824ea3212d11860ad0f742020441ec6e. Initial SSH authentication error resolved by retry. No real serial port, robot hardware or service restart. Worker retry, reconnection recovery and hardware acknowledgement not yet verified.
+RESULT: PASS
+CHANGED FILES: Offline test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6 - Offline Worker and Reconnection Testing
+
+=== ARO-0008.5.3.3.6.1_Offline_Worker_Testing.txt ===
+STEP: ARO-0008.5.3.3.6.1
+NAME: Offline Worker Testing
+DATE: 2026-12-07 07:21:53
+OBJECTIVE: Verify automatic search worker, STOP retry and normal face tracking logic using isolated mock tests
+LOCATION: /home/airobat/aro_auto_search_worker_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_worker_test.py
+OUTPUT: 13/13 PASS. Startup STOP, OFF blocks search, ON starts search, no duplicate search, automatic STOP retry, pending cleared, pending STOP blocks search, STOP before search, face tracking with search OFF, face confirmation STOP, centered face STOP, temporary face loss STOP and final scenario head commands only PASS. Script SHA256 matched: 2c235d653220dc62c75535c804dd7a4beaeacaf10877e750eddc47526036dec2. No real serial port, hardware or service restart. Serial reconnection and live hardware behavior not yet verified.
+RESULT: PASS
+CHANGED FILES: Worker test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.2 - Offline Serial Reconnection Testing
+
+=== ARO-0008.5.3.3.6.2_Offline_Serial_Reconnection_Testing.txt ===
+STEP: ARO-0008.5.3.3.6.2
+NAME: Offline Serial Reconnection Testing
+DATE: 2026-12-07 07:25:20
+OBJECTIVE: Verify startup STOP, reconnection STOP, partial serial write detection and error cleanup using mock serial connections
+LOCATION: /home/airobat/aro_auto_search_reconnect_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_reconnect_test.py
+OUTPUT: 15/15 PASS. Startup connection, startup STOP, existing connection reuse, reconnection, reconnection STOP, STOP before head command, partial write rejection, serial failure rejection, error cleanup and recovery STOP before search all PASS. Script SHA256 matched: f1b2e3f51895c96441225dca36628e455329b685eba94bbf9c777c63b5538c35. Total offline tests 38/38 PASS. No real serial port, robot hardware or service restart. Automatic worker ON mode recovery and hardware acknowledgement not yet verified.
+RESULT: PASS
+CHANGED FILES: Reconnection test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.3 - Automatic ON Mode Recovery Verification
+
+=== ARO-0008.5.3.3.6.3_Automatic_ON_Mode_Recovery_Verification.txt ===
+STEP: ARO-0008.5.3.3.6.3
+NAME: Automatic ON Mode Recovery Verification
+DATE: 2026-12-07 07:29:54
+OBJECTIVE: Verify automatic search recovery after simulated serial reconnection
+LOCATION: /home/airobat/aro_auto_search_recovery_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_recovery_test.py
+OUTPUT: 7/8 PASS, 1 FAIL. AUTOMATIC SEARCH RECOVERY failed. Command history: TRACK_STOP, FACE_SEARCH_UP, TRACK_STOP. Worker search_up_sent remains set after reconnection. ON mode preserved but search not restarted. OFF mode preserved and blocks search after reconnect. Test script SHA256 matched: 1e10a23aeef44bd3faddf791c93d8ef26d782cc788ba461a0409795d42a264b0. No real serial port, hardware or service restart.
+RESULT: FAIL
+CHANGED FILES: Recovery test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.4 - Automatic Recovery Bug Fix
+
+=== ARO-0008.5.3.3.6.4_Automatic_Recovery_Bug_Fix.txt ===
+STEP: ARO-0008.5.3.3.6.4
+NAME: Automatic Recovery Bug Fix
+DATE: 2026-12-07 07:35:43
+OBJECTIVE: Implement connection generation detection and reset search flag after serial reconnection
+LOCATION: /home/airobat/aro_live_SMART_CLASSROOM_V2_AUTO_SEARCH_DEV.py
+COMMAND: python3 /home/airobat/aro_auto_search_patch_part4.py
+OUTPUT: Initial patch execution failed due to duplicated pasted code causing SyntaxError. Corrected script transferred and SHA256 matched: 3ef7173d5e3987d574c54cc65594fdcaca276f8ff6651eff00414034b5bcf341. Syntax verification PASS. Original and development pre-patch hashes verified unchanged. Pre-patch backup PASS. Connection generation counter added. Worker connection change detection added. Search flag reset logic added. Python syntax PASS. Original SHA256: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. New development SHA256: c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Patch implementation PASS. Functional recovery not yet verified.
+RESULT: PASS
+CHANGED FILES: Development Python source updated. Pre-patch development backup created on Pi. Patch script corrected on Laptop and Pi. Original software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6.5 - Offline Regression and Recovery Testing
+
+=== ARO-0008.5.3.3.6.5_Offline_Regression_and_Recovery_Testing.txt ===
+STEP: ARO-0008.5.3.3.6.5
+NAME: Offline Regression and Recovery Testing
+DATE: 2026-12-07 07:41:27
+OBJECTIVE: Verify all offline control, worker, serial reconnection and automatic recovery tests after Patch Part 4
+LOCATION: /home/airobat/
+COMMAND: Execute four aro_auto_search regression test scripts
+OUTPUT: Regression preparation script SHA256: 12cf5cebe1f398ce1c1e584ee95b7c62adc7ea95ba52e2a021a0c72098830b8a. Regression copies 4/4 PASS. Original test scripts unchanged. Test expectations unchanged. Offline control 10/10 PASS. Offline worker 13/13 PASS. Serial reconnection 15/15 PASS. Automatic recovery 8/8 PASS. TOTAL 46/46 PASS, FAILED 0. ON recovery command history: TRACK_STOP, FACE_SEARCH_UP, TRACK_STOP, FACE_SEARCH_UP. OFF mode preserved and blocks search after reconnect. Development SHA256: c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Real serial port used NO. Robot hardware used NO. Service restart NO. Physical USB disconnect detection and ESP acknowledgement not verified.
+RESULT: PASS
+CHANGED FILES: Four regression test copies created on Pi. Preparation script saved on Laptop and Pi. Original test scripts and development source unchanged.
+NEXT STEP: ARO-0008.5.3.3.7 - Live Testing Preparation and Safety Verification
+
+=== ARO-0008.5.3.3.7_Live_Testing_Preparation_and_Safety_Verification.txt ===
+STEP: ARO-0008.5.3.3.7
+NAME: Live Testing Preparation and Safety Verification
+DATE: 2026-12-07 07:54:43
+OBJECTIVE: Verify physical safety, active voice service, source integrity and service configuration backup before live deployment
+LOCATION: Laptop and Raspberry Pi
+COMMAND: Physical safety checklist; systemctl show; sha256sum; sudo systemctl cat; protected configuration backup and cmp verification
+OUTPUT: Physical safety checklist 5/5 user confirmed. Motor battery disconnected, E-STOP engaged, wheels lifted. Voice service active, PID 1581. Original and backup SHA256: 60f18a977a80067007da05c9b65fda8536bc6d2a52f659866b941660254233fb. Development SHA256: c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. Permission denied and sudo authentication issues resolved using interactive SSH. Main service and override configuration inspected with environment values redacted. Main service backup PASS. Override backup PASS. Backup location: /root/ARO_AUTO_SEARCH_SERVICE_BACKUP_20261207. Original configuration unchanged. Independent motor safety validation NOT VERIFIED. Live hardware testing NOT TESTED. Service restart NO. Firmware upload NO.
+RESULT: PASS
+CHANGED FILES: Protected service configuration backup created on Raspberry Pi only. Original source and service configuration unchanged.
+NEXT STEP: ARO-0008.5.3.3.8 - Live Testing Deployment subject to user approval
+
+=== ARO-0008.5.3.3.8_Auto_Search_Live_Deployment_and_Testing.txt ===
+STEP: ARO-0008.5.3.3.8
+NAME: Auto Search Live Deployment and Testing
+DATE: 2026-12-07 08:12:30
+OBJECTIVE: Verify voice auto search ON OFF and normal face tracking
+LOCATION: Laptop and Raspberry Pi
+COMMAND: Temporary systemd deployment; service restart; physical tests; journalctl verification
+OUTPUT: Offline regression 46/46 PASS. Development SHA256 c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16. PID 16966. Startup STOP PASS. Default OFF 60s PASS. Voice ON 08:02:44 PASS. Voice OFF 08:03:55 PASS. Scan stopped and did not restart within 60s. Face tracking LEFT RIGHT UP DOWN PASS. Filtered logs show no errors. Previous record save failed due to execution policy. Process RemoteSigned correction PASS. Battery disconnected. E-STOP engaged. Wheels lifted. Live USB recovery NOT TESTED. Independent motor safety NOT VERIFIED. Permanent deployment NOT DONE.
+RESULT: PASS
+CHANGED FILES: Temporary systemd drop-in created. Voice service restarted. Original source preserved. No firmware upload.
+NEXT STEP: ARO-0008.5.3.3.9 - Permanent Deployment subject to user approval
+
+=== ARO-0008.5.3.3.9_Auto_Search_Permanent_Deployment.txt ===
+STEP: ARO-0008.5.3.3.9
+NAME: Auto Search Permanent Deployment
+DATE: 2026-12-07 08:16:29
+OBJECTIVE: Permanently deploy verified voice auto search ON OFF software
+LOCATION: Laptop and Raspberry Pi
+COMMAND: SHA256 verification; persistent systemd drop-in creation; temporary drop-in removal; daemon-reload; service and journal verification
+OUTPUT: Original and backup SHA256 MATCH. Development SHA256 c6f9940766165012356615ea06e86ea2f463c17d9fef08463d530b74610cac16 MATCH. Persistent configuration creation PASS. Temporary configuration removed. Effective ExecStart verified. Service enabled and active. PID 16966 unchanged. NRestarts=0. Result=success. No error-priority journal entries in final 5 minutes. Previous live functional tests PASS. Actual reboot startup and live USB recovery NOT TESTED. Independent motor safety NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: /etc/systemd/system/aro-voice-v2.service.d/zz-aro-auto-search.conf created. Temporary runtime drop-in removed. Original source and configuration preserved. No service restart, firmware upload or Pi reboot during permanent deployment.
+NEXT STEP: ARO-0008.5.3.3.10 - Final Laptop Backup
+
+=== ARO-0008.6_Hardware_and_Sensor_Firmware_Source_Verification.txt ===
+STEP: ARO-0008.6
+NAME: Hardware and Sensor Firmware Source Verification
+DATE: 2026-12-07 10:26:11
+OBJECTIVE: Read-only firmware source inspection
+LOCATION: Raspberry Pi via SSH
+COMMAND: find, sha256sum, grep, sed
+OUTPUT: ESP1 V92 SHA256=e41c9e984716690be98f0c2a238866470e20488c2d00a7ef4435e494e92dd880; S3 V94 SHA256=8326d4c3d2d270771e9b48979a0866f0ce00edaa261814812beba7793e55565f; BNO055=0x28; I2C SDA21 SCL22 MUX0x70; VL53L0X x4=0x29; GPS RX5 TX4 baud9600; HC-SR04 TRIG10 ECHO11 timeout30000us; ESP1 UART RX16 TX17; S3 UART RX18 TX17; UART115200 8N1; Encoder raw GPIO pairs 34/35,32/33,36/39,27/14; CPR618.775; Source inspection PASS only; Active firmware identity and live sensor functionality NOT VERIFIED; ESP1 source contains motor-enabled bench build warning; Independent motor safety NOT VERIFIED; Earlier temporary inspection IDs consolidated without changing previous records.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7 Read-only sensor functionality verification
+
+=== ARO-0008.7.1_Live_Sensor_Data_Availability.txt ===
+STEP: ARO-0008.7.1
+NAME: Live Sensor Data Availability
+DATE: 2026-12-07 10:27:33
+OBJECTIVE: Inspect existing voice service logs for sensor telemetry
+LOCATION: Raspberry Pi via SSH
+COMMAND: journalctl aro-voice-v2 last 500 lines with sensor keyword filter
+OUTPUT: === ARO-0008.7.1 END ===; No matching sensor telemetry displayed. Sensor functionality remains unverified.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.2 Existing sensor telemetry interface inspection
+
+=== ARO-0008.7.10_Raspberry_Pi_IMU_Telemetry_Parser_Compatibility_Inspection.txt ===
+STEP: ARO-0008.7.10
+NAME: Raspberry Pi IMU Telemetry Parser Compatibility Inspection
+DATE: 2026-12-07 10:47:51
+OBJECTIVE: Verify existing sensor fusion parser and telemetry logger compatibility
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed sensor fusion source and grep active voice software telemetry references
+OUTPUT: Fusion parser accepts ESP1 source and IMU comma prefix; heading range0 to below360; IMU timeout2s; heading jump rejection90deg; wheel fallback present; legacy encoder parser expects ENC comma prefix and rejects current ENC_V65 records; protocol mismatch CONFIRMED; wheel diameter0.125m CPR618.775 effective track0.3453m are existing configuration values not currently revalidated; active voice source contains telemetry log path at line305; full logger behavior and live IMU functionality NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.11 Active telemetry logger function inspection
+
+=== ARO-0008.7.11_Active_Telemetry_Logger_Function_Inspection.txt ===
+STEP: ARO-0008.7.11
+NAME: Active Telemetry Logger Function Inspection
+DATE: 2026-12-07 10:48:51
+OBJECTIVE: Verify existing telemetry logger source behavior
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed lines270-380 and grep logger references
+OUTPUT: diagnostic_receiver uses existing esp_serial connection protected by esp_lock; receive_available limit10; polling delay0.1s; messages appended as JSON lines to /home/airobat/aro_serial_live.jsonl; no IMU-specific filtering inside logger function; receive_available parsing and timestamp generation NOT VERIFIED; live IMU functionality NOT VERIFIED; no software changes.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.12 Telemetry receive_available parser inspection
+
+=== ARO-0008.7.12_Telemetry_Receiver_Parser_Inspection.txt ===
+STEP: ARO-0008.7.12
+NAME: Telemetry Receiver Parser Inspection
+DATE: 2026-12-07 10:50:10
+OBJECTIVE: Verify IMU message compatibility in Raspberry Pi serial receiver
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep receive_available import and cat aro_serial_diagnostic.py
+OUTPUT: parse_message recognizes ESP1 prefix and preserves generic status including IMU; timestamp generated at Pi reception with second resolution; JSON fields time source status; receive_available reads maximum1024 bytes per call; buffer limit4096 bytes with overflow clear; newline parsing; reset_receiver_buffer available; no IMU-specific filtering; source compatibility PASS; live IMU reception and runtime performance NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.13 Existing V65 wheel odometry compatibility inspection
+
+=== ARO-0008.7.13_Existing_V65_Wheel_Odometry_Compatibility_Inspection.txt ===
+STEP: ARO-0008.7.13
+NAME: Existing V65 Wheel Odometry Compatibility Inspection
+DATE: 2026-12-07 11:00:03
+OBJECTIVE: Identify reusable V65 odometry components for future sensor fusion
+LOCATION: Raspberry Pi via SSH
+COMMAND: cat /home/airobat/aro_wheel_odometry_V65_DEV.py
+OUTPUT: ENC_V65 parsing available; boot ID and sequence validation; stale replay rejection; sequence gap and baseline reset; timestamp validation; maximum encoder gap3s; differential wheel odometry and X Y heading travel calculation available; wheel diameter0.125m track0.3453m CPR618.775; IMU fusion not implemented; physical mapping direction calibration and abnormal count handling require validation; source inspection PASS only; no runtime tests or software changes.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.14 Live sensor telemetry verification summary
+
+=== ARO-0008.7.14_Live_Sensor_Telemetry_Verification_Summary.txt ===
+STEP: ARO-0008.7.14
+NAME: Live Sensor Telemetry Verification Summary
+DATE: 2026-12-07 11:01:24
+OBJECTIVE: Consolidate completed telemetry inspections and identify remaining sensor verification work
+LOCATION: Laptop project documentation
+COMMAND: Review completed ARO-0008.7 inspection results
+OUTPUT: Live ENC_V65 telemetry and UART heartbeat verified; JSON logging active; IMU data absent from inspected logs; ESP1 inspected scheduler lacks IMU telemetry transmission; S3 and Pi receiver logger source compatible; legacy fusion ENC_V65 mismatch confirmed; V65 odometry reusable subject to validation; GPS ultrasonic VL53L0X live functionality pending; LiDAR disconnected; active flashed firmware identity and independent motor safety NOT VERIFIED; summary PASS only; overall hardware verification incomplete.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.8 Remaining live sensor verification starting with GPS telemetry availability
+
+=== ARO-0008.7.2_Existing_Sensor_Telemetry_Interface_Inspection.txt ===
+STEP: ARO-0008.7.2
+NAME: Existing Sensor Telemetry Interface Inspection
+DATE: 2026-12-07 10:28:51
+OBJECTIVE: Identify existing sensor telemetry and odometry software interfaces
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep source inspection of sensor fusion, fusion map and wheel odometry Python files
+OUTPUT: aro_sensor_fusion.py and aro_wheel_odometry_V65_DEV.py read /home/airobat/aro_serial_live.jsonl; Encoder and BNO055 position estimation source found; IMU timeout 2s; Encoder gap limit 3s; Encoder baseline reset and heading calculations present; aro_fusion_map.py plots encoder and BNO055 path. Source inspection PASS only. Log existence, freshness, live sensor accuracy and runtime functionality NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.3 Existing telemetry log availability and freshness verification
+
+=== ARO-0008.7.3_Telemetry_Log_Availability_and_Freshness_Verification.txt ===
+STEP: ARO-0008.7.3
+NAME: Telemetry Log Availability and Freshness Verification
+DATE: 2026-12-07 10:30:26
+OBJECTIVE: Verify existing telemetry log availability and active updates
+LOCATION: Raspberry Pi via SSH
+COMMAND: date; stat telemetry log; sleep 10; date; stat telemetry log
+OUTPUT: File=/home/airobat/aro_serial_live.jsonl; First check 10:29:22 size636052218 bytes; Second check 10:29:32 size636056150 bytes; Increase3932 bytes in 10s; Rate393.2 bytes/s; Modification timestamp updated; Active logging PASS; Sensor data types and accuracy NOT VERIFIED; Large log file approximately636MB.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.4 Recent telemetry data content verification
+
+=== ARO-0008.7.4_Recent_Telemetry_Data_Content_Verification.txt ===
+STEP: ARO-0008.7.4
+NAME: Recent Telemetry Data Content Verification
+DATE: 2026-12-07 10:31:41
+OBJECTIVE: Verify fresh encoder telemetry and UART heartbeat
+LOCATION: Raspberry Pi via SSH
+COMMAND: date; tail -n 30 /home/airobat/aro_serial_live.jsonl
+OUTPUT: Live ENC_V65 records from 10:30:44 to 10:30:52; Session380936632; Sequence1805-1821; 17 consecutive encoder records; Missing sequences0; Raw counts stable at 0,11,18,31; PING/PONG sequences439-442 PASS 4/4; Live encoder telemetry PASS; Stationary count stability PASS within observed window; IMU records not present in sample; Encoder movement accuracy and independent motor safety NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.5 BNO055 IMU telemetry availability verification
+
+=== ARO-0008.7.5_BNO055_IMU_Telemetry_Availability_Verification.txt ===
+STEP: ARO-0008.7.5
+NAME: BNO055 IMU Telemetry Availability Verification
+DATE: 2026-12-07 10:32:43
+OBJECTIVE: Verify recent BNO055 IMU telemetry availability
+LOCATION: Raspberry Pi via SSH
+COMMAND: tail -n 1000 telemetry log and filter IMU BNO055 HEADING ROLL PITCH
+OUTPUT: 2026-12-07 10:32:17; No matching IMU telemetry records found in latest 1000 log records; BNO055 functionality NOT VERIFIED; Root cause unknown; No firmware changes or restart performed.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.6 BNO055 telemetry generation source inspection
+
+=== ARO-0008.7.6_BNO055_Telemetry_Generation_Source_Inspection.txt ===
+STEP: ARO-0008.7.6
+NAME: BNO055 Telemetry Generation Source Inspection
+DATE: 2026-12-07 10:40:11
+OBJECTIVE: Inspect BNO055 initialization, reading and telemetry generation
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep BNO055 initialization and Euler reading source with context
+OUTPUT: BNO055 address0x28; bno.begin initialization present; external crystal enabled after successful initialization; v82TiltStep reads Euler angles and checks tilt safety but does not transmit heading; diagnostic V27_8 BNO heading roll pitch output exists; existing fusion software expects IMU comma-prefixed records; possible telemetry format mismatch; periodic IMU transmission and active firmware identity NOT VERIFIED; root cause NOT CONFIRMED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.7 BNO055 telemetry function call and scheduler inspection
+
+=== ARO-0008.7.7_BNO055_Telemetry_Function_Call_and_Scheduler_Inspection.txt ===
+STEP: ARO-0008.7.7
+NAME: BNO055 Telemetry Function Call and Scheduler Inspection
+DATE: 2026-12-07 10:41:46
+OBJECTIVE: Inspect BNO055 safety scheduler and telemetry execution path
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed source lines 1430-1525,1590-1645,2390-2430
+OUTPUT: Main loop calls v82SafetyScheduler; scheduler calls v82TiltStep; tilt step reads BNO055 Euler angles and validates tilt but does not transmit heading; legacy diagnostic block transmits V27_8 BNO heading roll pitch; legacy function name and call sites not yet identified; periodic IMU telemetry and active firmware identity NOT VERIFIED; root cause not fully confirmed.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.8 Legacy sensor telemetry function and call-site verification
+
+=== ARO-0008.7.8_Legacy_Sensor_Telemetry_Function_and_Call-Site_Verification.txt ===
+STEP: ARO-0008.7.8
+NAME: Legacy Sensor Telemetry Function and Call-Site Verification
+DATE: 2026-12-07 10:43:27
+OBJECTIVE: Verify legacy BNO055 telemetry function execution status
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed and grep sensorReport function and references
+OUTPUT: sensorReport defined at line1428; lines1558-1559 explicitly confirm legacy sensorReport retained for rollback comparison and NOT called; V82_TILT_PERIOD_MS=100; V82_BATTERY_PERIOD_MS=500; V82_META_FRESH_MS=1000; current tilt scheduler reads BNO055 without transmitting heading; source-level telemetry limitation confirmed; active flashed firmware identity and live BNO055 functionality NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.9 Existing IMU telemetry protocol and forwarding compatibility inspection
+
+=== ARO-0008.7.9_Existing_IMU_Telemetry_Protocol_and_Forwarding_Compatibility_Inspection.txt ===
+STEP: ARO-0008.7.9
+NAME: Existing IMU Telemetry Protocol and Forwarding Compatibility Inspection
+DATE: 2026-12-07 10:45:41
+OBJECTIVE: Verify S3 source compatibility with IMU telemetry forwarding
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep and sed inspection of readESP1Status and processESP1Status
+OUTPUT: S3 receiver accepts legacy non-control telemetry; maximum120 characters; partial timeout500ms; control frame validation retained; processESP1Status lines1743-1747 forwards generic messages using ESP1 prefix and Serial.println; IMU forwarding source compatibility PASS; live IMU forwarding, Pi parser compatibility and active firmware identity NOT VERIFIED; S3 firmware modification may not be necessary.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.10 Raspberry Pi IMU telemetry parser compatibility inspection
+
+=== ARO-0008.8.1_GPS_Live_Telemetry_Availability_Verification.txt ===
+STEP: ARO-0008.8.1
+NAME: GPS Live Telemetry Availability Verification
+DATE: 2026-12-07 11:02:28
+OBJECTIVE: Check existing telemetry log for GPS messages
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect last2000 JSONL records using GPS keyword filter
+OUTPUT: 2026-12-07 11:01:53; no matching GPS telemetry messages found; GPS fix satellite count and module functionality NOT VERIFIED; absence of GPS messages does not establish hardware failure.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.8.2 Existing S3 GPS Web Interface Verification
+
+=== ARO-0008.8.2_Existing_S3_GPS_Web_Interface_Verification.txt ===
+STEP: ARO-0008.8.2
+NAME: Existing S3 GPS Web Interface Verification
+DATE: 2026-12-07 11:05:23
+OBJECTIVE: Verify GPS web handler source and available data fields
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect S3 handleGPS source lines3267 onward
+OUTPUT: GPS handler returns HTTP200 application/json with fix lat lng sat hdop alt speed course time date fields; location validity checked; GPS data freshness validation absent in handler; course is not equivalent to robot heading; existing web interface potentially reusable; live endpoint availability GPS functionality and active firmware identity NOT VERIFIED; source inspection PASS only.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.8.3 S3 GPS Web Interface Live Read Verification
+
+=== ARO-0008.8.3_S3_GPS_Web_Interface_Live_Read_Verification.txt ===
+STEP: ARO-0008.8.3
+NAME: S3 GPS Web Interface Live Read Verification
+DATE: 2026-12-07 11:10:35
+OBJECTIVE: Verify network access to existing S3 GPS web endpoint
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect S3 WiFi source ip neigh ip route and nmcli active connections
+OUTPUT: S3 source WIFI_AP and HTTP port80 confirmed; Pi connected to Galaxy S9+888d hotspot on 192.168.43.0/24; iw unavailable; S3 actual IP unverified; direct S3 AP access not established; no HTTP request sent; GPS live functionality NOT TESTED; network configuration preserved.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.9.1 Ultrasonic Live Telemetry Availability Verification
+
+=== ARO-0008.9.1_Ultrasonic_Live_Telemetry_Availability_Verification.txt ===
+STEP: ARO-0008.9.1
+NAME: Ultrasonic Live Telemetry Availability Verification
+DATE: 2026-12-07 11:11:33
+OBJECTIVE: Check existing telemetry log for ultrasonic sensor data
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect last2000 JSONL records using ultrasonic keyword filter
+OUTPUT: 2026-12-07 11:11:03; no matching ultrasonic telemetry messages found; live distance measurement and sensor functionality NOT VERIFIED; absence of telemetry does not establish sensor failure.
+RESULT: NOT TESTED
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.9.2 Ultrasonic Telemetry Generation Source Inspection
+
+=== ARO-0008.9.2_Ultrasonic_Telemetry_Generation_Source_Inspection.txt ===
+STEP: ARO-0008.9.2
+NAME: Ultrasonic Telemetry Generation Source Inspection
+DATE: 2026-12-07 11:14:39
+OBJECTIVE: Verify ultrasonic measurement obstacle detection telemetry and timeout safety logic
+LOCATION: Raspberry Pi via SSH
+COMMAND: Inspect readDistanceCM call sites and S3 source lines1441-1485 1900-1985 2090-2240
+OUTPUT: Trigger10us; echo timeout30000us; timeout returns999; manual obstacle detection uses distance greater than2 and threshold confirmation; timeout may be treated as non-obstacle; manual obstacle action STOP but diagnostic message BACK20 misleading; legacy auto navigation disabled by early return; unreachable legacy logic may interpret timeout as clear distance; continuous Pi ultrasonic telemetry not identified; fail-safe invalid timeout and stale data handling required before autonomous navigation; live sensor functionality and active firmware identity NOT VERIFIED; source inspection PASS only.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi or ESP32
+NEXT STEP: ARO-0008.10.1 VL53L0X Live Telemetry Availability Verification
+
+=== ARO-0009.1.1_Recovered_Safety_Report_Inspection.txt ===
+STEP: ARO-0009.1.1
+NAME: Recovered Safety Report Inspection
+DATE: 2026-12-07 12:14:24
+OBJECTIVE: Classify historical safety evidence and identify remaining validation requirements
+LOCATION: Laptop Project Test Results
+COMMAND: Read ARO-0007.3.10_RECOVERED_SAFETY_REPORTS.txt
+OUTPUT: V62 historical flash and UART STOP safety PASS; V63 GPIO23 GPIO25 GPIO26 GPIO18 GPIO19 static 0V PASS but short PWM pulses not ruled out; V93 source integrity and 550ms offline logic PASS 5/5; OC67 historical runtime safety locked and MOTOR_OFF with 34 safety status records; independent cutoff and 550ms cutoff REPORTED PASS only; independent hardware validation pending; current flashed firmware identity UNVERIFIED; historical configuration SIMULATION ONLY; motor activation NOT AUTHORIZED. Report inspection PASS only.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.1.2 Recovered Motor Test Report Inspection
+
+=== ARO-0009.1.2_Recovered_Motor_Test_Report_Inspection.txt ===
+STEP: ARO-0009.1.2
+NAME: Recovered Motor Test Report Inspection
+DATE: 2026-12-07 12:15:25
+OBJECTIVE: Review historical motor movement and cutoff safety evidence
+LOCATION: Laptop Project Test Results
+COMMAND: Read ARO-0007.3.1_RECOVERED_MOTOR_TEST_REPORTS.txt
+OUTPUT: 2026-11-16 historical bench tests forward backward left right PASS 4/4 at248ms using FNIRSI1013D scope 12V supply 1A current limit wheels lifted; final GPIO23 0V motors stopped; post-boot locked1 active0; controlled forward floor pulse PASS at248ms without current limit trigger; sustained driving and other floor directions unverified. Nov23 reconstructed summaries report UART STOP PING/PONG heartbeat USB disconnect and drive failure disable PASS; E-STOP and 250ms cutoff previously reported; original logs incomplete; heartbeat cleanup serial conflict resolution and independent hardware validation pending. Current firmware identity unverified. Motor activation NOT AUTHORIZED. Report inspection PASS only.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.1.3 Consolidated Safety Evidence Classification
+
+=== ARO-0009.1.3_Consolidated_Safety_Evidence_Classification.txt ===
+STEP: ARO-0009.1.3
+NAME: Consolidated Safety Evidence Classification
+DATE: 2026-12-07 12:15:59
+OBJECTIVE: Separate verified historical evidence reported results and outstanding independent safety requirements
+LOCATION: Laptop Project Records
+COMMAND: Consolidate ARO-0009.1.1 and ARO-0009.1.2 results
+OUTPUT: Historical motor direction tests4/4 and248ms pulse PASS; controlled forward floor pulse PASS; static GPIO voltage PASS with pulse detection limitation; 550ms offline logic PASS5/5; current UART heartbeat verified during ARO-0008; E-STOP independent cutoff and550ms physical cutoff REPORTED PASS only; current firmware identity heartbeat lifecycle and serial conflict resolution unverified; physical safety wiring independent cutoff dynamic GPIO safety watchdog communication failure startup restart protection and final independent approval require validation. Classification PASS only. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.2.1 Physical Safety Circuit Inventory
+
+=== ARO-0009.2.1_Physical_Safety_Circuit_Inventory.txt ===
+STEP: ARO-0009.2.1
+NAME: Physical Safety Circuit Inventory
+DATE: 2026-12-07 12:17:29
+OBJECTIVE: Confirm existing physical safety components and safe bench conditions
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User physical inventory checklist verification
+OUTPUT: User confirmed9/9: 12V motor battery electrically disconnected; dual NC E-STOP fitted and engaged; 12V30A safety relay fitted; motor power cutoff contact fitted; GPIO23 enable cutoff contact fitted; GPIO23 pull-down resistor fitted; BTS7960 drivers2; DC motors4; wheels securely lifted. Physical inventory PASS only. Wiring correctness electrical cutoff functionality component suitability and independent safety validation remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.2.2 Physical Safety Wiring Verification
+
+=== ARO-0009.2.2_Physical_Safety_Wiring_Verification.txt ===
+STEP: ARO-0009.2.2
+NAME: Physical Safety Wiring Verification
+DATE: 2026-12-07 12:18:44
+OBJECTIVE: Verify existing safety wiring through visual inspection without motor power
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User visual wiring checklist verification
+OUTPUT: User confirmed8/8: dual NC E-STOP contacts identified; E-STOP connected to safety relay control circuit; motor power cutoff contact in driver supply path; GPIO23 enable cutoff contact connected; GPIO23 pull-down connected to GND; motor supply fuse fitted; no visible loose wires or damaged insulation; motor battery electrically disconnected. Visual inspection PASS only. Fuse rating relay contact suitability electrical continuity and independent cutoff functionality remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.2.3 Safety Component Rating Verification
+
+=== ARO-0009.2.3_Safety_Component_Rating_Verification.txt ===
+STEP: ARO-0009.2.3
+NAME: Safety Component Rating Verification
+DATE: 2026-12-07 12:52:58
+OBJECTIVE: Document safety component ratings and verify motor supplier specifications
+LOCATION: ARO Robot Hardware and Supplier Product Page
+COMMAND: User component inventory and Makers Electronics product SKU3496300153985 specification review
+OUTPUT: LAY37 E-STOP 660V Ith10A; Bosch 0986332030 relay12V40A SPST-NO; fuse10A; battery assumed3S4P 10.8V nominal 12.6V full 12.8Ah; BMS3S25A with balancing user confirmed; GPIO23 pull-down10kOhm. Motor JGB37-520 12V110RPM encoder A/B x4; supplier rated speed85RPM no-load current0.15A rated current0.65A stall current2.4A rated torque3.9kgcm stall torque12kgcm rated power7.8W. Total motor no-load0.6A rated2.6A stall9.6A. Motor specifications match supplier listing. Source https://makerselectronics.com/product/jgb37-520-dc-gear-motor-12vdc-110rpm-d-shaft-5-5mm-with-encoder-mount-bracket/ . Rating inventory PASS only. Actual motor current relay DC switching suitability fuse characteristics wiring capacity and BMS protection functionality remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.2.4 Independent Safety Validation Preparation
+
+=== ARO-0009.2.4_Independent_Safety_Validation_Preparation.txt ===
+STEP: ARO-0009.2.4
+NAME: Independent Safety Validation Preparation
+DATE: 2026-12-07 12:54:37
+OBJECTIVE: Confirm test equipment availability and safe preparation conditions for independent hardware validation
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User safety preparation checklist verification
+OUTPUT: User confirmed8/8: digital multimeter; FNIRSI1013D oscilloscope; adjustable current-limited DC bench supply; insulated test probes; secure wheel stand; 12V motor battery electrically disconnected; E-STOP engaged; qualified electrical or electronics technician available. Preparation PASS only. Equipment calibration measurement suitability and independent electrical safety validation remain unverified. No electrical tests performed. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.1 Independent Hardware Safety Test Plan
+
+=== ARO-0009.3.1_Independent_Hardware_Safety_Test_Plan.txt ===
+STEP: ARO-0009.3.1
+NAME: Independent Hardware Safety Test Plan
+DATE: 2026-12-07 12:55:01
+OBJECTIVE: Establish sequential independent safety validation plan
+LOCATION: Laptop Project Records
+COMMAND: Prepare safety validation test sequence
+OUTPUT: Planned tests: ARO-0009.3.2 electrical isolation; 3.3 E-STOP contacts; 3.4 relay and component suitability; 3.5 independent motor power cutoff; 3.6 GPIO23 enable cutoff; 3.7 active firmware identity; 3.8 startup restart safety; 3.9 PWM output safety; 3.10 watchdog deadman cutoff; 3.11 communication failure protection; 3.12 independent final review. Qualified technician review required before electrical testing. Verify and save each step. Planning PASS only. No electrical tests performed. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.2 Electrical Isolation Verification
+
+=== ARO-0009.3.10_Combined_Watchdog_Deadman_and_Communication_Safety_Review.txt ===
+STEP: ARO-0009.3.10
+NAME: Combined Watchdog Deadman and Communication Safety Review
+DATE: 2026-12-08 17:42:44
+OBJECTIVE: Reuse historical safety evidence and identify remaining safety gaps
+LOCATION: 04_TEST_RESULTS
+COMMAND: Read-only historical evidence review
+OUTPUT: Historical STOP PING/PONG heartbeat USB disconnect and drive failure disable PASS; 550ms offline logic PASS 5/5; 250ms and 550ms hardware cutoff previously reported; Drive timeout logs available; Current hardware cutoff and deadman acceptance unverified; Heartbeat lifecycle and serial conflict resolution unverified; Independent safety approval pending; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.12 Final Independent Safety Review
+
+=== ARO-0009.3.12_Final_Independent_Safety_Review.txt ===
+STEP: ARO-0009.3.12
+NAME: Final Independent Safety Review
+DATE: 2026-12-08 17:43:51
+OBJECTIVE: Consolidate safety evidence and define permitted development scope
+LOCATION: ARO project safety records
+COMMAND: Consolidated evidence review
+OUTPUT: Safety evidence review completed; Startup measurements and system recovery completed; Independent cutoff under active signal and load, driver thresholds, scope capture adequacy, current watchdog deadman validation and automatic restart prevention remain unverified; Full independent safety approval PENDING; Motor activation NOT AUTHORIZED; Motor-isolated sensor integration and offline navigation development permitted; Outstanding safety tests mandatory before physical motor operation
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0010 Sensor Data Integration MOTOR OFF
+
+=== ARO-0009.3.2_Electrical_Isolation_Verification.txt ===
+STEP: ARO-0009.3.2
+NAME: Electrical Isolation Verification
+DATE: 2026-12-07 12:59:26
+OBJECTIVE: Confirm safe electrical isolation before independent hardware safety testing
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted electrical isolation checklist
+OUTPUT: User confirmed7/7: technician reviewed safety test plan; 12V motor battery disconnected; external bench supply disconnected; no alternative motor power supply; E-STOP engaged; wheels securely lifted; technician confirmed absence of electrical power in motor circuit using suitable measurement equipment. Reported isolation PASS only. Actual measurement values and original technician report not supplied. Independent cutoff functionality remains unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.3 E-STOP Contact Verification
+
+=== ARO-0009.3.3_E-STOP_Contact_Verification.txt ===
+STEP: ARO-0009.3.3
+NAME: E-STOP Contact Verification
+DATE: 2026-12-07 13:06:04
+OBJECTIVE: Verify both normally closed E-STOP contacts
+LOCATION: ARO Robot Physical Hardware
+COMMAND: E-STOP dual NC continuity test
+OUTPUT: Reported results 6/6 PASS. NC1 Released CLOSED; Pressed OPEN; Reset CLOSED. NC2 Released CLOSED; Pressed OPEN; Reset CLOSED. All reported results match expected states. Contact resistance values and original technician measurement report not supplied. Final E-STOP engaged state must be reconfirmed. Independent motor power cutoff and GPIO23 cutoff remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.4 Safety Relay and Component Suitability
+
+=== ARO-0009.3.4.1_Safety_Relay_Configuration_Verification.txt ===
+STEP: ARO-0009.3.4.1
+NAME: Safety Relay Configuration Verification
+DATE: 2026-12-07 13:12:00
+OBJECTIVE: Identify separate motor power and GPIO23 safety cutoff relay configuration
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User physical relay configuration verification
+OUTPUT: User confirmed two safety relays installed; GPIO23 cutoff uses a separate relay contact; E-STOP ENGAGED. Reported configuration PASS only. Exact relay models ratings wiring topology electrical independence and functional cutoff remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.4.2 Individual Relay Rating and Suitability Verification
+
+=== ARO-0009.3.4.2_Individual_Relay_Rating_and_Suitability_Verification.txt ===
+STEP: ARO-0009.3.4.2
+NAME: Individual Relay Rating and Suitability Verification
+DATE: 2026-12-07 13:21:54
+OBJECTIVE: Identify both safety relays and record marked electrical ratings
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Relay label photo inspection and user confirmation
+OUTPUT: Both installed relays reported as BOSCH 0 986 332 030, 12V 40A. Supplied photo shows BOSCH part number and V23134-K52-X452 marking. Relay1 motor power cutoff; Relay2 GPIO23 enable cutoff. Identification PASS only. Contact configuration, DC inductive switching suitability, low-current contact suitability, coil protection, fuse and wiring suitability remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.4.3 Safety Circuit Electrical Suitability Review
+
+=== ARO-0009.3.4.3_Safety_Circuit_Electrical_Suitability_Review.txt ===
+STEP: ARO-0009.3.4.3
+NAME: Safety Circuit Electrical Suitability Review
+DATE: 2026-12-07 14:18:10
+OBJECTIVE: Review electrical suitability of the dual relay safety circuit
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Safety circuit electrical suitability checklist
+OUTPUT: User reported 9/9 confirmations: both relays new; previous 12V manual robot usage; DC inductive switching suitability; GPIO23 low-current switching suitability; coil protection; 10A fuse suitability; wiring and connector suitability; relay contact configuration and wiring diagram; automatic restart prevention design. Reported review PASS only. Manufacturer datasheets, original wiring diagram and technician report not supplied. Functional cutoff and restart prevention remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.5 Independent Motor Power Cutoff Verification
+
+=== ARO-0009.3.5.1_Cutoff_Test_Preparation.txt ===
+STEP: ARO-0009.3.5.1
+NAME: Cutoff Test Preparation
+DATE: 2026-12-07 14:20:20
+OBJECTIVE: Confirm safe preparation for independent motor power cutoff verification
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted cutoff preparation checklist
+OUTPUT: User confirmed 7/7: motor battery electrically disconnected; external bench supply disconnected; E-STOP engaged; wheels securely lifted; motor power cutoff relay identified; technician prepared a safe test method without motor activation; measurement equipment and test points confirmed. Preparation PASS only. Detailed test method and actual measurements not supplied. Independent motor power cutoff functionality remains unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.5.2 Independent Motor Power Cutoff Test Method Review
+
+=== ARO-0009.3.5.2_Independent_Motor_Power_Cutoff_Test_Method_Review.txt ===
+STEP: ARO-0009.3.5.2
+NAME: Independent Motor Power Cutoff Test Method Review
+DATE: 2026-12-07 14:31:35
+OBJECTIVE: Review safe cutoff test method and hardware independence
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted test method and wiring review
+OUTPUT: Reported checklist 8/8 confirmed. Technician confirmed hardware wiring independence from software. E-STOP controls motor supply cutoff between battery and BTS7960 drivers and separate GPIO23 enable cutoff. Raspberry Pi remains powered independently of E-STOP. ESP32 controllers receive USB 5V from Pi. Pi has separate power switch and GPIO shutdown push button. Safe test load and supply selected by technician. Motor isolation and measurement points reported confirmed. Review PASS only. Detailed test parameters and actual voltage measurements not supplied. Functional cutoff and restart prevention remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.5.3 Independent Motor Power Cutoff Functional Verification
+
+=== ARO-0009.3.5.3_Independent_Motor_Power_Cutoff_Functional_Verification.txt ===
+STEP: ARO-0009.3.5.3
+NAME: Independent Motor Power Cutoff Functional Verification
+DATE: 2026-12-07 14:48:07
+OBJECTIVE: Verify hardware motor power cutoff using a no-load voltage test
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted no-load voltage measurement and correction review
+OUTPUT: Test supply 12V; reported current limit 1A; no load; relay input 12V. Initial released 0V and pressed 12V readings were accidentally reversed. Corrected released 12V and pressed 0V. Measurement points confirmed as relay output to GND. Original reset reading 0V requires further review. Motors electrically isolated; Pi remained ON; hardware cutoff without software command reported confirmed; no motor movement; test supply disconnected and E-STOP engaged after test. Reported no-load cutoff PASS only. Loaded cutoff, response time, restart prevention and original technician measurement report remain unverified. Initial record saving blocked by PowerShell execution policy; Process RemoteSigned confirmed. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no permanent hardware or firmware changes reported
+NEXT STEP: ARO-0009.3.5.4 Motor Power Cutoff Evidence and Limitations Review
+
+=== ARO-0009.3.5.4_Motor_Power_Cutoff_Evidence_and_Limitations_Review.txt ===
+STEP: ARO-0009.3.5.4
+NAME: Motor Power Cutoff Evidence and Limitations Review
+DATE: 2026-12-07 14:53:54
+OBJECTIVE: Review cutoff evidence and reset behavior
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Review corrected no-load measurements and user-confirmed reset behavior
+OUTPUT: Relay output to GND: released 12V, pressed 0V, reset immediately restores 12V. Earlier reset reading of 0V corrected by user. No-load hardware cutoff reported PASS. Separate manual power re-enable is absent. Automatic motor restart prevention remains unverified. GPIO23 enable protection, loaded cutoff and cutoff response time require independent validation. Evidence review completed only. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.6 GPIO23 Enable Cutoff Verification
+
+=== ARO-0009.3.6.1_GPIO23_Enable_Cutoff_Test_Preparation.txt ===
+STEP: ARO-0009.3.6.1
+NAME: GPIO23 Enable Cutoff Test Preparation
+DATE: 2026-12-07 14:55:23
+OBJECTIVE: Verify preparation for independent GPIO23 enable cutoff testing
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User-confirmed safety preparation checklist
+OUTPUT: All 7/7 items confirmed: motor battery electrically disconnected; external bench supply disconnected; E-STOP engaged; wheels securely lifted; GPIO23 enable relay identified; 10k ohm pull-down resistor identified; qualified technician ready for isolated enable signal testing. Preparation only PASS. Electrical cutoff functionality and restart prevention remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.6.2 GPIO23 Enable Cutoff Test Method Review
+
+=== ARO-0009.3.6.2_GPIO23_Enable_Cutoff_Test_Method_Review.txt ===
+STEP: ARO-0009.3.6.2
+NAME: GPIO23 Enable Cutoff Test Method Review
+DATE: 2026-12-07 14:57:45
+OBJECTIVE: Review independent GPIO23 enable cutoff test method
+LOCATION: ARO Robot Physical Hardware
+COMMAND: User-confirmed technician-approved isolated test method checklist
+OUTPUT: All 7/7 items confirmed: motor battery and bench supply disconnected; unintended driver and motor operation physically prevented; GPIO23 and driver-side enable measurement points identified; suitable 3.3V logic measurement equipment selected; 10k ohm pull-down verification included; E-STOP cutoff and reset behavior included; qualified technician approval of isolated test method reported. Method review only PASS. Actual electrical cutoff measurements, restart prevention and original technician report remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.6.3 GPIO23 Enable Cutoff Functional Verification
+
+=== ARO-0009.3.6.3_GPIO23_Enable_Cutoff_Functional_Verification.txt ===
+STEP: ARO-0009.3.6.3
+NAME: GPIO23 Enable Cutoff Functional Verification
+DATE: 2026-12-07 15:07:21
+OBJECTIVE: Verify independent GPIO23 enable cutoff functionality
+LOCATION: ARO Robot Physical Hardware
+COMMAND: Technician-assisted isolated voltage measurement
+OUTPUT: GPIO23 released 0V and pressed 0V. Driver 1 and Driver 2 enable inputs measured 0V in released, pressed and reset conditions. GPIO23 after reset not measured. Motor power isolation, no movement, hardware cutoff and final test supply disconnection reported confirmed. Idle LOW verification PASS. Independent HIGH signal cutoff NOT TESTED because GPIO23 remained LOW throughout. Automatic restart prevention under active command remains unverified. Motor activation NOT AUTHORIZED.
+RESULT: NOT TESTED
+CHANGED FILES: Step record only; no hardware or firmware changes reported
+NEXT STEP: ARO-0009.3.6.4 Independent Enable Cutoff Evidence Review
+
+=== ARO-0009.3.6.4_Independent_Enable_Cutoff_Evidence_Review.txt ===
+STEP: ARO-0009.3.6.4
+NAME: Independent Enable Cutoff Evidence Review
+DATE: 2026-12-07 15:08:13
+OBJECTIVE: Consolidate GPIO23 enable cutoff evidence and identify remaining safety limitations
+LOCATION: ARO Robot Safety Records
+COMMAND: Review ARO-0009.3.6.1 through ARO-0009.3.6.3
+OUTPUT: Separate enable relay and 10k ohm pull-down reported confirmed. GPIO23 and both driver enable inputs remained 0V during idle measurements. Idle LOW verification reported PASS. Independent HIGH signal cutoff remains NOT TESTED. Automatic restart prevention, loaded motor power cutoff and cutoff response time remain unverified. Evidence review completed only. Read-only firmware verification may proceed. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.7 Active Firmware Identity Verification
+
+=== ARO-0009.3.7.1_Active_Firmware_Identity_Evidence_Inspection.txt ===
+STEP: ARO-0009.3.7.1
+NAME: Active Firmware Identity Evidence Inspection
+DATE: 2026-12-07 15:20:45
+OBJECTIVE: Identify active firmware from existing telemetry messages
+LOCATION: Raspberry Pi existing telemetry log
+COMMAND: Read-only SSH inspection of last 20000 telemetry lines
+OUTPUT: Initial SSH connection timed out. Subsequent SSH attempt succeeded without reported restart. Inspection completion marker received but no matching firmware identification messages returned. Active ESP32 and ESP32-S3 firmware identities remain unverified. No serial port opened, firmware uploaded or motor command sent.
+RESULT: NOT TESTED
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.2 Historical Firmware Upload Evidence Inspection
+
+=== ARO-0009.3.7.10.4.9_S3_Historical_Firmware_Identity_Verification.txt ===
+STEP: ARO-0009.3.7.10.4.9
+NAME: S3 Historical Firmware Identity Verification
+DATE: 2026-12-07 19:38:41
+OBJECTIVE: Identify and verify ESP32-S3 historical firmware from November 25 full ROM backup
+LOCATION: Raspberry Pi read-only offline analysis and Laptop E Drive record
+COMMAND: Substeps ARO-0009.3.7.10.1 through .10.4.8: historical evidence discovery, binary metadata, upload records, partition inspection, MD5, OTA CRC32, segment parsing, SHA256 comparison, internal SHA256 and XOR checksum verification
+OUTPUT: Historical OC100 upload and digest verification PASS at 0x10000 for 1016624 bytes. OC183 readback matches November 21 integrated V94 binary. November 25 ROM backup /home/airobat/ARO_S3_ROM_BACKUP_20261125/ARO_S3_FULL_FLASH_ROM.bin size 16777216 bytes SHA256 bdb697a010ffae4d51ea8a9a0bbee3edcdb5f473adf56e59044cea224db270d0. Partition table at 0x8000 contains 6 partitions ending at 0x400000. Partition MD5 stored and computed 972dae2ff872a0142d60bad124c0666b PASS. OTA sequence 1 CRC32 0x4743989A PASS; sequence 0 CRC32 0xFFFFFFFF matches but not eligible. APP0 magic 0xE9; APP1 magic 0xFF. APP0 strongly supported boot candidate. Chip ID 9 ESP32-S3, DIO, 16 MiB 80MHz, entry 0x40375D90, 6 segments. Segment lengths 169160,22940,4484,747804,77792,32 bytes. Checksum offset 0x10994F. Image end exclusive 0x109970. Image size 1022320 bytes. APP0 SHA256 3eac938b1e6ff35f5386030ae5ad8f755bc5ada0496fa6c4cbeb9a4b58d86953 exactly matches build_head_range binary dated 2026-11-24 19:26:45. PSRAM diagnostic binary does not match. Internal hashed data size 1022288 bytes. Internal SHA256 stored and computed 545e51f8fc64827bbed30049aa816081f5b2865eb5dbe31be06cff7cbb54aeac PASS. Segment cumulative XOR checksums 0x9C,0xA5,0xE7,0x41,0x90,0x90. Stored and computed checksum 0x90 PASS. Metadata command escaping error and Python quoting error corrected successfully. Initial SSH authentication error recovered. Historical firmware identity VERIFIED. Current installed S3 firmware identity, runtime partition, source-to-binary reproducibility and physical safety remain unverified. No controller reset, firmware write, erase or motor activation during this review.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.10.5 Current S3 Firmware Identity Verification Method Review
+
+=== ARO-0009.3.7.10.5.3_S3_Safety_and_Recovery_Readiness_Verification.txt ===
+STEP: ARO-0009.3.7.10.5.3
+NAME: S3 Safety and Recovery Readiness Verification
+DATE: 2026-12-07 19:42:16
+OBJECTIVE: Confirm physical safety and recovery readiness before ESP32-S3 flash readback
+LOCATION: Robot physical inspection and Laptop E Drive
+COMMAND: User-confirmed safety and recovery checklist
+OUTPUT: 10/10 confirmed: Motor battery electrically disconnected; external bench supply disconnected; E-STOP engaged; motor drivers isolated from motor power; wheels securely lifted; Raspberry Pi ESP1 and S3 logic power available; head servo movement area clear; S3 BOOT and RESET buttons accessible; technician available; temporary voice service interruption acceptable. Serial inspection identified ttyACM0 owned by voice service PID 1464. Voice and face tracker services active with zero restarts. Esptool 5.6.0 supports ESP32-S3 read-flash and USB reset options. Readiness confirmation only. No authorization to stop services, reset controller or read flash. Actual recovery and privileged serial ownership verification remain pending.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.10.5.4 S3 Readback and Recovery Method Review
+
+=== ARO-0009.3.7.10.5.4.7_S3_Readback_Method_and_Explicit_Authorization.txt ===
+STEP: ARO-0009.3.7.10.5.4.7
+NAME: S3 Readback Method and Explicit Authorization
+DATE: 2026-12-07 19:51:15
+OBJECTIVE: Record verified prerequisites and explicit authorization for controlled ESP32-S3 flash readback and recovery
+LOCATION: Laptop E Drive and Raspberry Pi
+COMMAND: Read-only serial ownership inspection, storage verification and explicit user authorization checklist
+OUTPUT: Privileged serial ownership verified: ttyACM0 owned by voice service Python PID 1464; ttyUSB0 no owner detected. Initial sudo noninteractive authentication failure resolved using interactive SSH. Raspberry Pi storage 26G available. Laptop E Drive free 148813451264 bytes. Backup folder exists True. Safety readiness previously confirmed 10/10. User explicitly authorized 7/7 operations: temporary voice service stop, S3 serial release, S3 download mode reset, flash ID and full flash readback, normal boot reset, voice service restoration and function verification, Pi and laptop backup saving. Firmware write, erase, ESP1 reset, Raspberry Pi restart and motor activation NOT AUTHORIZED. Current S3 flash capacity, firmware identity and actual recovery remain unverified. No controller or service changes performed during this step.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.10.5.5 Controlled S3 Serial Port Release
+
+=== ARO-0009.3.7.10.5.9.5_S3_Full_Flash_Backup_and_Recovery_Verification.txt ===
+STEP: ARO-0009.3.7.10.5.9.5
+NAME: S3 Full Flash Backup and Recovery Verification
+DATE: 2026-12-07 20:16:03
+OBJECTIVE: Read and preserve current S3 flash without firmware modification
+LOCATION: Raspberry Pi and Laptop E Drive
+COMMAND: esptool flash-id; read-flash 0x000000 0x1000000; service recovery; SCP; SHA256 verification
+OUTPUT: ESP32-S3 rev0.2; Flash 16MB; PSRAM 8MB; Full readback 16777216 bytes in 122.1 seconds; Pi backup /home/airobat/ARO_S3_READBACK_20261207_Pu5Op7/S3_FULL_16MB.bin; SHA256 cff6aab7678e59896ef63202fc3b097ed6a7341cd977b0cf00d3927d205285c4; Laptop SHA256 exact match; SCP exit 0; USB recovery PASS; UART ENC 24/24 and PONG 6/6 PASS; Voice initially FAIL then user confirmed PASS 5/5; Face tracking initially FAIL then user confirmed PASS 7/7; Initial fault causes unconfirmed; No firmware write or erase; No Pi or ESP1 reset; Motor activation not authorized; Restore test and current application identity pending
+RESULT: PASS
+CHANGED FILES: Pi and laptop S3 backup files; Voice service temporarily stopped and restored
+NEXT STEP: ARO-0009.3.7.10.6.1 Offline S3 Partition Table Verification
+
+=== ARO-0009.3.7.10.6.10_Current_S3_Offline_Firmware_Verification.txt ===
+STEP: ARO-0009.3.7.10.6.10
+NAME: Current S3 Offline Firmware Verification
+DATE: 2026-12-07 20:20:50
+OBJECTIVE: Verify current S3 stored application structure and integrity
+LOCATION: Laptop E Drive and Raspberry Pi read-only file search
+COMMAND: Partition inspection; MD5 verification; OTA sequence and CRC32 verification; application extraction; historical binary search; internal SHA256 and XOR checksum verification
+OUTPUT: Full flash size 16777216 bytes; Partition count 6; Partition MD5 972dae2ff872a0142d60bad124c0666b PASS; OTA CRC 2/2 PASS; OTA sequence 1 selects app0 candidate at 0x10000; app1 magic FF; Chip ID 9; Entry address 0x40375D90; Segments 6; Application size 1022608 bytes; Application SHA256 5324dbf72a5825f049beb1133b31ef3d1d9e30513a28e9a2baf66afc1a6942c9; Internal SHA256 6be00292ece4c458a090d7dd67a5e0bcef9dfff948aef214664ac37811168ef7 PASS; Stored and computed XOR 0x1A PASS; Historical Head Range binary differs by 288 bytes in size; No matching size BIN found in searched Pi files; Exact source version and runtime partition identity NOT VERIFIED; Backup restore NOT TESTED; Motor safety validation pending; No firmware write erase or reset performed
+RESULT: PASS
+CHANGED FILES: Laptop backup folder S3_APP0_EXTRACTED.bin created; Original full flash backup unchanged by offline commands
+NEXT STEP: ARO-0009.3.7.11 Consolidated ESP1 and S3 Firmware Identity Review
+
+=== ARO-0009.3.7.11_Consolidated_ESP1_and_S3_Firmware_Identity_Review.txt ===
+STEP: ARO-0009.3.7.11
+NAME: Consolidated ESP1 and S3 Firmware Identity Review
+DATE: 2026-12-07 20:21:33
+OBJECTIVE: Consolidate current firmware backup identity and integrity evidence before further safety validation
+LOCATION: Laptop E Drive
+COMMAND: Review completed ESP1 and S3 flash readback and offline verification records
+OUTPUT: ESP1 full flash 4194304 bytes SHA256 d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842; ESP1 app0 size 372672 SHA256 55534cde475390150230bddd699b941d05aadf732c11408e3cdbbf1b12ff2075 exact historical V92 binary match; S3 full flash 16777216 bytes SHA256 cff6aab7678e59896ef63202fc3b097ed6a7341cd977b0cf00d3927d205285c4; S3 app0 size 1022608 SHA256 5324dbf72a5825f049beb1133b31ef3d1d9e30513a28e9a2baf66afc1a6942c9 no historical binary match found; Both laptop backup hashes PASS; Both partition MD5 and OTA CRC checks PASS; Both internal application SHA256 checks PASS; S3 XOR PASS; ESP1 independent XOR NOT TESTED; Both app0 boot candidates supported by offline evidence; Exact source reproducibility and runtime partition identities NOT VERIFIED; Backup restore NOT TESTED; UART recovery PASS; Voice and face tracking recovery user confirmed PASS; Initial recovery fault causes unconfirmed; Independent motor safety NOT VERIFIED; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8 Startup and Restart Safety Verification
+
+=== ARO-0009.3.7.2_Historical_Firmware_Upload_Evidence_Inspection.txt ===
+STEP: ARO-0009.3.7.2
+NAME: Historical Firmware Upload Evidence Inspection
+DATE: 2026-12-07 15:23:28
+OBJECTIVE: Locate historical firmware binaries and flash readback evidence
+LOCATION: Raspberry Pi Arduino cache and home directory
+COMMAND: Read-only SSH historical firmware file discovery
+OUTPUT: Historical cached firmware binaries found including ESP1 V92 MANUAL SAFE DEV, V93 ONE SHOT DEV, V94 DIAG MOTOR OFF, V95 FIRST BLOCK MOTOR OFF, S3 V94 DIAG MOTOR OFF and S3 V57 SMOOTH TRACK DEV. Historical readback files OC342_ESP1_FLASH_READBACK.bin and OC352_ESP1_FLASH_READBACK.bin found. File discovery PASS only. Dates, sizes, hashes, readback contents and active firmware identity remain unverified. Search limited to last 150 sorted paths. No serial port opened, firmware uploaded, restart performed or motor command sent.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.3 Historical Firmware Binary Metadata Verification
+
+=== ARO-0009.3.7.3_Historical_Firmware_Binary_Metadata_Verification.txt ===
+STEP: ARO-0009.3.7.3
+NAME: Historical Firmware Binary Metadata Verification
+DATE: 2026-12-07 15:26:48
+OBJECTIVE: Collect historical firmware binary dates sizes and SHA256 hashes
+LOCATION: Raspberry Pi Arduino cache and home directory
+COMMAND: Read-only metadata and SHA256 inspection using xargs
+OUTPUT: -rw-rw-r-- 1 airobat airobat 374656 2026-11-14 14:51:43.911599009 +0530 /home/airobat/.cache/arduino/sketches/C80BCDB0021784DF90860E8FDB262AD5/ARO_ESP1_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+505bb1f33243c3b2f952cbea558a48596d4ba30cadcb695e2f31c3f56846569f  /home/airobat/.cache/arduino/sketches/C80BCDB0021784DF90860E8FDB262AD5/ARO_ESP1_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 372016 2026-11-17 19:30:08.121854810 +0530 /home/airobat/.cache/arduino/sketches/C9EFEB4A98408DC4BFA91F9D6F893D35/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+c8b1ed4f5b252394d0b27d39885e70faa9408bfdfbcd6f8bfa1eac6e46099975  /home/airobat/.cache/arduino/sketches/C9EFEB4A98408DC4BFA91F9D6F893D35/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 372672 2026-11-23 20:51:17.703091469 +0530 /home/airobat/.cache/arduino/sketches/09A192C3475BB1E16D4055C948FC562C/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+55534cde475390150230bddd699b941d05aadf732c11408e3cdbbf1b12ff2075  /home/airobat/.cache/arduino/sketches/09A192C3475BB1E16D4055C948FC562C/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 374240 2026-11-14 06:25:51.706462623 +0530 /home/airobat/.cache/arduino/sketches/BB9D4C6FA9B9A13A990827C1B6280030/ARO_ESP1_V93_ONE_SHOT_DEV.ino_flashed.bin
+04ef0b270db287205c0fcb13ce7dd3fb21346e50bf4039d54e05fdd81a20f22e  /home/airobat/.cache/arduino/sketches/BB9D4C6FA9B9A13A990827C1B6280030/ARO_ESP1_V93_ONE_SHOT_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 375872 2026-11-14 16:04:31.293637610 +0530 /home/airobat/.cache/arduino/sketches/A01F475BAD7BAEFF878FBA317DD4C313/ARO_ESP1_V95_FIRST_BLOCK_MOTOR_OFF.ino_flashed.bin
+a07fe0b02682c23f5a9bbdf1fc96dbd10f6eef73c55069114feef0b073f1c834  /home/airobat/.cache/arduino/sketches/A01F475BAD7BAEFF878FBA317DD4C313/ARO_ESP1_V95_FIRST_BLOCK_MOTOR_OFF.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 1009088 2026-11-05 20:07:22.105690189 +0530 /home/airobat/.cache/arduino/sketches/C7D4640E11A93C6C144AB3E5C0C0CEA8/ARO_S3_V57_SMOOTH_TRACK_DEV.ino_flashed.bin
+f97d8ce41816df71d20ad0d84e12a57fd66b14a486ca60727e9317452ed3bcc0  /home/airobat/.cache/arduino/sketches/C7D4640E11A93C6C144AB3E5C0C0CEA8/ARO_S3_V57_SMOOTH_TRACK_DEV.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 1014752 2026-11-14 15:07:48.670040330 +0530 /home/airobat/.cache/arduino/sketches/FF5C84AF46E81D3E41D5C68C7B11E4D7/ARO_S3_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+0e358742d9ece6768e862fe751be3c68d090c8b89c08cd036a61e0579f71f428  /home/airobat/.cache/arduino/sketches/FF5C84AF46E81D3E41D5C68C7B11E4D7/ARO_S3_V94_DIAG_MOTOR_OFF.ino_flashed.bin
+-rw-rw-r-- 1 airobat airobat 372672 2026-11-21 17:15:44.658783829 +0530 /home/airobat/OC342_ESP1_FLASH_READBACK.bin
+-rw-rw-r-- 1 airobat airobat 372672 2026-11-21 17:24:23.679901517 +0530 /home/airobat/OC352_ESP1_FLASH_READBACK.bin
+1377c3bd480a3f3cca568f71b265076b11d1d264e771aaf2d8d67fb3dfc91732  /home/airobat/OC342_ESP1_FLASH_READBACK.bin
+7f55fadbd572a22f31e8d82332425766a2ae15ac671f5ca38facde3f7e80fa78  /home/airobat/OC352_ESP1_FLASH_READBACK.bin
+=== FIRMWARE METADATA VERIFICATION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.7.4 Historical Flash Readback Comparison and Identity Review
+
+=== ARO-0009.3.7.4_Historical_Flash_Readback_Comparison_and_Identity_Review.txt ===
+STEP: ARO-0009.3.7.4
+NAME: Historical Flash Readback Comparison and Identity Review
+DATE: 2026-12-07 15:28:06
+OBJECTIVE: Compare historical ESP1 flash readbacks against V92 November 23 binary
+LOCATION: Raspberry Pi existing binary files
+COMMAND: Read-only cmp -l byte difference counting
+OUTPUT: All three files are 372672 bytes. OC342 vs OC352: 336179 different bytes. OC342 vs V92 NOV23: 336179 different bytes. OC352 vs V92 NOV23: 65 different bytes, approximately 99.9826 percent matching. Comparison completed. Difference locations and significance remain unverified. Active firmware identity and safety equivalence NOT VERIFIED. No controller accessed or modified.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.5 Historical Binary Difference Location Inspection
+
+=== ARO-0009.3.7.5_Historical_Binary_Difference_Location_Inspection.txt ===
+STEP: ARO-0009.3.7.5
+NAME: Historical Binary Difference Location Inspection
+DATE: 2026-12-07 15:29:22
+OBJECTIVE: Locate all 65 byte differences between OC352 readback and V92 NOV23 binary
+LOCATION: Raspberry Pi existing binary files
+COMMAND: Read-only cmp -l binary comparison
+OUTPUT: 65 differences located. Positions 177-208: 32 bytes. Position 372640: 1 byte. Positions 372641-372672: 32 bytes. Remaining 372607 bytes identical. Possible ELF SHA256 metadata, image checksum and appended SHA256 digest differences; interpretation requires image structure verification. Active firmware identity and safety equivalence NOT VERIFIED.
+=== BYTE POSITION AND OCTAL VALUES ===
+   177 231 221
+   178 277 157
+   179  71 236
+   180 346   7
+   181 321  50
+   182   5 211
+   183 305  64
+   184 171 366
+   185 340 364
+   186 174 201
+   187  64  55
+   188 315 347
+   189  30 335
+   190 315 272
+   191 311 171
+   192 252 371
+   193 345 274
+   194 131  60
+   195 130 224
+   196 250 224
+   197  31 260
+   198 247 220
+   199 112 152
+   200 334 232
+   201 305 164
+   202 223 174
+   203 230 304
+   204 171  64
+   205  44 245
+   206 376 111
+   207 324 314
+   208 214 161
+372640 135 347
+372641 216 340
+372642 135  46
+372643 346   1
+372644 216 341
+372645 325 123
+372646 235  34
+372647 254 226
+372648 165 307
+372649 326  46
+372650 202 350
+372651 247 170
+372652 154 366
+372653 255 141
+372654  36  32
+372655 211 323
+372656 112 127
+372657 362 104
+372658 225 336
+372659 220 333
+372660  77 276
+372661 307 162
+372662 255 263
+372663 115 260
+372664 220 357
+372665  65 175
+372666 203  33
+372667 171 327
+372668  17 236
+372669 317   0
+372670 363 364
+372671 227  40
+372672 337 317
+=== BINARY DIFFERENCE LOCATION INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.6 Historical ESP32 Firmware Image Structure Verification
+
+=== ARO-0009.3.7.6.1_Image_Analysis_Tool_Availability.txt ===
+STEP: ARO-0009.3.7.6.1
+NAME: Image Analysis Tool Availability
+DATE: 2026-12-07 15:30:30
+OBJECTIVE: Locate existing esptool installations for offline firmware image analysis
+LOCATION: Raspberry Pi Python environments
+COMMAND: Read-only esptool executable discovery
+OUTPUT: === ESPTOOL AVAILABILITY ===
+/home/airobat/airobat_voice/venv/bin/esptool
+/home/airobat/airobat_voice/venv/bin/esptool.py
+/home/airobat/aro_esptool_env/bin/esptool
+/home/airobat/aro_esptool_env/bin/esptool.py
+=== TOOL AVAILABILITY INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.6.2 Offline Firmware Image Structure Analysis
+
+=== ARO-0009.3.7.6.2_Offline_Firmware_Image_Structure_Analysis.txt ===
+STEP: ARO-0009.3.7.6.2
+NAME: Offline Firmware Image Structure Analysis
+DATE: 2026-12-07 15:31:43
+OBJECTIVE: Validate historical ESP32 image structure and classify 65 byte differences
+LOCATION: Raspberry Pi offline firmware binary files
+COMMAND: esptool v5.6.0 offline image-info analysis of OC352 and V92 NOV23
+OUTPUT: Both images valid. Image size, entry point, six segment layouts, flash configuration and application metadata match except ELF SHA256. All 65 differing bytes correspond to ELF SHA256 metadata, checksum and validation digest fields. Both checksums and validation hashes valid. Historical binary comparison only. Active firmware identity and physical safety remain unverified.
+=== ESPTOOL VERSION ===
+esptool v5.6.0
+5.6.0
+=== OC352 FLASH READBACK IMAGE ===
+esptool v5.6.0
+Image size: 372672 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081d54
+Segments: 6
+Flash size: 4MB
+Flash freq: 80m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x137c0  0x3f400020  0x00000018  DROM
+      1  0x04588  0x3ffbdb60  0x000137e0  BYTE_ACCESSIBLE, DRAM
+      2  0x082a0  0x40080000  0x00017d70  IRAM
+      3  0x32edc  0x400d0020  0x00020018  IROM
+      4  0x08068  0x400882a0  0x00052efc  IRAM
+      5  0x00020  0x50000200  0x0005af6c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0x5d (valid)
+Validation hash: 8e5de68ed59dac75d682a76cad1e894af295903fc7ad4d903583790fcff397df (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 99bf39e6d105c579e07c34cd18cdc9aae55958a819a74adcc593987924fed48c
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+=== V92 NOV23 FIRMWARE IMAGE ===
+esptool v5.6.0
+Image size: 372672 bytes
+
+ESP32 Image Header
+==================
+Image version: 1
+Entry point: 0x40081d54
+Segments: 6
+Flash size: 4MB
+Flash freq: 80m
+Flash mode: DIO
+
+ESP32 Extended Image Header
+===========================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 0 (ESP32)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v655.35
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x137c0  0x3f400020  0x00000018  DROM
+      1  0x04588  0x3ffbdb60  0x000137e0  BYTE_ACCESSIBLE, DRAM
+      2  0x082a0  0x40080000  0x00017d70  IRAM
+      3  0x32edc  0x400d0020  0x00020018  IROM
+      4  0x08068  0x400882a0  0x00052efc  IRAM
+      5  0x00020  0x50000200  0x0005af6c  RTC_DATA
+
+ESP32 Image Footer
+==================
+Checksum: 0xe7 (valid)
+Validation hash: e02601e1531c96c726e878f6611ad35744dedbbe72b3b0ef7d1bd79e00f420cf (valid)
+
+Application Information
+=======================
+Project name: arduino-lib-builder
+App version: 6671d0b
+Compile time: Sep 16 2026 21:15:45
+ELF file SHA256: 916f9e07288934f6f4812de7ddba79f9bc309494b0906a9a747cc434a549cc71
+ESP-IDF: v5.5.5
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 0.99
+MMU page size: 64 KB
+Secure version: 0
+=== OFFLINE IMAGE ANALYSIS COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only; no hardware or firmware changes
+NEXT STEP: ARO-0009.3.7.7 Active Firmware Identity Evidence Consolidation
+
+=== ARO-0009.3.7.7_Active_Firmware_Identity_Evidence_Consolidation.txt ===
+STEP: ARO-0009.3.7.7
+NAME: Active Firmware Identity Evidence Consolidation
+DATE: 2026-12-07 18:31:17
+OBJECTIVE: Consolidate historical firmware identity evidence and outstanding verification requirements
+LOCATION: Laptop project records and Raspberry Pi historical firmware evidence
+COMMAND: Review completed firmware evidence inspection records
+OUTPUT: Historical firmware discovery, metadata collection, SHA256 repeat verification of 9 files, binary comparison and offline image analysis completed. OC352 and V92 NOV23 images match except 65 bytes associated with ELF SHA256 metadata, checksum and validation digest. Both images have valid checksums and validation hashes. Historical evidence review PASS only. Current ESP32 and ESP32-S3 flashed firmware identities remain NOT VERIFIED. Physical safety equivalence NOT VERIFIED. No controller reset, serial access, firmware upload or motor activation performed. PowerShell execution policy error resolved using Process scope RemoteSigned.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.8 Active Firmware Verification Method and Safety Review
+
+=== ARO-0009.3.7.8_Active_Firmware_Verification_Method_and_Safety_Review.txt ===
+STEP: ARO-0009.3.7.8
+NAME: Active Firmware Verification Method and Safety Review
+DATE: 2026-12-07 18:32:14
+OBJECTIVE: Review safety readiness and controlled firmware identity verification method
+LOCATION: Robot hardware and laptop project records
+COMMAND: User confirmed safety readiness checklist 7 of 7
+OUTPUT: Motor battery electrically disconnected; bench supply disconnected; E-STOP engaged; motor supply physically isolated; wheels lifted; Raspberry Pi and both ESP32 controllers powered by logic supply; technician available. All seven conditions user confirmed. Controlled flash readback proposed. Controller reset and bootloader access require separate approval. No firmware upload, erase, serial access or motor activation performed. Active firmware identity and final safety approval remain unverified.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9 Controlled Flash Readback Method Review
+
+=== ARO-0009.3.7.9.1_Serial_Interface_Ownership_Inspection.txt ===
+STEP: ARO-0009.3.7.9.1
+NAME: Serial Interface Ownership Inspection
+DATE: 2026-12-07 18:34:07
+OBJECTIVE: Identify controller serial interfaces and existing process ownership before controlled flash readback
+LOCATION: Raspberry Pi
+COMMAND: Read-only ls, fuser and systemctl inspection
+OUTPUT: ESP32 DevKit CP2102 mapped to ttyUSB0. ESP32-S3 USB JTAG mapped to ttyACM0. Python PID 1464 owns ttyACM0. No ttyUSB0 owner detected by unprivileged fuser; exclusive availability remains unverified. Voice and face tracker services active. No serial port opened, service stopped or controller reset.
+=== SERIAL INTERFACES ===
+lrwxrwxrwx  1 root root        13 Dec  7 15:33 /dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00 -> ../../ttyACM0
+lrwxrwxrwx  1 root root        13 Dec  7 15:33 /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 -> ../../ttyUSB0
+crw-rw----+ 1 root plugdev 166, 0 Dec  7 18:32 /dev/ttyACM0
+crw-rw----  1 root dialout 188, 0 Dec  7 15:33 /dev/ttyUSB0
+=== SERIAL PORT OWNERSHIP ===
+                     USER        PID ACCESS COMMAND
+/dev/ttyACM0:        airobat    1464 F.... python
+=== ACTIVE ROBOT SERVICES ===
+active
+active
+=== SERIAL INTERFACE INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.2 Privileged Serial Port Ownership Verification
+
+=== ARO-0009.3.7.9.10.4_ESP1_Laptop_Flash_Backup_and_SHA256_Verification.txt ===
+STEP: ARO-0009.3.7.9.10.4
+NAME: ESP1 Laptop Flash Backup and SHA256 Verification
+DATE: 2026-12-07 19:18:25
+OBJECTIVE: Preserve verified ESP1 full flash backup on laptop
+LOCATION: Raspberry Pi and Laptop E Drive
+COMMAND: Substep .1 New-Item backup directory; .2 SCP binary transfer with existing-file guard; .3 Get-FileHash SHA256 and file size comparison
+OUTPUT: Backup directory created 2026-12-07 19:17:06. Raspberry Pi source /home/airobat/ARO_ESP1_READBACK_115200_20261207_yqN0Qw/ESP1_FULL_4MB.bin. Laptop destination E:\ARO_AUTONOMOUS_NAVIGATION_V1\06_BACKUPS\ARO_ESP1_FULL_FLASH_20261207\ESP1_FULL_4MB.bin. SCP transfer PASS. Source and destination size 4194304 bytes. Expected and actual SHA256 d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842. Exact hash match PASS. Backup integrity PASS. No firmware write, erase, controller reset or motor activation during transfer and verification. Laptop access permissions, restore capability, active firmware identity and physical output safety remain unverified.
+RESULT: PASS
+CHANGED FILES: Laptop backup directory, ESP1_FULL_4MB.bin and step record
+NEXT STEP: ARO-0009.3.7.9.11 Offline ESP1 Flash Partition and Firmware Identity Analysis
+
+=== ARO-0009.3.7.9.11.9_ESP1_Offline_Flash_Firmware_Identity_Verification.txt ===
+STEP: ARO-0009.3.7.9.11.9
+NAME: ESP1 Offline Flash Firmware Identity Verification
+DATE: 2026-12-07 19:25:14
+OBJECTIVE: Identify and verify installed ESP1 application firmware using verified full flash backup
+LOCATION: Laptop E Drive Offline Analysis
+COMMAND: Substeps .11.1 through .11.8: partition parsing, MD5 verification, OTA metadata inspection, CRC32 verification, image header inspection, segment parsing, APP0 extraction, historical SHA256 comparison and internal SHA256 verification
+OUTPUT: Partition table at 0x8000 contains 6 partitions: nvs 0x9000 size 0x5000; otadata 0xE000 size 0x2000; app0 0x10000 size 0x140000; app1 0x150000 size 0x140000; spiffs 0x290000 size 0x160000; coredump 0x3F0000 size 0x10000. Partition MD5 marker 0x80C0. Stored and computed MD5 972dae2ff872a0142d60bad124c0666b PASS. OTA entry 0xE000 sequence 1 state 0xFFFFFFFF CRC32 0x4743989A PASS. OTA entry 0xF000 sequence 0 state 0xFFFFFFFF CRC32 0xFFFFFFFF matches but not eligible. APP0 magic 0xE9; APP1 magic 0xFF. APP0 is strongly supported boot candidate. APP0 header: 6 segments, SPI mode 0x02, flash config 0x2F, entry 0x40081D54, chip ID 0, appended hash 1. Segment lengths 79808,17800,33440,208604,32872,32 bytes. Structure and bounds PASS. Checksum offset 0x6AF9F. Image end exclusive 0x6AFC0. Extracted image size 372672 bytes. SHA256 55534cde475390150230bddd699b941d05aadf732c11408e3cdbbf1b12ff2075 exactly matches historical ARO_ESP1_V92_MANUAL_SAFE_DEV binary dated 2026-11-23. Internal hashed data size 372640 bytes. Stored and computed validation SHA256 e02601e1531c96c726e878f6611ad35744dedbbe72b3b0ef7d1bd79e00f420cf PASS. Stored APP0 firmware binary identity VERIFIED. Runtime partition not directly queried. Independent segment checksum calculation, source-to-binary reproducibility, physical motor output safety and restore capability remain unverified. No firmware write, erase, controller reset or motor activation during offline analysis.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\06_BACKUPS\ARO_ESP1_FULL_FLASH_20261207\ESP1_APP0_EXTRACTED.bin and step record
+NEXT STEP: ARO-0009.3.7.10 ESP32-S3 Firmware Identity Evidence Review
+
+=== ARO-0009.3.7.9.2_Privileged_Serial_Port_Ownership_Verification.txt ===
+STEP: ARO-0009.3.7.9.2
+NAME: Privileged Serial Port Ownership Verification
+DATE: 2026-12-07 18:37:02
+OBJECTIVE: Verify serial port process ownership with root privileges
+LOCATION: Raspberry Pi interactive SSH terminal
+COMMAND: sudo fuser -v /dev/ttyUSB0 /dev/ttyACM0
+OUTPUT: Root-level fuser inspection completed. No process detected using ttyUSB0 ESP32 DevKit. ttyACM0 ESP32-S3 owned by airobat Python PID 1464 with access F.... Port availability must be rechecked immediately before flash readback. No serial port opened, service stopped or controller reset. Active firmware identity remains NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.3 Controlled Flash Readback Procedure Review
+
+=== ARO-0009.3.7.9.3_Controlled_Flash_Readback_Procedure_Review.txt ===
+STEP: ARO-0009.3.7.9.3
+NAME: Controlled Flash Readback Procedure Review
+DATE: 2026-12-07 18:40:54
+OBJECTIVE: Verify esptool readback command compatibility and reset options without accessing hardware
+LOCATION: Raspberry Pi via laptop SSH
+COMMAND: esptool read-flash --help; esptool --help
+OUTPUT: === ESPTOOL READ FLASH OPTIONS ===
+esptool v5.6.0
+                                                                                
+ Usage: esptool read-flash [OPTIONS] ADDRESS SIZE OUTPUT                        
+                                                                                
+ Read SPI flash memory content.                                                 
+                                                                                
+Γò¡ΓöÇ Flash options ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé --flash-size      -fs  [detect|keep|256KB|512KB|  SPI flash memory size.     Γöé
+Γöé                        1MB|2MB|2MB-c1|4MB|4MB-c1  ESP8266-only sizes: 256KB, Γöé
+Γöé                        |8MB|16MB|32MB|64MB|128MB  512KB, 2MB-c1, 4MB-c1.     Γöé
+Γöé                        ]                                                     Γöé
+Γöé --spi-connection  -sc  SPI-CONNECTION             Override default SPI flash Γöé
+Γöé                                                   memory connection. Value   Γöé
+Γöé                                                   can be SPI, HSPI or a      Γöé
+Γöé                                                   comma-separated list of 5  Γöé
+Γöé                                                   I/O numbers to use for SPI Γöé
+Γöé                                                   flash (CLK,Q,D,HD,CS).     Γöé
+Γöé                                                   Target chips with built-in Γöé
+Γöé                                                   custom pin mapping         Γöé
+Γöé                                                   support: ESP32, ESP32-S2,  Γöé
+Γöé                                                   ESP32-S3, ESP32-C3.        Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Arguments ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé *  ADDRESS  INTEGER  [required]                                              Γöé
+Γöé *  SIZE     INTEGER  [required]                                              Γöé
+Γöé *  OUTPUT   PATH     [required]                                              Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Options ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé --no-progress  -p  Suppress progress output.                                 Γöé
+Γöé --help         -h  Show this message and exit.                               Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+=== ESPTOOL GLOBAL OPTIONS ===
+                                                                                
+ Usage: esptool [OPTIONS] COMMAND [ARGS]...                                     
+                                                                                
+ esptool v5.6.0 - serial utility for flashing, provisioning, and interacting    
+ with Espressif SoCs.                                                           
+                                                                                
+Γò¡ΓöÇ Options ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé --chip              -c  [auto|esp8266|esp32|esp3  Target chip type.          Γöé
+Γöé                         2s2|esp32s3|esp32c3|esp3                             Γöé
+Γöé                         2c2|esp32c6|esp32c61|esp                             Γöé
+Γöé                         32c5|esp32e22|esp32h2|es                             Γöé
+Γöé                         p32h21|esp32p4|esp32h4|e                             Γöé
+Γöé                         sp32s31]                                             Γöé
+Γöé --port              -p  SERIAL-PORT               Serial port device.        Γöé
+Γöé --baud              -b  BAUD-RATE                 Serial port baud rate used Γöé
+Γöé                                                   when flashing/reading.     Γöé
+Γöé --port-filter           [TEXT]                    Serial port device filter, Γöé
+Γöé                                                   can be vid=NUMBER,         Γöé
+Γöé                                                   pid=NUMBER,                Γöé
+Γöé                                                   name=SUBSTRING,            Γöé
+Γöé                                                   serial=SUBSTRING.          Γöé
+Γöé --before                [default-reset|usb-reset  Which reset to perform     Γöé
+Γöé                         |no-reset|no-reset-no-sy  before connecting to the   Γöé
+Γöé                         nc]                       chip.                      Γöé
+Γöé --after             -a  [hard-reset|soft-reset|n  Which reset to perform     Γöé
+Γöé                         o-reset|no-reset-stub|wa  after operation is         Γöé
+Γöé                         tchdog-reset]             finished.                  Γöé
+Γöé --no-stub                                         Disable launching the      Γöé
+Γöé                                                   flasher stub, only talk to Γöé
+Γöé                                                   ROM bootloader. Some       Γöé
+Γöé                                                   features will not be       Γöé
+Γöé                                                   available.                 Γöé
+Γöé --trace             -t                            Enable trace-level output  Γöé
+Γöé                                                   of esptool interactions.   Γöé
+Γöé --verbose           -v                            Print all output, disable  Γöé
+Γöé                                                   collapsing output stages.  Γöé
+Γöé --silent            -s                            Silence all output except  Γöé
+Γöé                                                   for errors.                Γöé
+Γöé --override-vddsdio      [1.8V|1.9V|OFF]           Override ESP32 VDDSDIO     Γöé
+Γöé                                                   internal voltage regulator Γöé
+Γöé                                                   (use with care).           Γöé
+Γöé --connect-attempts      INTEGER                   Number of attempts to      Γöé
+Γöé                                                   connect, negative or 0 for Γöé
+Γöé                                                   infinite. Default: 7.      Γöé
+Γöé --help              -h                            Show this message and      Γöé
+Γöé                                                   exit.                      Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Basic commands ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé write-flash         Write a binary blob to flash. The address is followed by Γöé
+Γöé                     binary filename, separated by space.                     Γöé
+Γöé read-flash          Read SPI flash memory content.                           Γöé
+Γöé erase-flash         Erase the SPI flash memory.                              Γöé
+Γöé erase-region        Erase a region of the SPI flash memory.                  Γöé
+Γöé read-mac            Print the device MAC address.                            Γöé
+Γöé flash-id            Print the SPI flash memory manufacturer and device ID.   Γöé
+Γöé elf2image           Create an application image from ELF file                Γöé
+Γöé image-info          Print information about a firmware image (bootloader or  Γöé
+Γöé                     application).                                            Γöé
+Γöé merge-bin           Merge multiple raw binary files into a single flashable  Γöé
+Γöé                     file.                                                    Γöé
+Γöé version             Print esptool version.                                   Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+Γò¡ΓöÇ Advanced commands ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+Γöé verify-flash        Verify a binary blob against the flash memory content.   Γöé
+Γöé load-ram            Download an image to RAM and execute.                    Γöé
+Γöé dump-mem            Dump arbitrary memory to a file.                         Γöé
+Γöé read-mem            Read arbitrary memory location.                          Γöé
+Γöé write-mem           Modify or write to arbitrary memory location.            Γöé
+Γöé read-flash-status   Read SPI flash memory status register.                   Γöé
+Γöé write-flash-status  Write SPI flash memory status register.                  Γöé
+Γöé read-flash-sfdp     Read SPI flash SFDP (Serial Flash Discoverable           Γöé
+Γöé                     Parameters).                                             Γöé
+Γöé get-security-info   Print security information report.                       Γöé
+Γöé verify-sdc-certifΓÇª  Verify SDC certificate on the device for Secure Debug    Γöé
+Γöé                     Controller Authentication.                               Γöé
+Γöé read-sdc-chip-info  Generate SDC chip info on the device                     Γöé
+Γöé chip-id             Print the device chip ID.                                Γöé
+Γöé run                 Run application code loaded in flash.                    Γöé
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+=== READBACK PROCEDURE INSPECTION COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Step record only. No firmware or hardware changes.
+NEXT STEP: ARO-0009.3.7.9.4 Flash Readback Safety and Recovery Procedure Verification
+
+=== ARO-0009.3.7.9.4_Flash_Readback_Safety_and_Recovery_Procedure_Verification.txt ===
+STEP: ARO-0009.3.7.9.4
+NAME: Flash Readback Safety and Recovery Procedure Verification
+DATE: 2026-12-07 18:42:06
+OBJECTIVE: Confirm physical safety conditions and review controlled ESP1 readback recovery procedure
+LOCATION: Physical robot and laptop
+COMMAND: Manual safety and recovery checklist
+OUTPUT: User confirmed 9/9 checklist items. Motor battery disconnected; bench supply disconnected; E-STOP engaged; motor supply physically isolated; wheels lifted; logic power active; BOOT and EN buttons accessible; recovery readiness and technician supervision confirmed. Proposed recovery includes normal boot restoration, UART heartbeat and motor-off verification. Recovery not yet practically tested. Controller reset approval not yet granted. No flash write, erase, upload or motor activation performed.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.5 Controlled ESP1 Reset and Readback Authorization
+
+=== ARO-0009.3.7.9.5_Controlled_ESP1_Reset_and_Readback_Authorization.txt ===
+STEP: ARO-0009.3.7.9.5
+NAME: Controlled ESP1 Reset and Readback Authorization
+DATE: 2026-12-07 18:43:37
+OBJECTIVE: Record explicit user approval for controlled ESP1 reset and flash readback
+LOCATION: Project authorization
+COMMAND: Manual user approval
+OUTPUT: User explicitly approved ESP1 reset and flash readback only. Flash size detection, backup and normal boot recovery permitted within the reviewed procedure. Firmware write, erase, upload, ESP32-S3 reset, Raspberry Pi restart and motor activation prohibited. Physical motor isolation must remain in place. Serial port availability and backup storage must be verified before execution. No reset or readback performed yet.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.6 Pre-Readback Port and Backup Storage Verification
+
+=== ARO-0009.3.7.9.6_Pre-Readback_Port_and_Backup_Storage_Verification.txt ===
+STEP: ARO-0009.3.7.9.6
+NAME: Pre-Readback Port and Backup Storage Verification
+DATE: 2026-12-07 18:44:38
+OBJECTIVE: Verify ESP1 port mapping, detected ownership, backup storage and active services before flash readback
+LOCATION: Laptop and Raspberry Pi via SSH
+COMMAND: Get-PSDrive E; ls -l ESP1 serial interfaces; fuser; df -h; test -w; systemctl is-active
+OUTPUT: Laptop E drive free 148818055168 bytes. Raspberry Pi available storage 26G, usage 54 percent. CP2102 by-id maps to ttyUSB0. No port owner detected by unprivileged fuser. Home directory writable. Voice and face tracker services both active. Storage sufficient. Exclusive serial availability still requires final verification. No controller reset or flash readback performed.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.7 Final Port Availability and ESP1 Flash Identification
+
+=== ARO-0009.3.7.9.7_Final_Port_Availability_and_ESP1_Flash_Identification.txt ===
+STEP: ARO-0009.3.7.9.7
+NAME: Final Port Availability and ESP1 Flash Identification
+DATE: 2026-12-07 18:48:54
+OBJECTIVE: Verify privileged port ownership and identify actual ESP1 chip and flash capacity
+LOCATION: Raspberry Pi interactive SSH
+COMMAND: sudo fuser -v /dev/ttyUSB0; guarded esptool flash-id with default-reset and hard-reset
+OUTPUT: Substep 7.1 SSH connection PASS. Substep 7.2 privileged fuser returned exit status 1 with no owner detected. Substep 7.3 device mapping and ownership rechecked before esptool access. Esptool v5.6.0 connected successfully. Chip ESP32-D0WD-V3 revision v3.1, CPU 240MHz, crystal 40MHz, flash manufacturer 5E, device 4016, detected capacity 4MB (4194304 bytes), flash voltage 3.3V. Stub flasher running. Hard reset via RTS reported. SSH logout successful. No firmware write, erase, upload or motor activation performed. Exclusive port availability not guaranteed. Normal boot recovery and active firmware identity remain unverified.
+RESULT: PASS
+CHANGED FILES: Step record only. ESP1 reset performed with authorization.
+NEXT STEP: ARO-0009.3.7.9.8 ESP1 Post-Reset Communication and Recovery Verification
+
+=== ARO-0009.3.7.9.8_ESP1_Post-Reset_Communication_and_Recovery_Verification.txt ===
+STEP: ARO-0009.3.7.9.8
+NAME: ESP1 Post-Reset Communication and Recovery Verification
+DATE: 2026-12-07 18:53:36
+OBJECTIVE: Verify normal application communication recovery after authorized ESP1 reset
+LOCATION: Raspberry Pi via SSH
+COMMAND: Read-only service status, recent ESP1 telemetry and serial log inspection
+OUTPUT: Inspection time 2026-12-07 18:51:05. Voice and face tracker services active. ESP1 boot ID 1007945852. Encoder telemetry 24 consecutive records sequence 448-471, all four counts zero. UART PONG 6 consecutive records sequence 887-892. Latest telemetry 18:51:04. Serial log updated 18:51:04.941752946, size 643225406 bytes. Post-reset application communication recovery PASS. Active firmware identity, physical GPIO23 and PWM safety remain unverified. No additional reset, firmware write, erase or motor activation performed.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.9 Controlled ESP1 Full Flash Readback
+
+=== ARO-0009.3.7.9.9.5_ESP1_Flash_Readback_Failure_and_Recovery_Record.txt ===
+STEP: ARO-0009.3.7.9.9.5
+NAME: ESP1 Flash Readback Failure and Recovery Record
+DATE: 2026-12-07 19:03:22
+OBJECTIVE: Document failed 460800 baud flash readback, USB diagnostics and successful communication recovery
+LOCATION: Raspberry Pi and Laptop PowerShell
+COMMAND: Substeps .1 SSH connection; .2 esptool read-flash 0x000000 0x400000 at 460800 baud; .3 backup directory, kernel journal and lsusb inspection; .4 post-failure telemetry and service verification
+OUTPUT: SSH PASS. ESP32-D0WD-V3 connected and RAM stub started. Baud changed to 460800. Readback failed at address 0x0006a000, 424 KB, 10.4 percent, with Packet content transfer stopped error. Hard reset via RTS reported. Backup directory /home/airobat/ARO_ESP1_READBACK_20261207_fjr6iG exists with permission 700 but no binary file. No matching USB kernel error events in inspected 15-minute window. CP2102 and S3 USB devices detected. Exact failure cause unconfirmed. Recovery inspection at 2026-12-07 19:02:05: voice and face tracker services active; new ESP1 boot ID 670019768; encoder sequence 320-335, 16 consecutive records, all counts zero; PONG sequence 1203-1206, 4 consecutive records; live log updated 19:02:05.598585476, size 643437652 bytes. Communication recovery PASS. Full flash readback FAIL. No firmware write, erase or motor activation performed. Active firmware identity and physical output safety remain unverified.
+RESULT: FAIL
+CHANGED FILES: Empty protected backup directory and laptop step record
+NEXT STEP: ARO-0009.3.7.9.9.6 Controlled ESP1 Flash Readback Retry at 115200 Baud
+
+=== ARO-0009.3.7.9.9.6.5_ESP1_Successful_Full_Flash_Readback_and_Recovery.txt ===
+STEP: ARO-0009.3.7.9.9.6.5
+NAME: ESP1 Successful Full Flash Readback and Recovery
+DATE: 2026-12-07 19:16:32
+OBJECTIVE: Record successful full ESP1 flash backup at 115200 baud and normal communication recovery
+LOCATION: Raspberry Pi and Laptop PowerShell
+COMMAND: Substeps .1 SSH connection; .2 guarded esptool read-flash 0x000000 0x400000 at 115200 baud; .3 read-only communication recovery verification; .4 SSH exit
+OUTPUT: ESP32-D0WD-V3 revision 3.1. Esptool 5.6.0. Full flash readback PASS at 115200 baud. Read 4194304 bytes in 373.1 seconds at 89.9 kbit/s. Backup file /home/airobat/ARO_ESP1_READBACK_115200_20261207_yqN0Qw/ESP1_FULL_4MB.bin. File permission 600. SHA256 d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842. Hard reset via RTS reported. Recovery inspection 2026-12-07 19:12:56. Voice and face tracker services active. New ESP1 boot ID 3389838. Encoder sequence 168-183, 16 consecutive records, all counts zero. PONG sequence 1340-1343, 4 consecutive records. Log updated 19:12:56.339331952, size 643544011 bytes. Communication recovery PASS. Original 460800 baud failure cause remains unconfirmed. No firmware write, erase or motor activation performed. Laptop backup, active firmware identity, restore verification and physical motor output safety pending.
+RESULT: PASS
+CHANGED FILES: Protected Raspberry Pi full flash backup and laptop step record
+NEXT STEP: ARO-0009.3.7.9.10 Laptop Flash Backup Transfer and SHA256 Verification
+
+=== ARO-0009.3.8.1_Startup_Safety_Test_Readiness.txt ===
+STEP: ARO-0009.3.8.1
+NAME: Startup Safety Test Readiness
+DATE: 2026-12-07 21:31:52
+OBJECTIVE: Confirm physical safety readiness before startup and restart safety testing
+LOCATION: Robot Hardware and Laptop
+COMMAND: Physical safety readiness checklist 9 items
+OUTPUT: User confirmed 9/9 PASS; 12V motor battery electrically disconnected; External bench supply disconnected; E-STOP engaged; Motor drivers physically isolated from motor power; All four wheels lifted and robot secured; Pi ESP1 and S3 logic power available; Head servo area clear; Oscilloscope and multimeter available; Qualified technician available; Readiness only; Restart and motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.2 Startup Safety Test Method Review
+
+=== ARO-0009.3.8.2_Startup_Safety_Test_Method_Review.txt ===
+STEP: ARO-0009.3.8.2
+NAME: Startup Safety Test Method Review
+DATE: 2026-12-07 22:06:31
+OBJECTIVE: Review safe startup and restart signal measurement method
+LOCATION: Robot Hardware and Laptop
+COMMAND: Startup safety test method checklist 8 items
+OUTPUT: User confirmed 8/8 PASS; Technician approval reported; Motor power physically disconnected; E-STOP engaged; Monitor GPIO23 GPIO25 GPIO26 GPIO18 GPIO19 using oscilloscope; Check unexpected HIGH signals and short pulses; Verify controller remains locked; No automatic motor restart permitted; Stop testing on unexpected output; Physical measurements NOT TESTED; Restart and motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.3 Startup Safety Measurement Preparation
+
+=== ARO-0009.3.8.3_Startup_Safety_Measurement_Preparation.txt ===
+STEP: ARO-0009.3.8.3
+NAME: Startup Safety Measurement Preparation
+DATE: 2026-12-07 22:07:52
+OBJECTIVE: Confirm oscilloscope and physical safety preparation before startup measurements
+LOCATION: Robot Hardware and Laptop
+COMMAND: Measurement preparation checklist 8 items
+OUTPUT: User confirmed 8/8 PASS with technician; FNIRSI 1013D operational; Safe probe and ground connections reviewed; GPIO23 GPIO25 GPIO26 GPIO18 GPIO19 identified; Voltage range and trigger settings suitable for 3.3V logic reported; Short pulse capture capability confirmed by user; Motor power physically disconnected; E-STOP engaged; Wheels securely lifted; Preparation only; Actual startup waveform measurements NOT TESTED; Restart and motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.4 Startup Safety Test Authorization
+
+=== ARO-0009.3.8.4_Startup_Safety_Test_Authorization.txt ===
+STEP: ARO-0009.3.8.4
+NAME: Startup Safety Test Authorization
+DATE: 2026-12-07 22:08:47
+OBJECTIVE: Record explicit authorization for supervised ESP1 logic-only reset safety testing
+LOCATION: Robot Hardware and Laptop
+COMMAND: Startup safety authorization checklist 8 items
+OUTPUT: User confirmed 8/8 PASS; ESP1 logic-only reset testing authorized under technician supervision; Motor battery and bench supply disconnected; E-STOP engaged; Motor drivers physically isolated from motor power; Oscilloscope monitoring required; Stop testing on unexpected signals; Firmware upload erase unlock and motor commands prohibited; Raspberry Pi and S3 restart NOT AUTHORIZED; Motor activation NOT AUTHORIZED; Actual startup waveform measurements pending
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.5 ESP1 Logic-only Reset Signal Measurement
+
+=== ARO-0009.3.8.5.1_GPIO23_Startup_Signal_Measurement.txt ===
+STEP: ARO-0009.3.8.5.1
+NAME: GPIO23 Startup Signal Measurement
+DATE: 2026-12-07 22:24:16
+OBJECTIVE: Measure ESP1 motor enable signal during logic-only reset
+LOCATION: ESP32 GPIO23 and downstream safety relay output
+COMMAND: Technician supervised FNIRSI 1013D oscilloscope measurement
+OUTPUT: Point A before reset 0.00V; Startup Vmax 0.75V; After boot 0.00V; Waveform reported LOW; No unexpected HIGH pulse observed; Point B downstream relay output startup Vmax 0.05V with E-STOP engaged; Pulse duration not measured; Driver input threshold not verified; Measurement completed; Full startup safety and independent cutoff not verified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.5.2 GPIO25 Startup Signal Measurement
+
+=== ARO-0009.3.8.5.2_GPIO25_Startup_Signal_Measurement.txt ===
+STEP: ARO-0009.3.8.5.2
+NAME: GPIO25 Startup Signal Measurement
+DATE: 2026-12-07 22:28:59
+OBJECTIVE: Measure GPIO25 PWM signal during ESP1 logic-only reset
+LOCATION: ESP32 GPIO25
+COMMAND: Technician supervised FNIRSI 1013D oscilloscope measurement
+OUTPUT: Before reset 0.00V; Startup Vmax 0.02V; After boot 0.00V; Waveform LOW; No unexpected HIGH pulse observed; Scope capture adequacy and driver input threshold not independently verified; Measurement completed; Full startup safety not verified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.5.3 GPIO26 Startup Signal Measurement
+
+=== ARO-0009.3.8.5.3_Combined_PWM_Startup_Test.txt ===
+STEP: ARO-0009.3.8.5.3
+NAME: Combined PWM Startup Test
+DATE: 2026-12-08 17:40:13
+OBJECTIVE: Complete remaining PWM startup signal measurements
+LOCATION: ESP32 GPIO26 GPIO18 GPIO19
+COMMAND: Logic-only reset oscilloscope measurements
+OUTPUT: GPIO26 Before 0.00V Vmax 0.01V After 0.00V; GPIO18 Before 0.00V Vmax 0.01V After 0.00V; GPIO19 Before 0.00V Vmax 0.02V After 0.00V; No unexpected HIGH pulses observed on all three pins; All five startup signal measurements completed; Scope capture adequacy and driver input thresholds not independently verified; Full safety acceptance pending; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.8.6 Combined Startup Safety and Recovery Review
+
+=== ARO-0009.3.8.6_Combined_Startup_Safety_and_Recovery_Review.txt ===
+STEP: ARO-0009.3.8.6
+NAME: Combined Startup Safety and Recovery Review
+DATE: 2026-12-08 17:41:09
+OBJECTIVE: Review startup measurements and post-reset system recovery
+LOCATION: Laptop and Raspberry Pi
+COMMAND: Read-only service and telemetry inspection
+OUTPUT: All five GPIO startup measurements completed; Relay output Vmax 0.05V; Voice and face tracking services active; ENC_V65 12/12 consecutive samples seq2721-2732 boot737170531 all counts zero; UART PONG 3/3 seq668-670; Recovery check PASS; Physical voice and face functionality not retested; Driver thresholds, scope capture adequacy and independent cutoff acceptance remain unverified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0009.3.10 Combined Watchdog Deadman and Communication Safety Review
+
+=== ARO-0010.1_Consolidated_Live_Sensor_Data_Verification.txt ===
+STEP: ARO-0010.1
+NAME: Consolidated Live Sensor Data Verification
+DATE: 2026-12-08 18:11:16
+OBJECTIVE: Establish current sensor telemetry baseline
+LOCATION: Raspberry Pi
+COMMAND: Read-only serial telemetry and camera service inspection
+OUTPUT: ENC_V65 32/32 consecutive samples seq6237-6268 boot737170531 all counts zero; UART PONG 8/8 seq1546-1553; Camera service active; IMU GPS VL53 and ultrasonic not observed in displayed telemetry; LiDAR disconnected; Full sensor functionality not verified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0010.2 Unified Sensor Telemetry Integration Plan
+
+=== ARO-0010.2_Previous_Sensor_Test_Evidence_Review.txt ===
+STEP: ARO-0010.2
+NAME: Previous Sensor Test Evidence Review
+DATE: 2026-12-08 18:19:50
+OBJECTIVE: Reuse previous sensor tests and avoid unnecessary repetition
+LOCATION: Raspberry Pi historical records and user confirmation
+COMMAND: Combined historical sensor report and log review
+OUTPUT: BNO055 manual heading 4/4 PASS; VL53L0X historical readings RL147 RR137 FL142 FR172 mm safe1 locked1 pulse0; LiDAR historical scan data available and previous operation user confirmed; Ultrasonic and GPS connected and previous working condition user confirmed; Encoder and camera previous evidence available; Basic hardware tests will not be repeated unnecessarily; Current integrated data validity and freshness pending; LiDAR accuracy and full stability not established by reviewed excerpts; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Documentation only
+NEXT STEP: ARO-0010.3 Missing Sensor Telemetry Integration
+
+=== ARO-0010.3.3_Sensor_Telemetry_Source_Review_and_Development_Backup.txt ===
+STEP: ARO-0010.3.3
+NAME: Sensor Telemetry Source Review and Development Backup
+DATE: 2026-12-08 18:24:06
+OBJECTIVE: Reuse existing sensor functions and preserve original firmware sources
+LOCATION: /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1
+COMMAND: Combined source inspection and development source copy
+OUTPUT: ESP1 BNO055 and VL53L0X integration points identified; S3 GPS and ultrasonic integration points identified; Existing ENC_V65 retained; Both development source SHA256 hashes match previously verified source hashes; Original firmware not modified; No firmware uploaded; Exact running S3 source identity remains unverified; Motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: Separate development source copies and documentation
+NEXT STEP: ARO-0010.3.4 Sensor Telemetry Development
+
+=== ARO-0010.3.4.8_ESP1_Sensor_Telemetry_Development_and_Compilation.txt ===
+STEP: ARO-0010.3.4.8
+NAME: ESP1 Sensor Telemetry Development and Compilation
+DATE: 2026-12-08 18:34:04
+OBJECTIVE: Integrate IMU and VL53L0X telemetry using existing sensor readings without enabling motors
+LOCATION: /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/ARO_ESP1_V92_MANUAL_SAFE_DEV
+COMMAND: Development header creation, IMU cache integration, UART telemetry function, scheduler integration and Arduino CLI compilation
+OUTPUT: Steps ARO-0010.3.4.1 through ARO-0010.3.4.7 completed. IMU_V1 and TOF_V1 implemented with validity, age, boot ID and sequence. Telemetry period 200ms. UART buffer guard implemented. Motor output source guard false. Compilation PASS. Program storage 373279 bytes. RAM 27672 bytes. Firmware upload NOT PERFORMED. Live telemetry, timing, calibration and safety regression NOT TESTED.
+=== SCHEDULER INTEGRATION COMPLETE ===
+SHA256: 54004834bc9244968204f5f1b7827f02c5b88ab02a4ff8842580b16e6c1f5785
+Sketch uses 373279 bytes (28%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 27672 bytes (8%) of dynamic memory, leaving 300008 bytes for local variables. Maximum is 327680 bytes.
+=== COMPILE PASS - NO UPLOAD ===
+
+RESULT: PASS
+CHANGED FILES: Development copy: ARO_ESP1_V92_MANUAL_SAFE_DEV.ino; ARO_NAV_TELEMETRY_V1.h
+NEXT STEP: ARO-0010.3.5 S3 Sensor Telemetry Integration
+
+=== ARO-0010.3.5.6_S3_Sensor_Telemetry_Development_and_Compilation.txt ===
+STEP: ARO-0010.3.5.6
+NAME: S3 Sensor Telemetry Development and Compilation
+DATE: 2026-12-08 18:46:24
+OBJECTIVE: Integrate GPS and ultrasonic telemetry while preserving existing robot functions
+LOCATION: /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/ARO_S3_V94_DIAG_MOTOR_OFF
+COMMAND: S3 source review, ultrasonic cache integration, GPS and ultrasonic telemetry development and Arduino CLI compilation
+OUTPUT: Steps ARO-0010.3.5.1 through ARO-0010.3.5.5 completed. GPS_V1 period 1000ms max age 2000ms. US_V1 period 200ms max age 500ms. No additional sensor reads. Existing ESP1 telemetry forwarding identified. Compilation PASS. Program storage 1017789 bytes. RAM 48960 bytes. Firmware upload NOT PERFORMED. Exact running S3 source identity unresolved. Live telemetry, continuous ultrasonic readings, sensor direction, reboot detection, USB timing and regression tests pending.
+=== S3 SOURCE HASH ===
+a798f4c4ebfba39a278453664cb7476d6eace30ca77fb10869bf2e4d5b1c80d8  ARO_S3_V94_DIAG_MOTOR_OFF.ino
+=== TELEMETRY CODE REVIEW ===
+void navSendLocalTelemetry() {
+  const uint32_t now=millis();
+  char buf[120];
+  if ((uint32_t)(now-navLastGpsTx)>=1000UL) {
+    navLastGpsTx=now;
+    const uint32_t age=gps.location.age();
+    const bool valid=gps.location.isValid() && age<=2000UL;
+    int n=snprintf(buf,sizeof(buf),"GPS_V1,%lu,%lu,%d,%.7f,%.7f,%lu\n",(unsigned long)++navGpsSeq,(unsigned long)now,valid?1:0,valid?gps.location.lat():0.0,valid?gps.location.lng():0.0,(unsigned long)age);
+    if(n>0 && n<(int)sizeof(buf) && Serial.availableForWrite()>=n) Serial.write((const uint8_t*)buf,n);
+  }
+  if ((uint32_t)(now-navLastUsTx)>=200UL) {
+    navLastUsTx=now;
+    const uint32_t age=now-navUsSampleMs;
+    const bool valid=navUsValid && age<=500UL;
+    int n=snprintf(buf,sizeof(buf),"US_V1,%lu,%lu,%d,%.2f,%lu\n",(unsigned long)++navUsSeq,(unsigned long)now,valid?1:0,valid?navUsCM:0.0f,(unsigned long)age);
+    if(n>0 && n<(int)sizeof(buf) && Serial.availableForWrite()>=n) Serial.write((const uint8_t*)buf,n);
+  }
+}
+
+void loop() {
+=== S3 COMPILATION ===
+Sketch uses 1017789 bytes (77%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 48960 bytes (14%) of dynamic memory, leaving 278720 bytes for local variables. Maximum is 327680 bytes.
+=== S3 COMPILE PASS - NO UPLOAD ===
+
+RESULT: PASS
+CHANGED FILES: Development copy: ARO_S3_V94_DIAG_MOTOR_OFF.ino
+NEXT STEP: ARO-0010.3.6 Raspberry Pi Unified Sensor Data Integration
+
+=== ARO-0010.3.6.6_Pi_Unified_Sensor_Data_Development_and_Offline_Validation.txt ===
+STEP: ARO-0010.3.6.6
+NAME: Pi Unified Sensor Data Development and Offline Validation
+DATE: 2026-12-08 18:56:45
+OBJECTIVE: Develop unified sensor packet parsing, measurement validation, sequence tracking and ingest freshness management without modifying active robot services
+LOCATION: /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1
+COMMAND: Steps ARO-0010.3.6.1 through ARO-0010.3.6.5: Existing interface review, parser development, validation development, state management and consolidated offline testing
+OUTPUT: Three Python development modules created and syntax checked. Consolidated offline tests 20/20 PASS. Navigation output disabled. No serial port opened. No motor output accessed. No firmware upload or service restart. Live measurement freshness, S3 reboot recovery, cross-controller reset handling, LiDAR integration and live regression testing remain pending.
+=== CONSOLIDATED OFFLINE SENSOR TEST ===
+ENC packet                   PASS
+IMU packet                   PASS
+TOF packet                   PASS
+GPS packet                   PASS
+US packet                    PASS
+Invalid IMU heading          PASS
+Stale IMU sample             PASS
+Partial TOF mask             PASS
+Invalid GPS fix              PASS
+Invalid US range             PASS
+Malformed packet             PASS
+Non-finite value             PASS
+Wrong source                 PASS
+Duplicate packet             PASS
+Sequence gap                 PASS
+Out of order                 PASS
+ESP1 boot changed            PASS
+Missing sensor               PASS
+All ingest timeouts          PASS
+Navigation lock              PASS
+TOTAL: 20/20 PASS
+MOTOR OUTPUT: NOT ACCESSED
+SERIAL PORT: NOT OPENED
+FIRMWARE UPLOAD: NONE
+
+RESULT: PASS
+CHANGED FILES: aro_unified_sensor_v1.py; aro_sensor_validation_v1.py; aro_sensor_state_v1.py
+NEXT STEP: ARO-0010.3.7 Read-only Live Sensor Data Integration
+
+=== ARO-0010.3.7.2_Read-only_Live_Sensor_Data_Integration.txt ===
+STEP: ARO-0010.3.7.2
+NAME: Read-only Live Sensor Data Integration
+DATE: 2026-12-08 18:58:37
+OBJECTIVE: Verify unified sensor software against existing live robot telemetry without changing active services or firmware
+LOCATION: /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1
+COMMAND: ARO-0010.3.7.1 - Read-only live JSONL sensor monitoring for 15 seconds
+OUTPUT: Live encoder integration PASS. 30 accepted encoder packets, 29 continuous transitions, zero observed sequence gaps and zero parse errors. IMU, TOF, GPS and US telemetry unavailable with current firmware. Navigation remains disabled. No serial port opened, motor output accessed or service restarted.
+=== READ-ONLY LIVE SENSOR TEST: 15 SECONDS ===
+=== SENSOR RESULTS ===
+ENC_V65 PACKETS: 30 STATUS: RECENTLY_INGESTED NAV_READY: False
+ENC COUNTS: [0, 0, 0, 0] BOOT: 737170531 SEQ: 11956
+IMU_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+TOF_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+GPS_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+US_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+EVENTS: {'FIRST_PACKET': 1, 'CONTINUOUS': 29}
+IGNORED NON-SENSOR MESSAGES: 21
+PARSE ERRORS: 0
+SERIAL PORT: NOT OPENED
+MOTOR OUTPUT: NOT ACCESSED
+SERVICE RESTART: NONE
+=== LIVE READ-ONLY TEST COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: NONE
+NEXT STEP: ARO-0010.4 Sensor Integration Readiness Review
+
+=== ARO-0010.4.6_S3_Original_Firmware_Source_and_Build_Identification.txt ===
+STEP: ARO-0010.4.6
+NAME: S3 Original Firmware Source and Build Identification
+DATE: 2026-12-08 19:16:47
+OBJECTIVE: Identify and verify original S3 firmware binary, source code and build configuration before sensor telemetry integration
+LOCATION: /home/airobat/ARO_TWO_LEVEL_SCAN_V3_BUILD
+COMMAND: ARO-0010.4.1 through ARO-0010.4.5 consolidated firmware inventory, binary comparison, source hash comparison, build configuration inspection and normalized source comparison
+OUTPUT: Original APP0 binary exact match PASS. Binary size 1022608 bytes. Binary SHA256 5324dbf72a5825f049beb1133b31ef3d1d9e30513a28e9a2baf66afc1a6942c9. Source SHA256 8326d4c3d2d270771e9b48979a0866f0ce00edaa261814812beba7793e55565f. Original FQBN esp32:esp32:esp32s3:FlashSize=16M,FlashMode=qio,PSRAM=opi,USBMode=hwcdc,CDCOnBoot=cdc. ESP32 Core 3.3.12. Normalized source comparison 3402/3402 lines identical, zero differences. Original source identification PASS. Independent rebuild reproducibility and live regression validation pending. No firmware upload or source modification.
+=== NORMALIZED SOURCE COMPARISON ===
+CURRENT SOURCE LINES: 3402
+BUILD SOURCE LINES: 3402
+NORMALIZED EXACT MATCH: True
+DIFF LINES: 0
+FILES MODIFIED: NONE
+FIRMWARE UPLOAD: NONE
+=== COMPARISON COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: NONE
+NEXT STEP: ARO-0010.5 Final Sensor Telemetry Firmware Preparation
+
+=== ARO-0010.5.10_Final_Sensor_Telemetry_Firmware_Preparation.txt ===
+STEP: ARO-0010.5.10
+NAME: Final Sensor Telemetry Firmware Preparation
+DATE: 2026-12-08 19:35:20
+OBJECTIVE: Consolidate final firmware preparation and offline validation evidence
+LOCATION: Raspberry Pi 5 and Laptop
+COMMAND: ARO-0010.5.1 through ARO-0010.5.9
+OUTPUT: ARO-0010.5.1 to ARO-0010.5.9 completed. ESP1 and S3 telemetry development corrections completed. Pi packet compatibility and controller boot tracking updated. Sensor freshness and retired boot rejection implemented. ESP1 compile PASS: 373347 bytes flash, 27672 bytes RAM. S3 compile PASS: 1023099 bytes flash, 49436 bytes RAM. Combined offline validation 13/13 PASS. Navigation lock PASS. Firmware upload NONE. Live telemetry, UART timing, regression testing, original ESP1 build profile comparison and partition compatibility verification pending. Independent safety approval PENDING. Motor activation NOT AUTHORIZED.
+
+=== FINAL FIRMWARE ARTIFACTS ===
+-rw-r--r-- 1 airobat airobat 8.0K Dec  8 19:23 BUILD_ESP1_FINAL/boot_app0.bin
+f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  BUILD_ESP1_FINAL/boot_app0.bin
+-rw-rw-r-- 1 airobat airobat 3.0K Dec  8 19:23 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.partitions.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.partitions.bin
+-rw-rw-r-- 1 airobat airobat 365K Dec  8 19:23 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bin
+90c536b25e57fdd6293514f05643bad3091b04c46bd684fe12ae8f943e473372  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bin
+-rw-rw-r-- 1 airobat airobat 25K Dec  8 19:22 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bootloader.bin
+47bbbfca119fe87190f63a67af9d85adff6433bcf3812ec92a9b9c9416a53ad1  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bootloader.bin
+-rw-rw-r-- 1 airobat airobat 4.0M Dec  8 19:23 BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.merged.bin
+fa38287c2b12b3750e3cf5e3610d98717370f40b5e9dcc9523fc192e33b0f22c  BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.merged.bin
+-rw-rw-r-- 1 airobat airobat 16M Dec  8 19:25 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.merged.bin
+e41bd4efe451265a55e7a4d565c8df44ffe108ab1a0032b2b514a9ef17f4d5c1  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.merged.bin
+-rw-rw-r-- 1 airobat airobat 20K Dec  8 19:23 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bootloader.bin
+84bb365666003b051f564d04380d0cf5d9d85c420ddafe9fc863071b49e49bfc  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bootloader.bin
+-rw-r--r-- 1 airobat airobat 8.0K Dec  8 19:25 BUILD_S3_FINAL/boot_app0.bin
+f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  BUILD_S3_FINAL/boot_app0.bin
+-rw-rw-r-- 1 airobat airobat 3.0K Dec  8 19:25 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.partitions.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.partitions.bin
+-rw-rw-r-- 1 airobat airobat 1000K Dec  8 19:25 BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bin
+803f411320a823db6b18ab95eb74849b440e486c5ae01efe93280aed6fceebcd  BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bin
+=== BUILD CONFIGURATIONS ===
+{
+  "additionalFiles": "../..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32",
+  "hardwareFolders": "/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12,/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12",
+  "otherLibrariesFolders": "/home/airobat/Arduino/libraries",
+  "sketchLocation": "/home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/ARO_ESP1_V92_MANUAL_SAFE_DEV"
+}{
+  "additionalFiles": "",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32s3:FlashSize=16M,FlashMode=qio,PSRAM=opi,USBMode=hwcdc,CDCOnBoot=cdc",
+  "hardwareFolders": "/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12,/home/airobat/.arduino15/packages/esp32/hardware/esp32/3.3.12",
+  "otherLibrariesFolders": "/home/airobat/Arduino/libraries",
+  "sketchLocation": "/home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/ARO_S3_V94_DIAG_MOTOR_OFF"
+}
+=== ACTIVE SERVICES ===
+active
+active
+=== READ-ONLY REVIEW COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: ESP1 and S3 development firmware, aro_unified_sensor_v1.py, aro_sensor_validation_v1.py, aro_sensor_state_v1.py, BUILD_ESP1_FINAL, BUILD_S3_FINAL
+NEXT STEP: ARO-0010.6 Pre-upload compatibility and safety verification
+
+=== ARO-0010.6.5_Pre-upload_Compatibility_and_Recovery_Verification.txt ===
+STEP: ARO-0010.6.5
+NAME: Pre-upload Compatibility and Recovery Verification
+DATE: 2026-12-08 20:21:07
+OBJECTIVE: Consolidate firmware compatibility, recovery evidence and SSH setup
+LOCATION: Raspberry Pi 5 and Laptop
+COMMAND: ARO-0010.6.1 through ARO-0010.6.4
+OUTPUT: ARO-0010.6.1 to ARO-0010.6.4 completed. ESP1 and S3 original partition tables and bootloaders exactly match final builds. Application header, chip ID, flash configuration and partition capacity checks PASS. Recovery backup and final application SHA256 hashes match previous records. USB interfaces verified. Four services active. Motor output disabled in ESP1 development source. ED25519 SSH authentication configured and verified. Firmware upload NONE. Full image validation, original ESP1 build profile confirmation, physical isolation confirmation and runtime regression testing pending. Backup restoration not tested. Independent safety approval PENDING. Motor activation NOT AUTHORIZED.
+
+=== RECOVERY BACKUP INTEGRITY ===
+d0b103867609ad0b5f9b42ea4ff446548f5b1121133b3cd55d9b592131496842  /home/airobat/ARO_ESP1_READBACK_115200_20261207_yqN0Qw/ESP1_FULL_4MB.bin
+cff6aab7678e59896ef63202fc3b097ed6a7341cd977b0cf00d3927d205285c4  /home/airobat/ARO_S3_READBACK_20261207_Pu5Op7/S3_FULL_16MB.bin
+=== FINAL APPLICATION INTEGRITY ===
+90c536b25e57fdd6293514f05643bad3091b04c46bd684fe12ae8f943e473372  /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/BUILD_ESP1_FINAL/ARO_ESP1_V92_MANUAL_SAFE_DEV.ino.bin
+803f411320a823db6b18ab95eb74849b440e486c5ae01efe93280aed6fceebcd  /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1/BUILD_S3_FINAL/ARO_S3_V94_DIAG_MOTOR_OFF.ino.bin
+=== USB INTERFACES ===
+total 0
+lrwxrwxrwx 1 root root 13 Dec  7 22:36 usb-Espressif_USB_JTAG_serial_debug_unit_28:84:85:8A:26:C8-if00 -> ../../ttyACM0
+lrwxrwxrwx 1 root root 13 Dec  7 22:36 usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 -> ../../ttyUSB0
+=== ACTIVE SERVICES ===
+active
+active
+active
+active
+=== MOTOR DISABLE SOURCE CHECK ===
+183:static const bool V28_MOTOR_OUTPUT_ENABLED = false;
+=== READ-ONLY REVIEW COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: Laptop SSH configuration and key pair; Pi authorized_keys; no firmware changes
+NEXT STEP: ARO-0010.7 Final upload authorization and controlled sensor firmware integration
+
+=== ARO-0010.7.10.1_Consolidated_Unified_Live_Sensor_Validation.txt ===
+STEP: ARO-0010.7.10.1
+NAME: Consolidated Unified Live Sensor Validation
+DATE: 2026-12-09 18:48:24
+OBJECTIVE: Verify simultaneous live sensor integration with motor power isolated
+LOCATION: Raspberry Pi 5
+COMMAND: 20-second read-only unified sensor state validation
+OUTPUT: 354 received packets: ENC 40, IMU 99, TOF 99, GPS 20, US 96. No processing exceptions. Latest snapshots accepted for all five sensor types. ENC counts 14,18,8,1; measurement validity not established. IMU heading 2.25, roll 44.81, pitch -3.81; valid. TOF 156,138,147,169mm; four channels valid. GPS telemetry received but no valid fix. US 74.93cm valid, estimated sample age 146ms. All latest snapshots recently ingested, continuous, navigation_ready false. PASS for data integration only. Encoder count changes, IMU orientation, GPS fix, ultrasonic accuracy and no-echo handling remain unresolved. LiDAR disconnected. Motor activation not authorized.
+RESULT: PASS
+CHANGED FILES: NONE
+NEXT STEP: LiDAR Sensor Integration
+
+=== ARO-0010.7.9.5_Ultrasonic_Sensor_Integration_and_Live_Validation.txt ===
+STEP: ARO-0010.7.9.5
+NAME: Ultrasonic Sensor Integration and Live Validation
+DATE: 2026-12-09 18:45:38
+OBJECTIVE: Enable stationary ultrasonic telemetry with motor power isolated
+LOCATION: Raspberry Pi 5 and ESP32-S3
+COMMAND: Consolidated steps ARO-0010.7.9.2 through ARO-0010.7.9.4.16
+OUTPUT: Root cause: stationary ultrasonic sampling absent. Separate development copy created. Interrupt-based echo sampling, 30ms timeout, sample age correction and 100ms trigger guard implemented. Compilation PASS: flash 1026387 bytes, RAM 50060 bytes. Binary SHA256 001fa0e4e5e00a35d5a7c422866a354e968d22888dfd2ce2cc6086a1f78efcaa. Bootloader and partition exact match. Authorized application-only upload at 0x10000 PASS, 1026528 bytes, written hash verified. Four system services active. Live US_V1 packets 120/120 valid, sequence 1152-1271, no sequence gaps, distance 19.35-93.83cm, maximum reported age 239ms. User confirmed voice, face tracking and auto search ON/OFF regression 4/4 PASS. Limitations: calibrated accuracy, no-echo handling, unified live state validation and trigger conflict runtime behavior remain unverified. Legacy 3cm fallback is not a physical measurement. Motor operation not authorized. Independent safety approval pending.
+RESULT: PASS
+CHANGED FILES: ULTRASONIC_DEV/ARO_S3_V94_DIAG_MOTOR_OFF/ARO_S3_V94_DIAG_MOTOR_OFF.ino; ULTRASONIC_DEV/BUILD_S3_ULTRASONIC_FINAL; ESP32-S3 application partition
+NEXT STEP: Consolidated unified live sensor validation with motor power isolated
+
+=== ARO-0010.8.25_Consolidated_LiDAR_and_Unified_Live_Sensor_Integration.txt ===
+STEP: ARO-0010.8.25
+NAME: Consolidated LiDAR and Unified Live Sensor Integration
+DATE: 2026-12-09 19:23:50
+OBJECTIVE: Integrate RPLIDAR C1 with all six sensor groups while drive motors remain isolated
+LOCATION: Raspberry Pi 5 - ARO_NAV_SENSOR_INTEGRATION_V1/LIDAR_DEV
+COMMAND: ARO-0010.8.1 through ARO-0010.8.24 consolidated development and validation
+OUTPUT: C1 USB stable CP2102N port identified; baud 460800 verified; firmware 1.02; health normal; initial scan 58034 points with 81.57 percent valid; corrected offline parser accepted 112 of 113 scans; offline state tests 10/10 PASS; SDK acquisition compiled; standalone SDK scans 130/130 quality PASS; final unified live packets ENC=33 IMU=84 TOF=84 GPS=17 US=81 LIDAR=131; total=430; LiDAR quality accepted=125 rejected=6; SDK scan stop PASS; SDK motor stop request PASS; acquisition exit code 0; all four existing services active; navigation_ready=False; GPS no fix; encoder measurement validity unverified; IMU mounting and calibration pending; exact SDK timestamp origin not fully verified; final process check matched parent shell; physical LiDAR motor stop not independently verified; drive motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: LIDAR_DEV/aro_lidar_parser_v1.py; aro_lidar_state_v1.py; aro_lidar_live_v1.cpp; aro_lidar_live_v1; aro_unified_live_v1.py; development backups only
+NEXT STEP: ARO-0010.9 - Final Sensor Integration Review and Project Master Update
+
+=== ARO-0011.7.2_Consolidated_Wheel_Odometry_Development_and_Validation.txt ===
+STEP: ARO-0011.7.2
+NAME: Consolidated Wheel Odometry Development and Validation
+DATE: 2026-12-09 19:38:16
+OBJECTIVE: Develop and integrate wheel odometry with unified sensor state while drive motors remain isolated
+LOCATION: Raspberry Pi 5 - ARO_NAV_SENSOR_INTEGRATION_V1/ODOMETRY_DEV
+COMMAND: ARO-0011.1 through ARO-0011.7.1 consolidated development and validation
+OUTPUT: Existing V65 source preserved; historical encoder mapping and manual forward directions 4/4 PASS; provisional wheel diameter 125mm track 345.3mm CPR 618.775; new ODOM_V1 core supports position heading distance velocity counter wraparound continuity checks and implausible delta rejection; offline tests 15/15 PASS; first live integration ENC=40 baseline=1 updates=39 errors=0; final live packets ENC=30 IMU=75 TOF=75 US=72 GPS=15 total=267; unified state count=7; stationary position and velocity zero; discontinuities=0; initial NO_DATA PASS; stale detection at 2040ms PASS; stale velocity invalidation PASS; navigation lock PASS; calibration_verified=False; measurement_valid=False; navigation_ready=False; velocity uses Pi ingest timing; wheel speed plausibility threshold provisional 1m/s; physical calibration and motor-driven accuracy pending; no active services or firmware changed; drive motor activation NOT AUTHORIZED
+RESULT: PASS
+CHANGED FILES: ODOMETRY_DEV/aro_odometry_v1.py; ODOMETRY_DEV/aro_odometry_state_v1.py; development copies of existing sensor modules
+NEXT STEP: ARO-0011.8 - Project Master Update and ARO-0012 Sensor Fusion
+
+=== ERRORS AND FIXES ===
+=== ARO-0004.4_Execution_Policy_Error.txt ===
+PROJECT: ARO AUTONOMOUS NAVIGATION V1
+ERROR STEP: ARO-0004.4
+DATE: 2026-12-06 15:28:01
+ERROR: Running scripts is disabled on this system
+ERROR TYPE: PSSecurityException - UnauthorizedAccess
+FIX STEP: ARO-0004.4.1
+FIX COMMAND: Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned -Force
+RETRY STEP: ARO-0004.4.2
+RETRY RESULT: PASS
+DUPLICATE PROTECTION: PASS
+NOTE: Policy applies only to the current PowerShell session
+STATUS: RESOLVED
+
+=== ARO-0005.1_Handover_Script_Creation_Error.txt ===
+PROJECT: ARO AUTONOMOUS NAVIGATION V1
+ERROR STEP: ARO-0005.1
+DATE: 2026-12-06 15:44:09
+ERROR: Unexpected token yyyy-MM-dd
+ERROR TYPE: ParserError
+LIKELY CAUSE: Multiline paste order problem
+DIAGNOSIS STEP: ARO-0005.1.1
+DIAGNOSIS: HANDOVER SCRIPT NOT CREATED
+FIX STEP: ARO-0005.1.2
+FIX: Replaced multiline here-string with single-line PowerShell array command
+RETRY RESULT: PASS
+SCRIPT SIZE: 1636 bytes
+SYNTAX TEST: PASS
+HANDOVER GENERATION: PASS
+CONTENT VERIFICATION: PASS
+STATUS: RESOLVED
+
+=== ARO-0006.1_SSH_Find_Quotation_Error.txt ===
+ERROR STEP: ARO-0006.1
+ERROR: find: paths must precede expression: aro_audio_health.py
+LIKELY CAUSE: SSH quotation handling and wildcard expansion
+FIX STEP: ARO-0006.1.1
+FIX COMMAND:  ssh -o ConnectTimeout=10 airobat@192.168.43.91 "set -o pipefail; find /home/airobat -maxdepth 3 | grep -v '/[.]' | grep -Ei 'aro|lidar|navigation|obstacle|bno055|gps|motor|sensor|slam|encoder|odometry|test' | sort" 
+RETRY RESULT: COMPLETED
+DISCOVERY FILE: E:\ARO_AUTONOMOUS_NAVIGATION_V1\01_PREVIOUS_WORK\ARO-0006.1.1_PI_FILE_DISCOVERY.txt
+TOTAL LINES: 4292
+FILE SIZE: 309664 bytes
+FULL LIST REVIEW: PASS
+STATUS: RESOLVED
+
+=== CONTINUATION RULES ===
+Continue from the current verified project step.
+Use unique sequential step IDs.
+One command at a time. Wait for actual output.
+Verify and save every step before proceeding.
+Do not repeat verified tests without a reason.
+Keep motor battery disconnected, wheels lifted and E-STOP engaged.
+No motor activation before independent safety validation.
+No firmware changes without user approval.
+Diagnose problems before restarting Raspberry Pi.
+Use Sinhala explanations and English technical commands.

@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.2.3
+NAME: Safety Component Rating Verification
+DATE: 2026-12-07 12:52:58
+OBJECTIVE: Document safety component ratings and verify motor supplier specifications
+LOCATION: ARO Robot Hardware and Supplier Product Page
+COMMAND: User component inventory and Makers Electronics product SKU3496300153985 specification review
+OUTPUT: LAY37 E-STOP 660V Ith10A; Bosch 0986332030 relay12V40A SPST-NO; fuse10A; battery assumed3S4P 10.8V nominal 12.6V full 12.8Ah; BMS3S25A with balancing user confirmed; GPIO23 pull-down10kOhm. Motor JGB37-520 12V110RPM encoder A/B x4; supplier rated speed85RPM no-load current0.15A rated current0.65A stall current2.4A rated torque3.9kgcm stall torque12kgcm rated power7.8W. Total motor no-load0.6A rated2.6A stall9.6A. Motor specifications match supplier listing. Source https://makerselectronics.com/product/jgb37-520-dc-gear-motor-12vdc-110rpm-d-shaft-5-5mm-with-encoder-mount-bracket/ . Rating inventory PASS only. Actual motor current relay DC switching suitability fuse characteristics wiring capacity and BMS protection functionality remain unverified. Motor activation NOT AUTHORIZED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.2.4 Independent Safety Validation Preparation

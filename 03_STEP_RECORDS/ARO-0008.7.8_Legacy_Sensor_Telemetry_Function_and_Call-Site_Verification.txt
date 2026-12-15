@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.8
+NAME: Legacy Sensor Telemetry Function and Call-Site Verification
+DATE: 2026-12-07 10:43:27
+OBJECTIVE: Verify legacy BNO055 telemetry function execution status
+LOCATION: Raspberry Pi via SSH
+COMMAND: sed and grep sensorReport function and references
+OUTPUT: sensorReport defined at line1428; lines1558-1559 explicitly confirm legacy sensorReport retained for rollback comparison and NOT called; V82_TILT_PERIOD_MS=100; V82_BATTERY_PERIOD_MS=500; V82_META_FRESH_MS=1000; current tilt scheduler reads BNO055 without transmitting heading; source-level telemetry limitation confirmed; active flashed firmware identity and live BNO055 functionality NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.9 Existing IMU telemetry protocol and forwarding compatibility inspection

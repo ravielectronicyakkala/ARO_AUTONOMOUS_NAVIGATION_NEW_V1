@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.5.3.3.5
+NAME: Offline Functional Testing
+DATE: 2026-12-07 07:18:34
+OBJECTIVE: Verify Auto Search ON OFF control logic using isolated Python mock tests
+LOCATION: /home/airobat/aro_auto_search_offline_test.py
+COMMAND: python3 /home/airobat/aro_auto_search_offline_test.py
+OUTPUT: 10/10 PASS. Default OFF, startup STOP pending, Auto Search ON, Auto Search OFF, mock STOP command, pending cleared, failed STOP remains pending, STOP resend, generation updated and final OFF all PASS. Test script SHA256 matched: 45e1e64a19beaeb19d95c7be71294878824ea3212d11860ad0f742020441ec6e. Initial SSH authentication error resolved by retry. No real serial port, robot hardware or service restart. Worker retry, reconnection recovery and hardware acknowledgement not yet verified.
+RESULT: PASS
+CHANGED FILES: Offline test script created on Laptop and Pi. Original and development software unchanged.
+NEXT STEP: ARO-0008.5.3.3.6 - Offline Worker and Reconnection Testing

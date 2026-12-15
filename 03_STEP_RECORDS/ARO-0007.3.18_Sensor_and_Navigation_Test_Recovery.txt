@@ -1,0 +1,10 @@
+﻿STEP: ARO-0007.3.18
+NAME: Sensor and Navigation Test Recovery
+DATE: 2026-12-06 18:41:39
+OBJECTIVE: Preserve historical navigation and sensor test evidence
+LOCATION: Windows Laptop E Drive
+COMMAND: Read-only SSH recovery, local file saving, integrity verification and selective report review
+OUTPUT: BNO055 manual heading PASS 4/4. Encoder mapping and manual forward directions PASS 4/4. M1 ENC1 GPIO34/35 positive, M2 ENC3 GPIO36/39 negative, M3 ENC2 GPIO32/33 positive, M4 ENC4 GPIO27/14 negative. Offline odometry PASS 4/4. Live encoder parsing, manual odometry and straight calculation PASS. V63 offline protocol simulation PASS 7/7. V66 ESP1-S3-Pi telemetry and metadata parsing PASS. Stationary travel 0.000m. Historical LiDAR health status 0 and raw scan data available. LiDAR full stability not verified; report separators merged in raw logs. Real motor-driven odometry, movement accuracy, real reset recovery and autonomous navigation not verified. File size 53928658 bytes. Local content verification PASS. SHA256 D73573D4CD4CFE879471E6755551449793B02936A487AE68BA25BAD2A2E411AC. Original Pi file hashes not verified. Current hardware safety not established.
+RESULT: PASS
+CHANGED FILES: E:\ARO_AUTONOMOUS_NAVIGATION_V1\04_TEST_RESULTS\ARO-0007.3.14_RECOVERED_SENSOR_NAVIGATION_REPORTS.txt
+NEXT STEP: ARO-0007.4 Final Previous Work Recovery Verification

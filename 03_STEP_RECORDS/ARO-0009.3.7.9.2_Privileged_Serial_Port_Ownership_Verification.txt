@@ -1,0 +1,10 @@
+﻿STEP: ARO-0009.3.7.9.2
+NAME: Privileged Serial Port Ownership Verification
+DATE: 2026-12-07 18:37:02
+OBJECTIVE: Verify serial port process ownership with root privileges
+LOCATION: Raspberry Pi interactive SSH terminal
+COMMAND: sudo fuser -v /dev/ttyUSB0 /dev/ttyACM0
+OUTPUT: Root-level fuser inspection completed. No process detected using ttyUSB0 ESP32 DevKit. ttyACM0 ESP32-S3 owned by airobat Python PID 1464 with access F.... Port availability must be rechecked immediately before flash readback. No serial port opened, service stopped or controller reset. Active firmware identity remains NOT VERIFIED.
+RESULT: PASS
+CHANGED FILES: Step record only
+NEXT STEP: ARO-0009.3.7.9.3 Controlled Flash Readback Procedure Review

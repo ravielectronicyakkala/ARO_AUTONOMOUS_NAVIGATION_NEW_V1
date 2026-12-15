@@ -1,0 +1,10 @@
+﻿STEP: ARO-0008.7.6
+NAME: BNO055 Telemetry Generation Source Inspection
+DATE: 2026-12-07 10:40:11
+OBJECTIVE: Inspect BNO055 initialization, reading and telemetry generation
+LOCATION: Raspberry Pi via SSH
+COMMAND: grep BNO055 initialization and Euler reading source with context
+OUTPUT: BNO055 address0x28; bno.begin initialization present; external crystal enabled after successful initialization; v82TiltStep reads Euler angles and checks tilt safety but does not transmit heading; diagnostic V27_8 BNO heading roll pitch output exists; existing fusion software expects IMU comma-prefixed records; possible telemetry format mismatch; periodic IMU transmission and active firmware identity NOT VERIFIED; root cause NOT CONFIRMED.
+RESULT: PASS
+CHANGED FILES: None on Raspberry Pi
+NEXT STEP: ARO-0008.7.7 BNO055 telemetry function call and scheduler inspection

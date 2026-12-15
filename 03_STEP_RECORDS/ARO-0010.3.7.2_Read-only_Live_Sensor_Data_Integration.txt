@@ -1,0 +1,26 @@
+﻿STEP: ARO-0010.3.7.2
+NAME: Read-only Live Sensor Data Integration
+DATE: 2026-12-08 18:58:37
+OBJECTIVE: Verify unified sensor software against existing live robot telemetry without changing active services or firmware
+LOCATION: /home/airobat/ARO_NAV_SENSOR_INTEGRATION_V1
+COMMAND: ARO-0010.3.7.1 - Read-only live JSONL sensor monitoring for 15 seconds
+OUTPUT: Live encoder integration PASS. 30 accepted encoder packets, 29 continuous transitions, zero observed sequence gaps and zero parse errors. IMU, TOF, GPS and US telemetry unavailable with current firmware. Navigation remains disabled. No serial port opened, motor output accessed or service restarted.
+=== READ-ONLY LIVE SENSOR TEST: 15 SECONDS ===
+=== SENSOR RESULTS ===
+ENC_V65 PACKETS: 30 STATUS: RECENTLY_INGESTED NAV_READY: False
+ENC COUNTS: [0, 0, 0, 0] BOOT: 737170531 SEQ: 11956
+IMU_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+TOF_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+GPS_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+US_V1 PACKETS: 0 STATUS: NO_DATA NAV_READY: False
+EVENTS: {'FIRST_PACKET': 1, 'CONTINUOUS': 29}
+IGNORED NON-SENSOR MESSAGES: 21
+PARSE ERRORS: 0
+SERIAL PORT: NOT OPENED
+MOTOR OUTPUT: NOT ACCESSED
+SERVICE RESTART: NONE
+=== LIVE READ-ONLY TEST COMPLETE ===
+
+RESULT: PASS
+CHANGED FILES: NONE
+NEXT STEP: ARO-0010.4 Sensor Integration Readiness Review
